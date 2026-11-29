@@ -4,3 +4,4 @@ public/
 # Vídeos da REV1 fora do git: em 29/11/2026 o push falhou porque o repositório estourou a cota de Git LFS
 # ("This repository exceeded its LFS budget"). Quando a cota for aumentada, apague estas linhas e faça o commit dos .mp4 (vão para o LFS).
 rev1/*.mp4
+rev2/*.mp4

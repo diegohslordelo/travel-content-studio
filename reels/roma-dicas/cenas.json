@@ -423,16 +423,16 @@
    "id": "ruas_charmosas",
    "ini": "f06:Se-0.08",
    "tipo": "foto",
-   "foto": "web/trastevere_ruas_cossu",
+   "foto": "web/trastevere_vascellari_cc0",
    "kb": [
     1.0,
     1.06
    ],
    "foco": [
     0.5,
-    0.55
+    0.5
    ],
-   "nota": "rua de Trastevere com lanternas e hera (Alessandro Cossu, CC BY-SA 4.0)"
+   "nota": "rua estreita de Trastevere, Via dei Vascellari (fotokoci, Flickr, CC0 1.0: sem crédito obrigatório). REV2: troca da foto CC BY-SA, que exigia crédito"
   },
   {
    "id": "carbonara",
@@ -453,27 +453,20 @@
    "id": "trastevere",
    "ini": "f06:se#2-0.08",
    "tipo": "foto",
-   "foto": "web/trastevere_rua_cossu",
+   "foto": "web/trastevere_smaria_cc0",
    "kb": [
     1.0,
     1.05
    ],
    "foco": [
-    0.42,
+    0.36,
     0.5
    ],
    "titulo": {
     "texto": "TRASTEVERE",
     "em": "f06:Trastevere-0.04"
    },
-   "nota": "rua com hera e buganvília em Trastevere (Alessandro Cossu, CC BY-SA 4.0), girada 90° (o arquivo do Commons vem deitado) e sem o dedo no canto",
-   "girar": 90,
-   "recorte": [
-    0.0,
-    0.0,
-    1.0,
-    0.93
-   ]
+   "nota": "Piazza di Santa Maria in Trastevere, com as fachadas coloridas e as mesas dos restaurantes na rua (Daderot, 2019, CC0 1.0: sem crédito obrigatório). REV2: pedido do Diego, 'uma foto melhor do bairro', e sem crédito na legenda"
   },
   {
    "id": "fim_de_tarde",
