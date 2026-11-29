@@ -1,0 +1,566 @@
+{
+ "nota": "Cenas ancoradas nas palavras da fala gravada ('fala:palavra', '#n' = n-ésima ocorrência na fala, ± segundos); cada cena vai até o início da seguinte. Tipos: 'video' = acervo do Diego (fonte em fonte/clipes, entrada em s no bruto, foco x/y do recorte 9:16, 0–1; recortado e estabilizado por scripts/reel.py broll, HLG → SDR técnico, sem ajuste de cor); 'foto' = foto (fonte/fotos = fotos do Diego no Drive, imagens/web = Commons, com crédito em creditos.md), com aproximação lenta (kb) e enquadramento (foco); 'grafico' = animação própria (cartões, mapa, ingressos, calendário, link). Atrás de tudo fica o Diego recortado no canto inferior direito (formato tela verde, pedido do Diego em 29/11/2026). Nenhum texto na tela que não esteja na fala (FORMATOS_REELS.md, 6), exceto o gancho, que o Diego pediu escrito como 'Não vá pra Roma sem saber disso.' Edição natural (CLAUDE.md, 12): corte seco na palavra; movimento só nos gráficos. Sem keen (pedido do Diego neste Reel, 29/11/2026) e sem música (ele coloca no app). Animações sobre imagem de Roma com véu escuro de 40% (60% de transparência), não sobre fundo preto (pedido do Diego, 29/11/2026).",
+ "gancho": {
+  "topo": 292,
+  "fim": "f01:Sem#2-0.06",
+  "linhas": [
+   {
+    "texto": "NÃO VÁ PRA",
+    "tam": 150,
+    "em": "0"
+   },
+   {
+    "texto": "ROMA",
+    "tam": 300,
+    "em": "f01:Roma-0.04",
+    "cor": "ambar"
+   },
+   {
+    "texto": "SEM SABER DISSO.",
+    "tam": 112,
+    "em": "f01:sem-0.04"
+   }
+  ],
+  "nota": "Pedido do Diego: 'não vá para Roma sem saber disso', com uma palavra destacada no amarelo mostarda (o âmbar #E0AE5C do formato, FORMATOS_REELS.md, 6). Letras garrafais como na Grand-Place e na Disney, cada linha entra quando é dita. A fala é 'Não vá pra Roma sem saber dessas três coisas'."
+ },
+ "cenas": [
+  {
+   "id": "gancho_coliseu",
+   "ini": "0",
+   "tipo": "video",
+   "video": {
+    "fonte": "IMG_5252",
+    "in": 10.3,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.06
+   ],
+   "nota": "o Coliseu entre os ciprestes (26/12, 8h49), o plano mais estável do clipe (tremor 0,14–0,18%)"
+  },
+  {
+   "id": "teaser_por_do_sol",
+   "ini": "f01:gasta-0.06",
+   "tipo": "video",
+   "video": {
+    "fonte": "IMG_5519",
+    "in": 0.7,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "nota": "'deixa de conhecer um lugar incrível': o pôr do sol no Gianicolo (27/12, 16h29), que volta na dica extra"
+  },
+  {
+   "id": "coliseu_arcos",
+   "ini": "f02:Primeiro-0.10",
+   "tipo": "video",
+   "video": {
+    "fonte": "IMG_5255",
+    "in": 14.9,
+    "foco": [
+     0.5,
+     0.42
+    ],
+    "zoom": 1.1
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'o ingresso do Coliseu': os arcos de perto (26/12, 8h55)"
+  },
+  {
+   "id": "cartoes_forum_palatino",
+   "ini": "f02:Fórum-0.08",
+   "tipo": "grafico",
+   "grafico": "cartoes",
+   "video": {
+    "fonte": "IMG_5255",
+    "in": 16.88,
+    "foco": [
+     0.5,
+     0.42
+    ]
+   },
+   "desfoque": 22,
+   "cartoes": [
+    {
+     "foto": "IMG_5331",
+     "rotulo": "FÓRUM ROMANO",
+     "em": "f02:Fórum-0.08",
+     "giro": -4,
+     "x": 470,
+     "y": 640
+    },
+    {
+     "foto": "IMG_5335",
+     "rotulo": "MONTE PALATINO",
+     "em": "f02:Monte-0.08",
+     "giro": 3.5,
+     "x": 560,
+     "y": 610
+    }
+   ],
+   "nota": "fotos do Diego no Fórum (26/12, 13h56) e no Palatino (Orti Farnesiani, 14h05) como cartões de foto que caem na palavra, sobre o Coliseu desfocado (composição 'cartão', FORMATOS_REELS.md, 3)"
+  },
+  {
+   "id": "mapa_tres",
+   "ini": "f02:então-0.06",
+   "tipo": "grafico",
+   "grafico": "mapa",
+   "modo": "tres",
+   "sol": [
+    "f02:dia-0.05",
+    "f02:conhecer"
+   ],
+   "pulso": "f02:esses-0.04",
+   "nota": "'reserva o dia inteiro pra conhecer esses três': mapa desenhado com o Coliseu, o Fórum e o Palatino colados um no outro; o sol cruza o céu do mapa em 'o dia inteiro'. Fundo: o Fórum visto do Palatino (IMG_5334, 26/12 13h57), com véu escuro a 40% (60% de transparência), pedido do Diego (29/11/2026: 'não bote fundo preto')",
+   "video": {
+    "fonte": "IMG_5334",
+    "in": 12.0,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "veu": 0.4,
+   "kb": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "forum_panorama",
+   "ini": "f02:que-0.08",
+   "tipo": "video",
+   "video": {
+    "fonte": "IMG_5317",
+    "in": 1.4,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "o Fórum visto do Palatino (26/12, 13h38)"
+  },
+  {
+   "id": "forum_colunas",
+   "ini": "f02:tem-0.08",
+   "tipo": "video",
+   "video": {
+    "fonte": "IMG_5313",
+    "in": 0.2,
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.12
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'muita história': colunas e a Via Sacra (13h22)"
+  },
+  {
+   "id": "ingressos",
+   "ini": "f03:Coliseu-0.10",
+   "tipo": "grafico",
+   "grafico": "ingressos",
+   "abre": "f03:vários-0.04",
+   "nota": "'vários tipos de ingressos': quatro ingressos em leque (ilustração, sem nome nem preço: os nomes vêm na fala seguinte). Fundo: dentro do Coliseu, gente na arena (IMG_5260, 26/12 9h16), com véu escuro a 40% (60% de transparência), pedido do Diego (29/11/2026: 'não bote fundo preto')",
+   "video": {
+    "fonte": "IMG_5260",
+    "in": 8.4,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "veu": 0.4,
+   "kb": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "calendario_programar",
+   "ini": "f03:E-0.08",
+   "tipo": "grafico",
+   "grafico": "calendario",
+   "modo": "programar",
+   "marca": "f03:programar-0.04",
+   "nota": "'pra pagar barato tem que se programar': página de calendário com um dia circulado. Fundo: o Fórum (IMG_5316, 26/12 13h38), com véu escuro a 40% (60% de transparência), pedido do Diego (29/11/2026: 'não bote fundo preto')",
+   "video": {
+    "fonte": "IMG_5316",
+    "in": 9.0,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "veu": 0.4,
+   "kb": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "bilhete_basico",
+   "ini": "f04:O-0.08",
+   "tipo": "grafico",
+   "grafico": "bilhete",
+   "video": {
+    "fonte": "IMG_5252",
+    "in": 6.4,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "desfoque": 22,
+   "bilhete": {
+    "numero": "1",
+    "titulo": "O MAIS BÁSICO",
+    "em": "f04:primeiro-0.04",
+    "itens": [
+     [
+      "COLISEU",
+      "f04:esses-0.04"
+     ],
+     [
+      "FÓRUM ROMANO",
+      "f04:três-0.04"
+     ],
+     [
+      "PALATINO",
+      "f04:pontos-0.04"
+     ]
+    ]
+   },
+   "nota": "o ingresso básico: os três lugares entram um a um em 'esses três pontos turísticos'"
+  },
+  {
+   "id": "arena",
+   "ini": "f04:segundo-0.12",
+   "tipo": "video",
+   "video": {
+    "fonte": "IMG_5278",
+    "in": 0.7,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "etiquetas": [
+    {
+     "numero": "2",
+     "texto": "ARENA",
+     "em": "f04:arena-0.06",
+     "x": 72,
+     "y": 330
+    }
+   ],
+   "nota": "a arena vista da arquibancada, com gente em cima do piso reconstruído (26/12, 10h15): 'onde aconteciam as batalhas'"
+  },
+  {
+   "id": "calendario_7",
+   "ini": "f04:abre-0.16",
+   "tipo": "grafico",
+   "grafico": "calendario",
+   "modo": "dias",
+   "dias": 7,
+   "numero": "7",
+   "rotulo": "DIAS DE ANTECEDÊNCIA",
+   "em": "f04:sete-0.04",
+   "nota": "a arena abre 7 dias antes (colosseo.it, Full Experience Arena). Fundo: continua a arena da cena anterior (IMG_5278), com véu escuro a 40% (60% de transparência), pedido do Diego (29/11/2026: 'não bote fundo preto')",
+   "video": {
+    "fonte": "IMG_5278",
+    "in": 3.7,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "veu": 0.4,
+   "kb": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "subterraneo_terraco",
+   "ini": "f04:terceiro-0.22",
+   "tipo": "video",
+   "video": {
+    "fonte": "IMG_5261",
+    "in": 0.2,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "etiquetas": [
+    {
+     "numero": "3",
+     "texto": "SUBTERRÂNEO",
+     "em": "f04:subterrâneo-0.06",
+     "x": 72,
+     "y": 850,
+     "seta": "baixo"
+    },
+    {
+     "numero": "4",
+     "texto": "TERRAÇO",
+     "em": "f04:terraço-0.06",
+     "x": 72,
+     "y": 330,
+     "seta": "cima"
+    }
+   ],
+   "nota": "um plano só mostra os dois: o subterrâneo (hipogeu) embaixo e os andares de cima, onde fica o terraço (26/12, 9h20)"
+  },
+  {
+   "id": "calendario_30",
+   "ini": "f04:eles-0.12",
+   "tipo": "grafico",
+   "grafico": "calendario",
+   "modo": "dias",
+   "dias": 30,
+   "numero": "30",
+   "rotulo": "DIAS DE ANTECEDÊNCIA",
+   "em": "f04:trinta-0.04",
+   "nota": "subterrâneo e terraço abrem 30 dias antes (colosseo.it, Full Experience Underground and Arena e Attic). Fundo: continua o subterrâneo da cena anterior (IMG_5261), com véu escuro a 40% (60% de transparência), pedido do Diego (29/11/2026: 'não bote fundo preto')",
+   "video": {
+    "fonte": "IMG_5261",
+    "in": 2.8,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "veu": 0.4,
+   "kb": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "link_oficial",
+   "ini": "f05:Eu-0.08",
+   "tipo": "grafico",
+   "grafico": "link",
+   "video": {
+    "fonte": "IMG_5252",
+    "in": 3.6,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "desfoque": 0,
+   "chips": [
+    [
+     "LINK OFICIAL",
+     "f05:link-0.04"
+    ],
+    [
+     "NA LEGENDA",
+     "f05:legenda-0.04"
+    ],
+    [
+     "MAIS BARATO",
+     "f05:mais-0.04"
+    ]
+   ],
+   "nota": "o site oficial bloqueia navegador automático (verificação anti-robô), então não houve print: o link vai na legenda do post; na tela, só as palavras faladas"
+  },
+  {
+   "id": "mapa_trastevere",
+   "ini": "f06:E-0.08",
+   "tipo": "grafico",
+   "grafico": "mapa",
+   "modo": "trastevere",
+   "pino": "f06:hospedagem-0.06",
+   "nota": "'dica de hospedagem': o mapa atravessa o rio até Trastevere; pino com cama. Fundo: os telhados de Roma vistos da subida do Gianicolo, saindo de Trastevere (IMG_5503, 27/12 15h17), com véu escuro a 40% (60% de transparência), pedido do Diego (29/11/2026: 'não bote fundo preto')",
+   "video": {
+    "fonte": "IMG_5503",
+    "in": 1.0,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "veu": 0.4,
+   "kb": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "id": "ruas_charmosas",
+   "ini": "f06:Se-0.08",
+   "tipo": "foto",
+   "foto": "web/trastevere_ruas_cossu",
+   "kb": [
+    1.0,
+    1.06
+   ],
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "nota": "rua de Trastevere com lanternas e hera (Alessandro Cossu, CC BY-SA 4.0)"
+  },
+  {
+   "id": "carbonara",
+   "ini": "f06:restaurantes-0.08",
+   "tipo": "foto",
+   "foto": "IMG_5544",
+   "kb": [
+    1.0,
+    1.06
+   ],
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "nota": "carbonara num restaurante de Trastevere (27/12, 19h22; o prato tem 'Trastevere' escrito)"
+  },
+  {
+   "id": "trastevere",
+   "ini": "f06:se#2-0.08",
+   "tipo": "foto",
+   "foto": "web/trastevere_rua_cossu",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "foco": [
+    0.42,
+    0.5
+   ],
+   "titulo": {
+    "texto": "TRASTEVERE",
+    "em": "f06:Trastevere-0.04"
+   },
+   "nota": "rua com hera e buganvília em Trastevere (Alessandro Cossu, CC BY-SA 4.0), girada 90° (o arquivo do Commons vem deitado) e sem o dedo no canto",
+   "girar": 90,
+   "recorte": [
+    0.0,
+    0.0,
+    1.0,
+    0.93
+   ]
+  },
+  {
+   "id": "fim_de_tarde",
+   "ini": "f07:E-0.08",
+   "tipo": "foto",
+   "foto": "IMG_5517",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "nota": "o Diego e a família no Piazzale Garibaldi no fim da tarde (27/12, 16h27)"
+  },
+  {
+   "id": "piazzale_vista",
+   "ini": "f07:Piazzale-0.10",
+   "tipo": "video",
+   "video": {
+    "fonte": "IMG_5519",
+    "in": 3.0,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.06
+   ],
+   "etiquetas": [
+    {
+     "texto": "PIAZZALE GARIBALDI",
+     "em": "f07:Piazzale-0.06",
+     "x": 72,
+     "y": 330
+    }
+   ],
+   "nota": "a vista do Piazzale Garibaldi no pôr do sol (27/12, 16h29), até o fim do Reel, sob o CTA"
+  }
+ ],
+ "transicoes": {},
+ "cta": {
+  "ini": "f08:Já-0.05",
+  "entrada": "f08:salva-0.10",
+  "rotulo": "SALVA PRA QUANDO FOR PRA",
+  "destino": "ROMA",
+  "troca": {
+   "em": "f08:segue-0.10",
+   "rotulo": "SEGUE O PERFIL",
+   "destino": "@PRIMEIRODIAEM"
+  }
+ },
+ "sons": [
+  {
+   "som": "PDX_swish",
+   "em": "f02:Fórum-0.08",
+   "alinhar": "pico",
+   "rel_db": -6,
+   "nota": "1º cartão caindo"
+  },
+  {
+   "som": "PDX_swish",
+   "em": "f02:Monte-0.08",
+   "alinhar": "pico",
+   "rel_db": -6,
+   "nota": "2º cartão caindo"
+  },
+  {
+   "som": "PDX_pagina",
+   "em": "f03:vários-0.04",
+   "rel_db": -8,
+   "nota": "os ingressos abrem em leque"
+  },
+  {
+   "som": "PDX_impacto",
+   "em": "f04:sete-0.04",
+   "rel_db": -4,
+   "nota": "7 DIAS"
+  },
+  {
+   "som": "PDX_impacto",
+   "em": "f04:trinta-0.04",
+   "rel_db": -4,
+   "nota": "30 DIAS"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "reel": "roma-dicas",
+ "titulo": "Não vá pra Roma sem saber disso: Coliseu, Trastevere e o pôr do sol no Gianicolo",
+ "formato": "Tela verde (Trello, formato 02): o Diego gravado no quarto (29/11/2026), recortado por IA e fixo no canto inferior direito, com imagens de Roma atrás",
+ "fps": 30,
+ "nota": "Tempos em segundos de cada tomada (fonte/<arquivo>, 48 kHz). Entrada e saída medidas pela energia da voz (120–4.000 Hz, janelas de 10 ms; scripts/segmentar.py), cortes de pausa no mínimo de energia. Áudio e imagem do Diego usam os MESMOS trechos (número inteiro de quadros a 30 qps), para a boca ficar em sincronia. A voz nunca é acelerada. O texto de cada fala é a fala gravada (Whisper large-v3 + alinhamento wav2vec2), não o roteiro (docs/FORMATOS_REELS.md, 9.5). As tomadas foram escolhidas entre as 11 da pasta do Drive (Youtube/Italia/Roma/Reel); as que ficaram de fora estão em 'tomadas_fora'.",
+ "fontes_drive": {
+  "pasta": "Youtube/Italia/Roma/Reel (1UyRmGfxLvvugcihdAW1qwJYpGeWcelGh), enviada em 29/11/2026",
+  "IMG_8889.MOV": "19Iv0eW-6prbrQ7sxKqzeXJY--J_henOP",
+  "IMG_8905.mov": "1PrFLyFwnHKcPm0lAh_q_UXAf1_5r4w6l",
+  "IMG_8915.MOV": "1BD20P7f8Uq8zhmq2qL_Sjt4pJU9mzqwS",
+  "13710e70.MP4": "13upW9feijsSbvKepcDcMRxN7oHOfDRd0",
+  "af816799.MP4": "1WdmkAMnKftSvyJKlMAA_olS3T5mTK7sU",
+  "80955e0c.MP4": "1zMAGyJymDNgQ4dF4W4QE5lByB15Mb1Co",
+  "283cfbba.mov": "1LooLY06xhk8KoyelBrJpQObd2hmtCW0-",
+  "4b14da8b.MP4": "15IMf6dYFRYzP4C5ECXqXPUcVSUhGcu4N"
+ },
+ "tomadas_fora": {
+  "524658f4.MP4": "outra tomada da dica 3 ('E o terceiro lugar é uma dica de hospedagem... lugarzinho bem italiano... Tem restaurantes na rua.'): fica a 80955e0c, que diz 'a terceira dica' e descreve o bairro (ruas charmosas, restaurantes na rua, clima italiano), o que dá mais imagem para mostrar",
+  "245fed0d.MP4": "outra tomada da dica extra, mais curta e sem a vista ('Dica extra, reserva um fim de tarde para Piazzale e Garibaldi.')",
+  "5ef41865.MP4": "tomada da dica extra interrompida ('...pra você ver o...')"
+ },
+ "audio": {
+  "passa_alta_hz": 70,
+  "afftdn": "afftdn=nr=8:nf=-58:tn=1",
+  "fade_in_ms": 10,
+  "fade_out_ms": 30
+ },
+ "cauda_s": 0.6,
+ "falas": [
+  {"id": "f01", "bloco": "gancho", "fonte": "IMG_8889.MOV", "trechos": [[0.66, 6.03]],
+   "texto": "Não vá pra Roma sem saber dessas três coisas. Sem elas você gasta mais e ainda deixa de conhecer um lugar incrível."},
+  {"id": "f02", "bloco": "dica 1 · o ingresso do Coliseu inclui o Fórum e o Palatino", "fonte": "IMG_8905.mov", "trechos": [[0.30, 7.37], [7.60, 10.23]],
+   "texto": "Primeiro, o ingresso do Coliseu inclui a entrada no Fórum Romano e no Monte Palatino, então reserva o dia inteiro pra você conhecer esses três, que você não vai se arrepender. Vale muito a pena, tem muita história lá e muita coisa pra ver.",
+   "nota": "pausa de 0,33 s depois de 'arrepender' encurtada no silêncio (7,37 → 7,60). Whisper ouviu 'para' em 'para você' e 'para ver' (confiança 0,63 e 0,85); a legenda usa 'pra': conferir no ouvido"},
+  {"id": "f03", "bloco": "dica 2 · tipos de ingresso", "fonte": "IMG_8915.MOV", "trechos": [[1.11, 4.84]],
+   "texto": "Segundo, o Coliseu tem vários tipos de ingressos. E pra pagar barato tem que se programar.",
+   "nota": "Whisper ouviu 'Colisão' (confiança 0,69); a fala é 'Coliseu'"},
+  {"id": "f04", "bloco": "dica 2 · os quatro ingressos", "fonte": "13710e70.MP4", "trechos": [[0.06, 3.39], [4.12, 8.72], [9.25, 13.63]],
+   "texto": "O primeiro é o mais básico, que te dá acesso a esses três pontos turísticos que eu falei mais cedo. O segundo é a arena, que te dá acesso a um lugar onde aconteciam as batalhas, e abre com sete dias de antecedência. E o terceiro e o quarto são o subterrâneo e o terraço, e eles se abrem com trinta dias de antecedência.",
+   "legenda": {"sete": "7", "trinta": "30"},
+   "nota": "saiu 'e todos dão' (3,39–4,12), frase interrompida depois de 'mais cedo' (FORMATOS_REELS.md, 9.5.3); pausa de 0,72 s antes de 'E o terceiro' encurtada no silêncio"},
+  {"id": "f05", "bloco": "dica 2 · link oficial", "fonte": "af816799.MP4", "trechos": [[0.03, 3.02]],
+   "texto": "Eu vou deixar o link oficial aqui na legenda, e é o lugar onde vende mais barato."},
+  {"id": "f06", "bloco": "dica 3 · Trastevere", "fonte": "80955e0c.MP4", "trechos": [[0.25, 7.98]],
+   "texto": "E a terceira dica é uma dica de hospedagem. Se você gosta de ruas charmosas, restaurantes na rua, um clima bem italiano, se hospeda em Trastevere, que você não vai se arrepender.",
+   "nota": "Whisper ouviu 'esse é o hospedagem Trastevere' (confiança 0,26–0,84); a leitura 'se hospeda em Trastevere' foi conferida no alinhamento forçado (scripts/alinhar.py): conferir no ouvido"},
+  {"id": "f07", "bloco": "dica extra · Gianicolo", "fonte": "283cfbba.mov", "trechos": [[0.04, 5.67]],
+   "texto": "E a dica extra, reserva um fim de tarde pra Piazzale Garibaldi, que você não vai se arrepender da vista que tem de lá de cima."},
+  {"id": "f08", "bloco": "CTA", "fonte": "4b14da8b.MP4", "trechos": [[0.03, 4.74]],
+   "texto": "Já salva esse vídeo pra quando você for pra Roma, e me segue que eu dou dicas de viagem toda semana aqui no perfil."}
+ ]
+}
