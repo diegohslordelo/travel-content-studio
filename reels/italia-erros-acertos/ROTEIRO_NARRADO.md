@@ -26,7 +26,7 @@ Estrutura do Trello aplicada em ciclos: cada cidade traz um erro (conflito/jeito
 ```
 1. Paguei duzentos euros de multa na Itália. E esse nem foi o único erro.
 2. Três erros e três acertos. Começa por Roma.
-3. Erro: não pesquisar as obras. Era véspera do Jubileu, e Roma tinha mais de três mil obras.
+3. Erro: não pesquisar as obras. Era o começo do Jubileu, e Roma tava com mais de três mil obras.
 4. Acerto: Coliseu às oito e quarenta da manhã. [quase vazio — a confirmar]
 5. Florença. Na correria pro trem, a gente subiu no ônibus e não pagou. Fiscal. Quarenta euros por pessoa. Éramos cinco.
 6. Acerto: ver o pôr do sol lá de cima. [lugar a confirmar] De graça.
@@ -59,7 +59,7 @@ Estrutura do Trello aplicada em ciclos: cada cidade traz um erro (conflito/jeito
 
 ```
 1. Três erros que eu cometi na Itália. E três coisas que eu faria de novo amanhã.
-2. Roma: não pesquisei as obras. Véspera do Jubileu, mais de três mil obras.
+2. Roma: não pesquisei as obras. Começo do Jubileu, mais de três mil obras.
 3. Florença: subi no ônibus sem pagar. Fiscal. Quarenta euros por pessoa, éramos cinco.
 4. Veneza: mais de quatrocentas pontes, e eu com duas malas na mão.
 5. Mas…
@@ -84,9 +84,9 @@ Estrutura do Trello aplicada em ciclos: cada cidade traz um erro (conflito/jeito
 ```
 1. A Itália me cobrou duzentos euros por uma bobeira. E me deu de graça a melhor noite do ano.
 2. Se você acha que viagem planejada não dá errado, eu também achava.
-3. Roma: cheguei na véspera do Jubileu sem pesquisar nada. Mais de três mil obras na cidade.
+3. Roma: cheguei no começo do Jubileu sem pesquisar nada. Mais de três mil obras na cidade.
 4. Mas o Coliseu às oito e quarenta da manhã compensou.
-5. Florença: ônibus lotado, correria pro trem, ninguém pagou. Fiscal. Quarenta euros por pessoa, cinco pessoas.
+5. Florença: correria pro trem, a gente subiu no ônibus e ninguém pagou. Fiscal. Quarenta euros por pessoa, cinco pessoas.
 6. Dois dias antes, o pôr do sol lá de cima não custou nada.
 7. Veneza: mais de quatrocentas pontes, e eu com duas malas na mão.
 8. E aí, meia-noite: fogos em cima da água. A melhor noite do ano.
@@ -101,7 +101,7 @@ Estrutura do Trello aplicada em ciclos: cada cidade traz um erro (conflito/jeito
 | 26–31 s | Virada | 8 | Fogos | `PDX_riser` + Mergulho; som real dos fogos |
 | 31–37 s | Conteúdo + CTA | 9 | Loop no plano do gancho + placa DS | *clack* |
 
-**Sinal que favorece:** envios e replay (o gancho promete a "melhor noite", que só aparece no fim). **A confirmar:** "ônibus lotado" e "melhor noite do ano" são opinião/relato do Diego; o pôr do sol foi em 29/12 e a multa em 31/12, por isso "Dois dias antes".
+**Sinal que favorece:** envios e replay (o gancho promete a "melhor noite", que só aparece no fim). **A confirmar:** "melhor noite do ano" é opinião do Diego; o pôr do sol foi em 29/12 e a multa em 31/12, por isso "Dois dias antes".
 
 ## Recomendação
 
