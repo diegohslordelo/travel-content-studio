@@ -135,3 +135,41 @@ Mesmos 6 itens e as mesmas imagens do modelo 1; muda o gancho, o rótulo de cada
 | 5 | Erros que você não vai cometer em Roma, e acertos que você vai copiar. Começa pelo Coliseu. | 4,5 s |
 
 Recomendado: **1** + bloco de ponte "E três acertos pra copiar." (1,5 s), sobre o corpo do modelo 1 (Erro um / Acerto um). Com o 3, o corpo começa pela Sistina (ordem do modelo 2, com rótulos Erro/Acerto).
+
+---
+
+# Versão escolhida · v2 (pedido do Diego, 30/11/2026)
+
+Gancho #1; Natal vira **acerto extra** (nem todo mundo viaja no fim do ano); entra o **pôr do sol no Terraço do Pincio** como acerto. Corpo do modelo 1; CTA do modelo 1 (o Diego não pediu mudança). Duração estimada **≈ 57 s**.
+
+**Pincio, 25/12/2024:** GPS de IMG_5205/5206 (15:58), IMG_5213 (16:05) e IMG_5215 (16:36) no terraço (41,911 / 12,480). O pôr do sol em Roma nesse dia é ≈ 16:40. Do terraço se vê a Piazza del Popolo embaixo e a cúpula de São Pedro no horizonte. **Conta feita pelo Claude:** o sol de 25/12 se põe a ≈ 238° (oeste-sudoeste) e a cúpula fica a ≈ 245° do terraço, então o sol cai **ao lado** da cúpula, levemente à esquerda. **Conferir no IMG_5213/5215.**
+**Correção:** o Christmas World são os arquivos IMG_5226–5240 (16:56–18:10, GPS 41,911 / 12,485); IMG_5205–5215 são o Pincio.
+
+```
+1. Três erros que você não vai cometer em Roma, porque eu já cometi por você.
+2. E três acertos pra copiar.
+3. Erro um: não reservar o subterrâneo do Coliseu. Abre trinta dias antes e esgota. É lá embaixo que os gladiadores esperavam pra entrar na arena. Sobrou a arena.
+4. Acerto um: guardar o Terraço do Pincio pro fim da tarde. A Piazza del Popolo lá embaixo, e o sol se pondo do lado da cúpula de São Pedro.
+5. Erro dois: dormir no ponto com o Vaticano. A Capela Sistina esgotou.
+6. Acerto dois: chegar cedo. Oito e vinte da manhã, Praça São Pedro sem fila. O menor país do mundo, vazio.
+7. Erro três: ficar perto do Coliseu. Tem metrô do lado, mas pra comer bem e mais barato, o certo era Trastevere.
+8. Acerto três: subir na Praça Garibaldi, em cima de Trastevere. Um vinho, Roma inteira lá embaixo, e depois jantar no bairro.
+9. E um acerto extra, se você for no fim do ano: Natal no Christmas World, na Villa Borghese. Dezoito euros, com comida de vários países da Europa.
+10. Manda pra quem vai pra Roma.
+```
+
+| Tempo | # | Imagem | Transição / som |
+|---|---|---|---|
+| 0–4,5 s | 1 | Garrafal sobre o Coliseu por fora (IMG_5255) | — |
+| 4,5–6 s | 2 | Roma, 25/12 (IMG_5061) | corte seco; `keen` com pico no corte 1→2 |
+| 6–15 s | 3 | Coliseu → piso da arena (IMG_5260/5261) | **Mergulho para baixo** em "lá embaixo" · `PDX_ar_longo` (−6 dB) |
+| 15–23,5 s | 4 | Pincio: Piazza del Popolo (IMG_5205/5213) → sol e cúpula (IMG_5215) | **Luz de passagem** (luz do sol) · ambiente do terraço |
+| 23,5–27,5 s | 5 | Muros do Vaticano + animação "ESGOTADO" | seco · `PDX_impacto` (−4 dB) em "esgotou" |
+| 27,5–33,5 s | 6 | Praça São Pedro vazia (IMG_5387–5407) | seco |
+| 33,5–40,5 s | 7 | Perto do Coliseu (IMG_5058) → Trastevere | **Chicote** em "Trastevere" · `PDX_swish` (−6 dB) |
+| 40,5–47 s | 8 | Gianicolo (IMG_5508–5540) → jantar (IMG_5541) | seco · ambiente do mirante |
+| 47–55,5 s | 9 | Christmas World (IMG_5226–5240) | seco · `PDX_impacto` em "dezoito euros" |
+| 55,5–57,5 s | 10 | Plano do gancho (loop) + placa DS **MANDA PRA QUEM VAI PRA / ROMA →** | *clack* (−6 dB) |
+
+**Cortes para caber em 60 s:** "ou perto da Piazza Navona" saiu do erro três; "atração" saiu do acerto extra; "e os animais" saiu do erro um. Se a gravação passar de 60 s, o próximo corte é "da manhã" (bloco 6).
+**Dois mirantes ao pôr do sol:** o Pincio (25/12) e o Gianicolo (27/12). Para não repetir, o bloco 8 fala de vinho, vista e jantar, sem a palavra "pôr do sol".
