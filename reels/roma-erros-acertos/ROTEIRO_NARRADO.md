@@ -121,3 +121,17 @@ Mesmos 6 itens e as mesmas imagens do modelo 1; muda o gancho, o rótulo de cada
 | 53–56 s | 8 | Plano do gancho (loop) + placa **MARCA QUEM VAI CONTIGO PRA / ROMA →** | *clack* |
 
 **Sinal:** envios e comentários (marcar alguém é o envio dentro do post) e retenção (o gancho promete "duas vezes", que só fecha aos 26 s). Narração corrida, sem "erro um/acerto um": mais história, menos lista. **A confirmar:** "o melhor acerto" é opinião do Diego.
+
+---
+
+# Ganchos na linha "erros que você não vai cometer em Roma" (pedido do Diego, 30/11/2026)
+
+| # | Gancho | Duração aprox. |
+|---|---|---|
+| 1 | **Três erros que você não vai cometer em Roma, porque eu já cometi por você.** | 3,5 s |
+| 2 | Três erros que você não vai cometer em Roma. E três acertos que você vai querer copiar. | 4,5 s |
+| 3 | Erros que você não vai cometer em Roma. O primeiro me deixou fora da Capela Sistina. | 4 s |
+| 4 | Você não vai cometer esses três erros em Roma. Eu cometi, e fiquei de fora duas vezes. | 4 s |
+| 5 | Erros que você não vai cometer em Roma, e acertos que você vai copiar. Começa pelo Coliseu. | 4,5 s |
+
+Recomendado: **1** + bloco de ponte "E três acertos pra copiar." (1,5 s), sobre o corpo do modelo 1 (Erro um / Acerto um). Com o 3, o corpo começa pela Sistina (ordem do modelo 2, com rótulos Erro/Acerto).
