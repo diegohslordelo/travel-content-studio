@@ -63,3 +63,61 @@ Com o gancho 1, 3 ou 5, o bloco 2 sai (o gancho já anuncia a lista).
 | Hospedagem perto do Coliseu | GPS das saídas de manhã (25/12 08:44 e 26/12 08:46, a ≈ 500 m do Coliseu) | Confirmado pelo arquivo |
 | Pôr do sol na Praça Garibaldi (Gianicolo), 27/12 | GPS 41,892 / 12,461, 15:40–18:01 | Confirmado pelo arquivo |
 | "Comer melhor e mais barato em Trastevere / perto da Navona" | Opinião do Diego | A Piazza Navona em si tem fama de cara: "perto da" é importante |
+
+---
+
+# Modelos alternativos (30/11/2026)
+
+Mesmos 6 itens e as mesmas imagens do modelo 1; muda o gancho, o rótulo de cada item, a ordem e o CTA. Placas do CTA: conferir a largura (≤ 872 px; senão 104 px, CLAUDE.md 14.15).
+
+## Modelo 2 · "Mudaria × Repetiria" · CTA de salvamento (≈ 55 s)
+
+```
+1. Se eu voltasse pra Roma amanhã, eu mudaria três coisas. E repetiria outras três.
+2. Mudaria: deixar o Vaticano pra última hora. O ingresso da Capela Sistina esgotou, e a gente ficou de fora.
+3. Repetiria: chegar cedo. Oito e vinte da manhã na Praça São Pedro, sem fila. O menor país do mundo, vazio.
+4. Mudaria: não reservar o subterrâneo do Coliseu. Abre trinta dias antes e some rápido. É lá embaixo que gladiadores e animais esperavam pra subir pra arena. A gente só conseguiu a arena.
+5. Repetiria: o Natal no Christmas World, na Villa Borghese. Dezoito euros por pessoa, com atração e comida de vários países da Europa.
+6. Mudaria: a hospedagem. Perto do Coliseu tinha metrô e ônibus, mas pra comer bem e mais barato, o certo era Trastevere ou perto da Piazza Navona.
+7. Repetiria: o pôr do sol na Praça Garibaldi, em cima de Trastevere. Um vinho, Roma inteira lá embaixo, e depois jantar no bairro.
+8. Salva esse vídeo pra quando for comprar os ingressos.
+```
+
+| Tempo | # | Imagem | Transição / som |
+|---|---|---|---|
+| 0–4 s | 1 | Garrafal sobre o Gianicolo ao pôr do sol (IMG_5537) | `keen` no corte |
+| 4–10 s | 2 | Muros do Vaticano + animação "ESGOTADO" | seco · `PDX_impacto` em "esgotou" |
+| 10–16 s | 3 | Praça São Pedro vazia (IMG_5387–5407) | seco |
+| 16–27 s | 4 | Coliseu → piso da arena (IMG_5255, 5260/5261) | **Mergulho para baixo** · `PDX_ar_longo` |
+| 27–34 s | 5 | Christmas World (IMG_5213–5240) | seco · `PDX_impacto` em "dezoito euros" |
+| 34–42 s | 6 | Perto do Coliseu (IMG_5058) → Trastevere | **Chicote** · `PDX_swish` |
+| 42–52 s | 7 | Gianicolo (IMG_5508–5540) → jantar (IMG_5541) | **Luz de passagem** · ambiente do mirante |
+| 52–55 s | 8 | Plano do gancho (loop) + placa **SALVA PRA TUA VIAGEM A / ROMA →** | *clack* |
+
+**Sinal:** salvamentos (datas de compra = referência). O rótulo "mudaria/repetiria" soa como conselho de amigo, menos "lista de erro". Gancho de identificação: quem vai a Roma se vê nele.
+
+## Modelo 3 · "Fiquei de fora duas vezes" · CTA de marcar (≈ 56 s)
+
+```
+1. Em Roma, quem deixa ingresso pra última hora fica de fora. Eu fiquei duas vezes.
+2. A primeira foi no Coliseu. O subterrâneo abre trinta dias antes, e eu perdi. É lá embaixo que gladiadores e animais esperavam pra subir pra arena. Sobrou a arena.
+3. Pra compensar, o Natal foi um acerto: Christmas World, na Villa Borghese. Dezoito euros por pessoa, com atração e comida de vários países da Europa.
+4. A segunda foi no Vaticano. A Capela Sistina esgotou.
+5. Mas chegar cedo salvou o dia. Oito e vinte da manhã, Praça São Pedro sem fila. O menor país do mundo, vazio.
+6. O último erro foi a hospedagem. Perto do Coliseu tinha metrô e ônibus, mas comer bem e mais barato era em Trastevere ou perto da Piazza Navona.
+7. Lá em cima de Trastevere, na Praça Garibaldi, foi o melhor acerto: pôr do sol, um vinho, Roma inteira lá embaixo, e depois jantar no bairro.
+8. Marca quem vai contigo pra Roma.
+```
+
+| Tempo | # | Imagem | Transição / som |
+|---|---|---|---|
+| 0–4 s | 1 | Garrafal sobre o Coliseu por fora (IMG_5255) | `keen` no corte |
+| 4–15 s | 2 | Coliseu → piso da arena (IMG_5260/5261) | **Mergulho para baixo** · `PDX_ar_longo` |
+| 15–23 s | 3 | Christmas World (IMG_5213–5240) | seco · `PDX_impacto` em "dezoito euros" |
+| 23–26 s | 4 | Muros do Vaticano + "ESGOTADO" | seco · `PDX_impacto` |
+| 26–33 s | 5 | Praça São Pedro vazia (IMG_5387–5407) | **Luz de passagem** em "Mas" |
+| 33–41 s | 6 | Perto do Coliseu (IMG_5058) → Trastevere | **Chicote** · `PDX_swish` |
+| 41–53 s | 7 | Gianicolo (IMG_5508–5540) → jantar (IMG_5541) | seco (≥ 1,5 s depois do chicote) · ambiente do mirante |
+| 53–56 s | 8 | Plano do gancho (loop) + placa **MARCA QUEM VAI CONTIGO PRA / ROMA →** | *clack* |
+
+**Sinal:** envios e comentários (marcar alguém é o envio dentro do post) e retenção (o gancho promete "duas vezes", que só fecha aos 26 s). Narração corrida, sem "erro um/acerto um": mais história, menos lista. **A confirmar:** "o melhor acerto" é opinião do Diego.
