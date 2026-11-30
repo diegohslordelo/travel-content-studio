@@ -1,4 +1,4 @@
-# Itália · "3 erros e 3 acertos" · Roteiro (Narrado) · v1 (rascunho para o Diego corrigir)
+# Itália · "3 erros e 3 acertos" · Roteiro (Narrado) · v1.1 (rascunho para o Diego corrigir)
 
 **Formato:** Narrado (Trello, Formato viral validado 04) · **Duração estimada:** ≈ 40 s · **DS só no CTA** (CLAUDE.md, 6).
 **Status:** rascunho de 30/11/2026, montado com o que o repositório sabe da viagem (`acervo/italia/linha_do_tempo.md`, `reels/florenca-multa/`). Tudo marcado **[a confirmar]** depende do Diego. A transcrição do acervo é automática e ninguém ouviu.
@@ -79,9 +79,33 @@ Estrutura do Trello aplicada em ciclos: cada cidade traz um erro (conflito/jeito
 
 **Sinal que favorece:** salvamentos (lista de referência). Menos contraste que a A: os 3 erros seguidos podem soar repetitivos e o gancho é de lista, mais genérico.
 
+## Opção C · I.H.C., contraste "cobrou × deu de graça"
+
+```
+1. A Itália me cobrou duzentos euros por uma bobeira. E me deu de graça a melhor noite do ano.
+2. Se você acha que viagem planejada não dá errado, eu também achava.
+3. Roma: cheguei na véspera do Jubileu sem pesquisar nada. Mais de três mil obras na cidade.
+4. Mas o Coliseu às oito e quarenta da manhã compensou.
+5. Florença: ônibus lotado, correria pro trem, ninguém pagou. Fiscal. Quarenta euros por pessoa, cinco pessoas.
+6. Dois dias antes, o pôr do sol lá de cima não custou nada.
+7. Veneza: mais de quatrocentas pontes, e eu com duas malas na mão.
+8. E aí, meia-noite: fogos em cima da água. A melhor noite do ano.
+9. Viagem boa não é a que não dá errado. É a que você sabe o que evitar. Manda pra quem vai pra Itália.
+```
+
+| Tempo | I.H.C. | Fala | Imagem | Transição / som |
+|---|---|---|---|---|
+| 0–4,5 s | Gancho | 1 | Garrafal: linha 1 sobre o talão "200 €", linha 2 sobre os fogos | `keen` no corte |
+| 4,5–7 s | Identificação | 2 | Família com malas em Florença | Corte seco |
+| 7–26 s | História (conflito → alívio, 3 vezes) | 3–7 | Andaimes → Coliseu → talão → pôr do sol → malas na ponte | Chicote Roma → Florença; Luz de passagem no pôr do sol; `PDX_impacto` nos números |
+| 26–31 s | Virada | 8 | Fogos | `PDX_riser` + Mergulho; som real dos fogos |
+| 31–37 s | Conteúdo + CTA | 9 | Loop no plano do gancho + placa DS | *clack* |
+
+**Sinal que favorece:** envios e replay (o gancho promete a "melhor noite", que só aparece no fim). **A confirmar:** "ônibus lotado" e "melhor noite do ano" são opinião/relato do Diego; o pôr do sol foi em 29/12 e a multa em 31/12, por isso "Dois dias antes".
+
 ## Recomendação
 
-**Opção A.** O gancho tem número concreto e real (200 €) e abre um loop; a alternância erro/acerto é o "contraste constante" que o Trello aponta como o motor do Narrado; e a ordem real da viagem fecha no ponto de maior emoção (a virada do ano).
+**Opção A**, com a C como teste de gancho (mesmo formato, uma variável: o gancho; referência de conteúdo, 8.3). O gancho tem número concreto e real (200 €) e abre um loop; a alternância erro/acerto é o "contraste constante" que o Trello aponta como o motor do Narrado; e a ordem real da viagem fecha no ponto de maior emoção (a virada do ano).
 
 ## A confirmar (Diego)
 
