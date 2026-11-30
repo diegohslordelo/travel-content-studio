@@ -173,3 +173,38 @@ Gancho #1; Natal vira **acerto extra** (nem todo mundo viaja no fim do ano); ent
 
 **Cortes para caber em 60 s:** "ou perto da Piazza Navona" saiu do erro três; "atração" saiu do acerto extra; "e os animais" saiu do erro um. Se a gravação passar de 60 s, o próximo corte é "da manhã" (bloco 6).
 **Dois mirantes ao pôr do sol:** o Pincio (25/12) e o Gianicolo (27/12). Para não repetir, o bloco 8 fala de vinho, vista e jantar, sem a palavra "pôr do sol".
+
+---
+
+# Versão v3 · texto corrido (pedido do Diego, 30/11/2026)
+
+Pedidos: erro do Coliseu mais completo; "sobrou a arena" vira compensação; **todo erro diz o que fazer para não cometê-lo**; sem "erro um / acerto um", narração corrida. Duração: ≈ 175 palavras; a 3,0 palavras/s ≈ 60 s, no ritmo de áudio de WhatsApp (≈ 3,3/s) ≈ 54 s. **Medir na gravação**; se passar de 60 s, cortar nesta ordem: "dos Museus Vaticanos" (5), "direto" (2), "e depois" (8).
+
+```
+1. Três erros que você não vai cometer em Roma, porque eu já cometi por você. E três acertos pra copiar.
+2. O primeiro foi no Coliseu: eu não reservei o subterrâneo. Lá embaixo tem dois andares de túneis, jaulas e vinte e oito elevadores que subiam as feras direto pra arena. O ingresso abre trinta dias antes: compra no primeiro dia.
+3. Em compensação, a gente foi na arena, e lá de dentro dá pra sentir o tamanho real do Coliseu.
+4. E reserva um fim de tarde pro Terraço do Pincio: a Piazza del Popolo lá embaixo e o sol caindo do lado da cúpula de São Pedro.
+5. No Vaticano, a Capela Sistina esgotou. Compra no site oficial dos Museus Vaticanos assim que abrir a venda da tua data.
+6. O que salvou foi chegar cedo: oito e vinte, Praça São Pedro sem fila. O menor país do mundo, vazio.
+7. O último erro foi a hospedagem perto do Coliseu. Bem localizada, mas pra comer bem e mais barato, fica em Trastevere.
+8. E lá em cima de Trastevere, na Praça Garibaldi, um vinho com Roma inteira lá embaixo, e depois jantar no bairro.
+9. Se for no fim do ano, tem bônus: Christmas World, na Villa Borghese. Dezoito euros, com comida de vários países da Europa.
+10. Manda pra quem vai pra Roma.
+```
+
+| Tempo (≈) | # | Imagem | Transição / som |
+|---|---|---|---|
+| 0–6 s | 1 | Garrafal sobre o Coliseu por fora (IMG_5255) | `keen`, pico no corte depois de "por você" |
+| 6–17 s | 2 | Coliseu → do piso da arena olhando o subterrâneo (IMG_5260/5261); "28" pode entrar como número na linguagem do formato | **Mergulho para baixo** em "lá embaixo" · `PDX_ar_longo` (−6 dB) · `PDX_impacto` em "vinte e oito" (−4 dB) |
+| 17–22,5 s | 3 | A arena e as arquibancadas em plano aberto (IMG_5260–5285) | seco |
+| 22,5–30 s | 4 | Pincio: praça (IMG_5205/5213) → sol e cúpula (IMG_5215) | **Luz de passagem** · ambiente do terraço |
+| 30–36 s | 5 | Muros do Vaticano + "ESGOTADO" | seco · `PDX_impacto` em "esgotou" |
+| 36–41,5 s | 6 | Praça São Pedro vazia (IMG_5387–5407) | seco |
+| 41,5–47 s | 7 | Perto do Coliseu (IMG_5058) → Trastevere | **Chicote** em "Trastevere" · `PDX_swish` (−6 dB) |
+| 47–53 s | 8 | Gianicolo (IMG_5508–5540) → jantar (IMG_5541) | seco · ambiente do mirante |
+| 53–58 s | 9 | Christmas World (IMG_5226–5240) | seco |
+| 58–60 s | 10 | Plano do gancho (loop) + placa DS **MANDA PRA QUEM VAI PRA / ROMA →** | *clack* (−6 dB) |
+
+**Fontes do bloco 2:** subterrâneo (hipogeu) em dois níveis de corredores, jaulas e máquinas; **28 elevadores** no período flaviano, segundo o Parco Archeologico del Colosseo ([colosseo.it](https://colosseo.it/en/?p=20446)); reconstrução de um elevador em 2015 ([Smithsonian](https://www.smithsonianmag.com/travel/how-ancient-romans-got-wild-animals-colosseum-180955580/), [History](https://www.history.com/articles/1500-years-later-killer-animal-elevator-returns-to-colosseum)). Depois do incêndio de 217 d.C. fontes citam até 60: o roteiro usa o número oficial (28).
+**Contexto verdadeiro:** o Pincio foi em 25/12 e a arena em 26/12; o bloco 4 é dica ("reserva um fim de tarde"), não sugere que foi no mesmo dia da arena. O Vaticano cedo e o Gianicolo foram no mesmo dia (27/12).
