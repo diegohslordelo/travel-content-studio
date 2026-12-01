@@ -29,3 +29,37 @@ Ir pra Barcelona é muito caro? Nem sempre. 👀
 
 #barcelona #viagemeuropa #viagembarata #dicasdeviagem #primeirodia
 ```
+
+## YouTube Shorts
+
+Título com até 100 caracteres e 3 hashtags (`docs/FORMATOS_REELS.md`, 8; julgamento, não confirmado em fonte oficial). Dentro do limite de 5 hashtags (CLAUDE.md, 9). No YouTube, "seguir" vira inscrever-se no canal.
+
+Título (59 caracteres):
+
+```
+Ir pra Barcelona é muito caro? 9 lugares pra ver de graça 💸
+```
+
+Descrição:
+
+```
+Ir pra Barcelona é muito caro? Nem sempre. 👀
+
+9 lugares famosos que dá pra ver sem pagar nada:
+• Sagrada Família (a vista de fora)
+• Montjuïc
+• Barceloneta
+• Arco do Triunfo
+• Parc da Cidadela
+• La Rambla
+• Muro do Beijo
+• Catedral de Barcelona (por fora)
+• Casa Batlló e Casa Milà (por fora)
+
+0 euros em todos. 💸
+
+💾 Salva esse Short pra montar o seu roteiro.
+🔔 Se inscreve no canal pra chegar sabendo quanto custa, o que evitar e o que vale a pena.
+
+#barcelona #viagemeuropa #dicasdeviagem
+```
