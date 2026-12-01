@@ -1,145 +1,738 @@
 {
-  "reel": "roma-erros-acertos",
-  "revisao": "rev1",
-  "formato": "Narrado (Trello 04), estrutura Jeito Errado × Jeito Certo em ciclos; padrão de edição de 19/11/2026",
-  "fps": 30,
-  "largura": 1080,
-  "altura": 1920,
-  "cauda_cta_s": 1.6,
-  "corte_antes_da_palavra_s": 0.04,
-
-  "voz": {
-    "lufs_alvo": -16.0,
-    "folga_inicio_s": 0.06,
-    "folga_fim_s": 0.12,
-    "ordem": ["09", "02", "03", "04", "05", "06", "01", "07", "08", "10"],
-    "blocos": {
-      "01": {"arquivo": "narracao/bloco01.m4a", "drive_id": "1yS3-L_x54trBzUs3lXY8e5KIv71I8rId", "nome_drive": "Praça Ernesto Lebram.m4a", "fala": [0.429, 7.253]},
-      "02": {"arquivo": "narracao/bloco02.m4a", "drive_id": "1_k_rexdZeCOKuzFZGM3JnfsVKhUhwUJp", "nome_drive": "Praça Ernesto Lebram 2.m4a", "fala": [1.371, 11.902]},
-      "03": {"arquivo": "narracao/bloco03.m4a", "drive_id": "1TU0a7rAbR5OU3d7jnRzJHtuV1kKdkEfv", "nome_drive": "Praça Ernesto Lebram 3.m4a", "fala": [0.482, 3.308]},
-      "04": {"arquivo": "narracao/bloco04.m4a", "drive_id": "1XZFbeDQDyDxUeYpRUxYneLLEdEF_YOBh", "nome_drive": "Praça Ernesto Lebram 4.m4a", "fala": [2.046, 7.490]},
-      "05": {"arquivo": "narracao/bloco05.m4a", "drive_id": "1iQhiCtjfnZqHRXx_dZgy3nUF15MHAZkd", "nome_drive": "Praça Ernesto Lebram 5.m4a", "fala": [0.867, 7.965]},
-      "06": {"arquivo": "narracao/bloco06.m4a", "drive_id": "1-IQr5oLYyv1BPiZ3-cF_9MhKzeuGTDXD", "nome_drive": "Praça Ernesto Lebram 6.m4a", "fala": [0.8115, 10.686]},
-      "07": {"arquivo": "narracao/bloco07.m4a", "drive_id": "1WUYY_k-dyuuWJTUtkGbBJwN1n8_6VQls", "nome_drive": "Praça Ernesto Lebram 7.m4a", "fala": [0.647, 8.100]},
-      "08": {"arquivo": "narracao/bloco08.m4a", "drive_id": "1nNGfNXbSqaYQlSlOyEt_OXdic1pbc9yT", "nome_drive": "Praça Ernesto Lebram 8.m4a", "fala": [0.7015, 8.140]},
-      "09": {"arquivo": "narracao/bloco09.m4a", "drive_id": "12vESI5DbhII0W4382IOC6Y6FHxb90id9", "nome_drive": "Praça Ernesto Lebram 9.m4a", "fala": [0.462, 5.175]},
-      "10": {"arquivo": "narracao/bloco10.m4a", "drive_id": "1NqHGTicStTwlA5LDsl0H4dm54CqXB1ne", "nome_drive": "Praça Ernesto Lebram 10.m4a", "fala": [0.228, 2.869]}
+ "reel": "roma-erros-acertos",
+ "revisao": "rev1",
+ "formato": "Narrado (Trello 04), estrutura Jeito Errado × Jeito Certo em ciclos; padrão de edição de 19/11/2026",
+ "fps": 30,
+ "largura": 1080,
+ "altura": 1920,
+ "cauda_cta_s": 1.6,
+ "corte_antes_da_palavra_s": 0.04,
+ "voz": {
+  "lufs_alvo": -16.0,
+  "folga_inicio_s": 0.06,
+  "folga_fim_s": 0.12,
+  "ordem": [
+   "09",
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "01",
+   "07",
+   "08",
+   "10"
+  ],
+  "blocos": {
+   "01": {
+    "arquivo": "narracao/bloco01.m4a",
+    "drive_id": "1yS3-L_x54trBzUs3lXY8e5KIv71I8rId",
+    "nome_drive": "Praça Ernesto Lebram.m4a",
+    "fala": [
+     0.429,
+     7.253
+    ]
+   },
+   "02": {
+    "arquivo": "narracao/bloco02.m4a",
+    "drive_id": "1_k_rexdZeCOKuzFZGM3JnfsVKhUhwUJp",
+    "nome_drive": "Praça Ernesto Lebram 2.m4a",
+    "fala": [
+     1.371,
+     11.902
+    ]
+   },
+   "03": {
+    "arquivo": "narracao/bloco03.m4a",
+    "drive_id": "1TU0a7rAbR5OU3d7jnRzJHtuV1kKdkEfv",
+    "nome_drive": "Praça Ernesto Lebram 3.m4a",
+    "fala": [
+     0.482,
+     3.308
+    ]
+   },
+   "04": {
+    "arquivo": "narracao/bloco04.m4a",
+    "drive_id": "1XZFbeDQDyDxUeYpRUxYneLLEdEF_YOBh",
+    "nome_drive": "Praça Ernesto Lebram 4.m4a",
+    "fala": [
+     2.046,
+     7.49
+    ]
+   },
+   "05": {
+    "arquivo": "narracao/bloco05.m4a",
+    "drive_id": "1iQhiCtjfnZqHRXx_dZgy3nUF15MHAZkd",
+    "nome_drive": "Praça Ernesto Lebram 5.m4a",
+    "fala": [
+     0.867,
+     7.965
+    ]
+   },
+   "06": {
+    "arquivo": "narracao/bloco06.m4a",
+    "drive_id": "1-IQr5oLYyv1BPiZ3-cF_9MhKzeuGTDXD",
+    "nome_drive": "Praça Ernesto Lebram 6.m4a",
+    "fala": [
+     0.8115,
+     10.686
+    ]
+   },
+   "07": {
+    "arquivo": "narracao/bloco07.m4a",
+    "drive_id": "1WUYY_k-dyuuWJTUtkGbBJwN1n8_6VQls",
+    "nome_drive": "Praça Ernesto Lebram 7.m4a",
+    "fala": [
+     0.647,
+     8.1
+    ]
+   },
+   "08": {
+    "arquivo": "narracao/bloco08.m4a",
+    "drive_id": "1nNGfNXbSqaYQlSlOyEt_OXdic1pbc9yT",
+    "nome_drive": "Praça Ernesto Lebram 8.m4a",
+    "fala": [
+     0.7015,
+     8.14
+    ]
+   },
+   "09": {
+    "arquivo": "narracao/bloco09.m4a",
+    "drive_id": "12vESI5DbhII0W4382IOC6Y6FHxb90id9",
+    "nome_drive": "Praça Ernesto Lebram 9.m4a",
+    "fala": [
+     0.462,
+     5.175
+    ]
+   },
+   "10": {
+    "arquivo": "narracao/bloco10.m4a",
+    "drive_id": "1NqHGTicStTwlA5LDsl0H4dm54CqXB1ne",
+    "nome_drive": "Praça Ernesto Lebram 10.m4a",
+    "fala": [
+     0.228,
+     2.869
+    ]
+   }
+  },
+  "nota_fala": "Início e fim da fala medidos com silencedetect (−38 dB, 120 ms). Nenhuma palavra é cortada e a voz não é acelerada."
+ },
+ "correcoes_legenda": [
+  {
+   "bloco": "02",
+   "palavra": "aulas",
+   "texto": "jaulas",
+   "motivo": "Whisper ouviu 'de aulas'; o roteiro e o contexto dizem 'jaulas'. Conferir na escuta."
+  },
+  {
+   "bloco": "01",
+   "palavra": "Praça",
+   "texto": "praça",
+   "motivo": "nome comum (a praça de São Pedro)"
+  }
+ ],
+ "fontes_video": {
+  "IMG_5252": {
+   "arquivo": "acervo/IMG_5252.MOV",
+   "drive_id": "1iz3nebBO-FTpnMyihiJ5MXyP629O7Yc3",
+   "o_que": "26/12/2024 08:49, caminho até o Coliseu"
+  },
+  "IMG_5205": {
+   "arquivo": "acervo/IMG_5205.MOV",
+   "drive_id": "14v4UbLhqApYe6op8nsKT7VyCll0k5AVx",
+   "o_que": "25/12/2024 15:58, Terraço do Pincio: sol e Piazza del Popolo"
+  },
+  "IMG_5206": {
+   "arquivo": "acervo/IMG_5206.MOV",
+   "drive_id": "1eAyh6B5k6gSKohMVHOi-lOAfRM4h7Uqm",
+   "o_que": "25/12/2024 15:59, Pincio: o sol ao lado da cúpula de São Pedro"
+  },
+  "IMG_5261": {
+   "arquivo": "acervo/IMG_5261.MOV",
+   "drive_id": "1aCcGtx7HBmBbeCk8yi5kfjWab0r025D4",
+   "o_que": "26/12/2024 09:20, dentro do Coliseu, olhando o subterrâneo"
+  },
+  "IMG_5260": {
+   "arquivo": "acervo/IMG_5260.MOV",
+   "drive_id": "1FPp_Q3IO3AfpiUkUzEMy_eqt7lC89sld",
+   "o_que": "26/12/2024 09:16, na arena"
+  },
+  "IMG_5278": {
+   "arquivo": "acervo/IMG_5278.MOV",
+   "drive_id": "1YYs6eImMz9NcBXlMxdW0EqYTKDcLfYnC",
+   "o_que": "26/12/2024 10:15, panorama do Coliseu por dentro"
+  },
+  "IMG_5213": {
+   "arquivo": "acervo/IMG_5213.MOV",
+   "drive_id": "1Oq3wErv2Mv90in2N33o-PpSajBajM3vB",
+   "o_que": "25/12/2024 16:05, jardim do Pincio no fim de tarde"
+  },
+  "IMG_5387": {
+   "arquivo": "acervo/IMG_5387.MOV",
+   "drive_id": "10wg7eWkKnCEu0FsP5BLObaLrrky7GbM0",
+   "o_que": "27/12/2024 08:22, Praça São Pedro vazia"
+  },
+  "IMG_5392": {
+   "arquivo": "acervo/IMG_5392.MOV",
+   "drive_id": "1cRDA1rXCVuIv6Bm1ZkvclVpOgzUXDCIV",
+   "o_que": "27/12/2024 08:25, fonte e colunata da Praça São Pedro"
+  },
+  "IMG_5407": {
+   "arquivo": "acervo/IMG_5407.MOV",
+   "drive_id": "1pN0hUu1pr6cN0z1U-UlWAfuhmabP_bT5",
+   "o_que": "27/12/2024 08:51, dentro da Basílica de São Pedro"
+  },
+  "IMG_5251": {
+   "arquivo": "acervo/IMG_5251.MOV",
+   "drive_id": "1Bar7RSvxpq91sPadVe_jTzwX_MRtQtjR",
+   "o_que": "26/12/2024 08:46, rua perto da hospedagem, ao lado do Coliseu"
+  },
+  "IMG_5255": {
+   "arquivo": "acervo/IMG_5255.MOV",
+   "drive_id": "1olw43snD4OIwD5LHYW_acF7rWB776Vmq",
+   "o_que": "26/12/2024 08:54, fachada do Coliseu"
+  },
+  "IMG_5133": {
+   "arquivo": "acervo/IMG_5133.MOV",
+   "drive_id": "1hxn6zlySDepI0k4PLhiIzuELZ_vtM0hL",
+   "o_que": "25/12/2024 11:20, Piazza Navona"
+  },
+  "IMG_5519": {
+   "arquivo": "acervo/IMG_5519.MOV",
+   "drive_id": "1NkJ4o7uX6Y-hya8IHhvDlKuDQVHlRHTM",
+   "o_que": "27/12/2024 16:29, Praça Garibaldi (Gianicolo), vista de Roma"
+  },
+  "IMG_5508": {
+   "arquivo": "acervo/IMG_5508.MOV",
+   "drive_id": "1OA5p9MLezZbNvAfrY0B54QhKcBLYuvyr",
+   "o_que": "27/12/2024 15:40, subindo o Gianicolo no fim de tarde"
+  },
+  "IMG_5537": {
+   "arquivo": "acervo/IMG_5537.MOV",
+   "drive_id": "15Mbr3_YNiB4U0vJIpk4SFO9orvD89Zag",
+   "o_que": "27/12/2024 17:50, Gianicolo à noite, bebendo"
+  },
+  "IMG_5151": {
+   "arquivo": "acervo/IMG_5151.MOV",
+   "drive_id": "1FCP8LwfyR9uoFTVs30ozlDYaslPoALWr",
+   "o_que": "25/12/2024 12:18, Ponte Sisto (ponte para Trastevere)"
+  },
+  "IMG_5540": {
+   "arquivo": "acervo/IMG_5540.MOV",
+   "drive_id": "1Gd4o42gL1cmkopKLVW9gSbjLHRGxb0Rs",
+   "o_que": "27/12/2024 18:01, Roma à noite do alto do Gianicolo"
+  }
+ },
+ "fontes_foto": {
+  "hipogeu_corredores": {
+   "arquivo": "web/Corridors_of_the_Colosseum_hypogeum.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Corridors_of_the_Colosseum_hypogeum.jpg",
+   "licenca": "CC0"
+  },
+  "hipogeu_de_cima": {
+   "arquivo": "web/Hypogeum_of_the_Colosseum_seen_from_above_Rome.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hypogeum_of_the_Colosseum_seen_from_above,_Rome.jpg",
+   "licenca": "CC0"
+  },
+  "museu_vaticano": {
+   "arquivo": "web/Spiral_staircase_in_the_Vatican_Museums_from_bottom_02.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Spiral_staircase_in_the_Vatican_Museums_from_bottom_02.jpg",
+   "licenca": "CC0"
+  },
+  "capela_sistina": {
+   "arquivo": "web/Vatican_Ceiling_of_Sistine_Chapel_by_Michelangelo_9809559286_.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vatican_Ceiling_of_Sistine_Chapel_by_Michelangelo_(9809559286).jpg",
+   "licenca": "CC0"
+  },
+  "trastevere": {
+   "arquivo": "web/Trastevere_street_Rome_Italy.jpg",
+   "girar": 90,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Trastevere_street,_Rome,_Italy.jpg",
+   "licenca": "CC BY-SA 4.0 (Alessandro Cossu): crédito na legenda do post"
+  }
+ },
+ "cenas": [
+  {
+   "id": "g1",
+   "em": "b09:^",
+   "tipo": "video",
+   "fonte": "IMG_5252",
+   "src": 0.25,
+   "o_que": "gancho: Diego caminhando até o Coliseu"
+  },
+  {
+   "id": "g2",
+   "em": "b09:e",
+   "tipo": "video",
+   "fonte": "IMG_5205",
+   "src": 4.0,
+   "o_que": "gancho: 'e três acertos' sobre o sol do Pincio"
+  },
+  {
+   "id": "s03",
+   "em": "b02:^",
+   "tipo": "video",
+   "fonte": "IMG_5261",
+   "src": 8.0,
+   "saida": "mergulho",
+   "foco": [
+    0.5,
+    0.66
+   ],
+   "o_que": "Coliseu por dentro e o subterrâneo lá embaixo"
+  },
+  {
+   "id": "s04",
+   "em": "b02:lá",
+   "tipo": "foto",
+   "fonte": "hipogeu_corredores",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "entrada": "mergulho",
+   "o_que": "corredores do subterrâneo (CC0)"
+  },
+  {
+   "id": "s05",
+   "em": "b02:funcionava",
+   "tipo": "foto",
+   "fonte": "hipogeu_de_cima",
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "o_que": "o subterrâneo visto de cima (CC0)"
+  },
+  {
+   "id": "s06",
+   "em": "b02:Tem",
+   "tipo": "anim",
+   "anim": "Subterraneo",
+   "fundo": {
+    "video": "IMG_5261",
+    "src": 0.0
+   },
+   "beats": {
+    "dois": "b02:dois",
+    "tuneis": "b02:túneis",
+    "jaulas": "b02:aulas",
+    "n28": "b02:28",
+    "subem": "b02:subem",
+    "batalha": "b02:batalha"
+   }
+  },
+  {
+   "id": "s07",
+   "em": "b03:^",
+   "tipo": "anim",
+   "anim": "Calendario",
+   "fundo": {
+    "foto": "hipogeu_corredores"
+   },
+   "params": {
+    "dias": 30,
+    "rotulo": "SUBTERRÂNEO"
+   },
+   "beats": {
+    "num": "b03:30",
+    "carimbo": "b03:esgota"
+   }
+  },
+  {
+   "id": "s08",
+   "em": "b04:^",
+   "tipo": "video",
+   "fonte": "IMG_5260",
+   "src": 5.4,
+   "o_que": "a gente na arena"
+  },
+  {
+   "id": "s09",
+   "em": "b04:7",
+   "tipo": "anim",
+   "anim": "Calendario",
+   "fundo": {
+    "video": "IMG_5260",
+    "src": 8.0
+   },
+   "params": {
+    "dias": 7,
+    "rotulo": "ARENA"
+   },
+   "beats": {
+    "num": "b04:7"
+   }
+  },
+  {
+   "id": "s10",
+   "em": "b04:e",
+   "tipo": "video",
+   "fonte": "IMG_5278",
+   "src": 25.6,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "o_que": "o tamanho real do Coliseu"
+  },
+  {
+   "id": "s11",
+   "em": "b05:^",
+   "tipo": "video",
+   "fonte": "IMG_5213",
+   "src": 0.0,
+   "o_que": "fim de tarde no Pincio"
+  },
+  {
+   "id": "s12",
+   "em": "b05:Pincio",
+   "tipo": "video",
+   "fonte": "IMG_5205",
+   "src": 10.0,
+   "o_que": "Piazza del Popolo lá embaixo"
+  },
+  {
+   "id": "s13",
+   "em": "b05:e",
+   "tipo": "video",
+   "fonte": "IMG_5206",
+   "src": 2.7,
+   "o_que": "o sol caindo ao lado da cúpula de São Pedro"
+  },
+  {
+   "id": "s14",
+   "em": "b06:^",
+   "tipo": "foto",
+   "fonte": "museu_vaticano",
+   "cartao": true,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "o_que": "Museus Vaticanos (CC0): a foto inteira num cartão, para a espiral aparecer"
+  },
+  {
+   "id": "s15",
+   "em": "b06:Capela",
+   "tipo": "anim",
+   "anim": "CapelaSistina",
+   "fundo": {
+    "foto": "museu_vaticano"
+   },
+   "o_que": "ilustração própria (as mãos da Criação de Adão em traço): a foto CC0 da Sistina não baixou (Wikimedia com limite de acesso); trocar na REV2"
+  },
+  {
+   "id": "s16",
+   "em": "b06:programamos",
+   "tipo": "anim",
+   "anim": "SiteIngresso",
+   "fundo": {
+    "foto": "museu_vaticano"
+   },
+   "beats": {
+    "ingresso": "b06:ingresso",
+    "n60": "b06:60",
+    "esgotado": "b06:esgotando"
+   }
+  },
+  {
+   "id": "s17",
+   "em": "b06:Nas",
+   "tipo": "anim",
+   "anim": "MuitoCaro",
+   "fundo": {
+    "video": "IMG_5387",
+    "src": 6.0
+   },
+   "beats": {
+    "plataformas": "b06:plataformas",
+    "muito": "b06:muito",
+    "caro": "b06:caro"
+   }
+  },
+  {
+   "id": "s18",
+   "em": "b01:^",
+   "tipo": "video",
+   "fonte": "IMG_5387",
+   "src": 3.0,
+   "o_que": "chegar cedo no Vaticano"
+  },
+  {
+   "id": "s19",
+   "em": "b01:mas",
+   "tipo": "video",
+   "fonte": "IMG_5392",
+   "src": 0.0,
+   "o_que": "a praça vazia"
+  },
+  {
+   "id": "s20",
+   "em": "b01:na#2",
+   "tipo": "video",
+   "fonte": "IMG_5407",
+   "src": 36.0,
+   "o_que": "Basílica de São Pedro"
+  },
+  {
+   "id": "s21",
+   "em": "b07:^",
+   "tipo": "video",
+   "fonte": "IMG_5251",
+   "src": 0.0,
+   "o_que": "a rua da hospedagem, perto do Coliseu"
+  },
+  {
+   "id": "s22",
+   "em": "b07:Apesar",
+   "tipo": "video",
+   "fonte": "IMG_5255",
+   "src": 22.0,
+   "o_que": "do lado do monumento"
+  },
+  {
+   "id": "s23",
+   "em": "b07:seria",
+   "tipo": "video",
+   "fonte": "IMG_5133",
+   "src": 4.6,
+   "o_que": "Piazza Navona"
+  },
+  {
+   "id": "s24",
+   "em": "b07:ou",
+   "tipo": "video",
+   "fonte": "IMG_5151",
+   "src": 12.0,
+   "o_que": "PROVISÓRIO: Ponte Sisto, a ponte que leva a Trastevere (25/12/2024 12:18); trocar pela foto de Trastevere da internet"
+  },
+  {
+   "id": "s25",
+   "em": "b08:foi",
+   "tipo": "video",
+   "fonte": "IMG_5519",
+   "src": 0.0,
+   "o_que": "Praça Garibaldi"
+  },
+  {
+   "id": "s26",
+   "em": "b08:Nós",
+   "tipo": "video",
+   "fonte": "IMG_5508",
+   "src": 12.0,
+   "o_que": "final de tarde"
+  },
+  {
+   "id": "s27",
+   "em": "b08:tomar",
+   "tipo": "video",
+   "fonte": "IMG_5537",
+   "src": 14.6,
+   "o_que": "o vinho"
+  },
+  {
+   "id": "s28",
+   "em": "b08:e#2",
+   "tipo": "video",
+   "fonte": "IMG_5540",
+   "src": 1.6,
+   "o_que": "Roma inteira lá de cima"
+  },
+  {
+   "id": "cta",
+   "em": "b10:^",
+   "tipo": "video",
+   "fonte": "IMG_5252",
+   "src": 6.0,
+   "o_que": "CTA: volta ao caminho do Coliseu do gancho (loop)"
+  }
+ ],
+ "gancho": [
+  {
+   "ini": "b09:^",
+   "fim": "b09:porque",
+   "topo": 300,
+   "linhas": [
+    {
+     "texto": "3 ERROS",
+     "em": "b09:Três",
+     "tam": 270,
+     "destaque": true
     },
-    "nota_fala": "Início e fim da fala medidos com silencedetect (−38 dB, 120 ms). Nenhuma palavra é cortada e a voz não é acelerada."
+    {
+     "texto": "QUE VOCÊ NÃO VAI",
+     "em": "b09:que",
+     "tam": 130
+    },
+    {
+     "texto": "COMETER EM ROMA",
+     "em": "b09:cometer",
+     "tam": 120
+    }
+   ]
   },
-
-  "correcoes_legenda": [
-    {"bloco": "02", "palavra": "aulas", "texto": "jaulas", "motivo": "Whisper ouviu 'de aulas'; o roteiro e o contexto dizem 'jaulas'. Conferir na escuta."},
-    {"bloco": "01", "palavra": "Praça", "texto": "praça", "motivo": "nome comum (a praça de São Pedro)"}
-  ],
-
-  "fontes_video": {
-    "IMG_5252": {"arquivo": "acervo/IMG_5252.MOV", "drive_id": "1iz3nebBO-FTpnMyihiJ5MXyP629O7Yc3", "o_que": "26/12/2024 08:49, caminho até o Coliseu"},
-    "IMG_5205": {"arquivo": "acervo/IMG_5205.MOV", "drive_id": "14v4UbLhqApYe6op8nsKT7VyCll0k5AVx", "o_que": "25/12/2024 15:58, Terraço do Pincio: sol e Piazza del Popolo"},
-    "IMG_5206": {"arquivo": "acervo/IMG_5206.MOV", "drive_id": "1eAyh6B5k6gSKohMVHOi-lOAfRM4h7Uqm", "o_que": "25/12/2024 15:59, Pincio: o sol ao lado da cúpula de São Pedro"},
-    "IMG_5261": {"arquivo": "acervo/IMG_5261.MOV", "drive_id": "1aCcGtx7HBmBbeCk8yi5kfjWab0r025D4", "o_que": "26/12/2024 09:20, dentro do Coliseu, olhando o subterrâneo"},
-    "IMG_5260": {"arquivo": "acervo/IMG_5260.MOV", "drive_id": "1FPp_Q3IO3AfpiUkUzEMy_eqt7lC89sld", "o_que": "26/12/2024 09:16, na arena"},
-    "IMG_5278": {"arquivo": "acervo/IMG_5278.MOV", "drive_id": "1YYs6eImMz9NcBXlMxdW0EqYTKDcLfYnC", "o_que": "26/12/2024 10:15, panorama do Coliseu por dentro"},
-    "IMG_5213": {"arquivo": "acervo/IMG_5213.MOV", "drive_id": "1Oq3wErv2Mv90in2N33o-PpSajBajM3vB", "o_que": "25/12/2024 16:05, jardim do Pincio no fim de tarde"},
-    "IMG_5387": {"arquivo": "acervo/IMG_5387.MOV", "drive_id": "10wg7eWkKnCEu0FsP5BLObaLrrky7GbM0", "o_que": "27/12/2024 08:22, Praça São Pedro vazia"},
-    "IMG_5392": {"arquivo": "acervo/IMG_5392.MOV", "drive_id": "1cRDA1rXCVuIv6Bm1ZkvclVpOgzUXDCIV", "o_que": "27/12/2024 08:25, fonte e colunata da Praça São Pedro"},
-    "IMG_5407": {"arquivo": "acervo/IMG_5407.MOV", "drive_id": "1pN0hUu1pr6cN0z1U-UlWAfuhmabP_bT5", "o_que": "27/12/2024 08:51, dentro da Basílica de São Pedro"},
-    "IMG_5251": {"arquivo": "acervo/IMG_5251.MOV", "drive_id": "1Bar7RSvxpq91sPadVe_jTzwX_MRtQtjR", "o_que": "26/12/2024 08:46, rua perto da hospedagem, ao lado do Coliseu"},
-    "IMG_5255": {"arquivo": "acervo/IMG_5255.MOV", "drive_id": "1olw43snD4OIwD5LHYW_acF7rWB776Vmq", "o_que": "26/12/2024 08:54, fachada do Coliseu"},
-    "IMG_5133": {"arquivo": "acervo/IMG_5133.MOV", "drive_id": "1hxn6zlySDepI0k4PLhiIzuELZ_vtM0hL", "o_que": "25/12/2024 11:20, Piazza Navona"},
-    "IMG_5519": {"arquivo": "acervo/IMG_5519.MOV", "drive_id": "1NkJ4o7uX6Y-hya8IHhvDlKuDQVHlRHTM", "o_que": "27/12/2024 16:29, Praça Garibaldi (Gianicolo), vista de Roma"},
-    "IMG_5508": {"arquivo": "acervo/IMG_5508.MOV", "drive_id": "1OA5p9MLezZbNvAfrY0B54QhKcBLYuvyr", "o_que": "27/12/2024 15:40, subindo o Gianicolo no fim de tarde"},
-    "IMG_5537": {"arquivo": "acervo/IMG_5537.MOV", "drive_id": "15Mbr3_YNiB4U0vJIpk4SFO9orvD89Zag", "o_que": "27/12/2024 17:50, Gianicolo à noite, bebendo"},
-    "IMG_5151": {"arquivo": "acervo/IMG_5151.MOV", "drive_id": "1FCP8LwfyR9uoFTVs30ozlDYaslPoALWr", "o_que": "25/12/2024 12:18, Ponte Sisto (ponte para Trastevere)"},
-    "IMG_5540": {"arquivo": "acervo/IMG_5540.MOV", "drive_id": "1Gd4o42gL1cmkopKLVW9gSbjLHRGxb0Rs", "o_que": "27/12/2024 18:01, Roma à noite do alto do Gianicolo"}
+  {
+   "ini": "b09:porque",
+   "fim": "b09:e",
+   "topo": 300,
+   "linhas": [
+    {
+     "texto": "PORQUE EU JÁ",
+     "em": "b09:porque",
+     "tam": 165
+    },
+    {
+     "texto": "COMETI",
+     "em": "b09:cometi",
+     "tam": 300,
+     "destaque": true
+    },
+    {
+     "texto": "POR VOCÊ",
+     "em": "b09:por",
+     "tam": 240
+    }
+   ]
   },
-
-  "fontes_foto": {
-    "hipogeu_corredores": {"arquivo": "web/Corridors_of_the_Colosseum_hypogeum.jpg", "pagina": "https://commons.wikimedia.org/wiki/File:Corridors_of_the_Colosseum_hypogeum.jpg", "licenca": "CC0"},
-    "hipogeu_de_cima": {"arquivo": "web/Hypogeum_of_the_Colosseum_seen_from_above_Rome.jpg", "pagina": "https://commons.wikimedia.org/wiki/File:Hypogeum_of_the_Colosseum_seen_from_above,_Rome.jpg", "licenca": "CC0"},
-    "museu_vaticano": {"arquivo": "web/Spiral_staircase_in_the_Vatican_Museums_from_bottom_02.jpg", "pagina": "https://commons.wikimedia.org/wiki/File:Spiral_staircase_in_the_Vatican_Museums_from_bottom_02.jpg", "licenca": "CC0"},
-    "capela_sistina": {"arquivo": "web/Vatican_Ceiling_of_Sistine_Chapel_by_Michelangelo_9809559286_.jpg", "pagina": "https://commons.wikimedia.org/wiki/File:Vatican_Ceiling_of_Sistine_Chapel_by_Michelangelo_(9809559286).jpg", "licenca": "CC0"},
-    "trastevere": {"arquivo": "web/Trastevere_street_Rome_Italy.jpg", "girar": 90, "pagina": "https://commons.wikimedia.org/wiki/File:Trastevere_street,_Rome,_Italy.jpg", "licenca": "CC BY-SA 4.0 (Alessandro Cossu): crédito na legenda do post"}
+  {
+   "ini": "b09:e",
+   "fim": "b02:^",
+   "topo": 300,
+   "linhas": [
+    {
+     "texto": "E 3 ACERTOS",
+     "em": "b09:e",
+     "tam": 185,
+     "destaque": true
+    },
+    {
+     "texto": "PARA VOCÊ",
+     "em": "b09:para",
+     "tam": 210
+    },
+    {
+     "texto": "COPIAR",
+     "em": "b09:copiar",
+     "tam": 320
+    }
+   ]
+  }
+ ],
+ "transicoes": [
+  {
+   "tipo": "mergulho",
+   "em": "b02:lá",
+   "por_que": "'lá embaixo': a câmera desce para dentro do subterrâneo"
+  }
+ ],
+ "sons": [
+  {
+   "arquivo": "externos/keen.wav",
+   "em": "b02:^",
+   "alinhar": "pico",
+   "pico_s": 0.96,
+   "rel_db": -6,
+   "por_que": "fim do gancho (CLAUDE.md 12)"
   },
-
-  "cenas": [
-    {"id": "g1", "em": "b09:^", "tipo": "video", "fonte": "IMG_5252", "src": 0.25, "o_que": "gancho: Diego caminhando até o Coliseu"},
-    {"id": "g2", "em": "b09:e", "tipo": "video", "fonte": "IMG_5205", "src": 4.0, "o_que": "gancho: 'e três acertos' sobre o sol do Pincio"},
-    {"id": "s03", "em": "b02:^", "tipo": "video", "fonte": "IMG_5261", "src": 8.0, "saida": "mergulho", "foco": [0.5, 0.66], "o_que": "Coliseu por dentro e o subterrâneo lá embaixo"},
-    {"id": "s04", "em": "b02:lá", "tipo": "foto", "fonte": "hipogeu_corredores", "zoom": [1.0, 1.08], "entrada": "mergulho", "o_que": "corredores do subterrâneo (CC0)"},
-    {"id": "s05", "em": "b02:funcionava", "tipo": "foto", "fonte": "hipogeu_de_cima", "zoom": [1.1, 1.0], "o_que": "o subterrâneo visto de cima (CC0)"},
-    {"id": "s06", "em": "b02:Tem", "tipo": "anim", "anim": "Subterraneo", "fundo": {"video": "IMG_5261", "src": 0.0}, "beats": {"dois": "b02:dois", "tuneis": "b02:túneis", "jaulas": "b02:aulas", "n28": "b02:28", "subem": "b02:subem", "batalha": "b02:batalha"}},
-    {"id": "s07", "em": "b03:^", "tipo": "anim", "anim": "Calendario", "fundo": {"foto": "hipogeu_corredores"}, "params": {"dias": 30, "rotulo": "SUBTERRÂNEO"}, "beats": {"num": "b03:30", "carimbo": "b03:esgota"}},
-    {"id": "s08", "em": "b04:^", "tipo": "video", "fonte": "IMG_5260", "src": 5.4, "o_que": "a gente na arena"},
-    {"id": "s09", "em": "b04:7", "tipo": "anim", "anim": "Calendario", "fundo": {"video": "IMG_5260", "src": 8.0}, "params": {"dias": 7, "rotulo": "ARENA"}, "beats": {"num": "b04:7"}},
-    {"id": "s10", "em": "b04:e", "tipo": "video", "fonte": "IMG_5278", "src": 25.6, "zoom": [1.1, 1.0], "o_que": "o tamanho real do Coliseu"},
-    {"id": "s11", "em": "b05:^", "tipo": "video", "fonte": "IMG_5213", "src": 0.0, "entrada": "luz", "o_que": "fim de tarde no Pincio"},
-    {"id": "s12", "em": "b05:Pincio", "tipo": "video", "fonte": "IMG_5205", "src": 10.0, "o_que": "Piazza del Popolo lá embaixo"},
-    {"id": "s13", "em": "b05:e", "tipo": "video", "fonte": "IMG_5206", "src": 2.7, "o_que": "o sol caindo ao lado da cúpula de São Pedro"},
-    {"id": "s14", "em": "b06:^", "tipo": "foto", "fonte": "museu_vaticano", "cartao": true, "zoom": [1.0, 1.06], "o_que": "Museus Vaticanos (CC0): a foto inteira num cartão, para a espiral aparecer"},
-    {"id": "s15", "em": "b06:Capela", "tipo": "anim", "anim": "CapelaSistina", "fundo": {"foto": "museu_vaticano"}, "o_que": "ilustração própria (as mãos da Criação de Adão em traço): a foto CC0 da Sistina não baixou (Wikimedia com limite de acesso); trocar na REV2"},
-    {"id": "s16", "em": "b06:programamos", "tipo": "anim", "anim": "SiteIngresso", "fundo": {"foto": "museu_vaticano"}, "beats": {"ingresso": "b06:ingresso", "n60": "b06:60", "esgotado": "b06:esgotando"}},
-    {"id": "s17", "em": "b06:Nas", "tipo": "anim", "anim": "MuitoCaro", "fundo": {"video": "IMG_5387", "src": 6.0}, "beats": {"plataformas": "b06:plataformas", "muito": "b06:muito", "caro": "b06:caro"}},
-    {"id": "s18", "em": "b01:^", "tipo": "video", "fonte": "IMG_5387", "src": 3.0, "o_que": "chegar cedo no Vaticano"},
-    {"id": "s19", "em": "b01:mas", "tipo": "video", "fonte": "IMG_5392", "src": 0.0, "o_que": "a praça vazia"},
-    {"id": "s20", "em": "b01:na#2", "tipo": "video", "fonte": "IMG_5407", "src": 36.0, "o_que": "Basílica de São Pedro"},
-    {"id": "s21", "em": "b07:^", "tipo": "video", "fonte": "IMG_5251", "src": 0.0, "o_que": "a rua da hospedagem, perto do Coliseu"},
-    {"id": "s22", "em": "b07:Apesar", "tipo": "video", "fonte": "IMG_5255", "src": 22.0, "saida": "chicote", "o_que": "do lado do monumento"},
-    {"id": "s23", "em": "b07:seria", "tipo": "video", "fonte": "IMG_5133", "src": 4.6, "entrada": "chicote", "o_que": "Piazza Navona"},
-    {"id": "s24", "em": "b07:ou", "tipo": "video", "fonte": "IMG_5151", "src": 12.0, "o_que": "PROVISÓRIO: Ponte Sisto, a ponte que leva a Trastevere (25/12/2024 12:18); trocar pela foto de Trastevere da internet"},
-    {"id": "s25", "em": "b08:foi", "tipo": "video", "fonte": "IMG_5519", "src": 0.0, "entrada": "clarao", "o_que": "Praça Garibaldi"},
-    {"id": "s26", "em": "b08:Nós", "tipo": "video", "fonte": "IMG_5508", "src": 12.0, "o_que": "final de tarde"},
-    {"id": "s27", "em": "b08:tomar", "tipo": "video", "fonte": "IMG_5537", "src": 14.6, "o_que": "o vinho"},
-    {"id": "s28", "em": "b08:e#2", "tipo": "video", "fonte": "IMG_5540", "src": 1.6, "o_que": "Roma inteira lá de cima"},
-    {"id": "cta", "em": "b10:^", "tipo": "video", "fonte": "IMG_5252", "src": 6.0, "o_que": "CTA: volta ao caminho do Coliseu do gancho (loop)"}
-  ],
-
-  "gancho": [
-    {"ini": "b09:^", "fim": "b09:porque", "y": 560, "linhas": [
-      {"texto": "3 ERROS", "em": "b09:Três", "max": 260, "destaque": true},
-      {"texto": "QUE VOCÊ NÃO VAI", "em": "b09:que", "max": 120},
-      {"texto": "COMETER EM ROMA", "em": "b09:cometer", "max": 130}]},
-    {"ini": "b09:porque", "fim": "b09:e", "y": 560, "linhas": [
-      {"texto": "PORQUE EU JÁ", "em": "b09:porque", "max": 140},
-      {"texto": "COMETI", "em": "b09:cometi", "max": 270, "destaque": true},
-      {"texto": "POR VOCÊ", "em": "b09:por", "max": 160}]},
-    {"ini": "b09:e", "fim": "b02:^", "y": 560, "linhas": [
-      {"texto": "E 3 ACERTOS", "em": "b09:e", "max": 190, "destaque": true},
-      {"texto": "PARA VOCÊ", "em": "b09:para", "max": 140},
-      {"texto": "COPIAR", "em": "b09:copiar", "max": 270}]}
-  ],
-
-  "transicoes": [
-    {"tipo": "mergulho", "em": "b02:lá", "por_que": "'lá embaixo': a câmera desce para dentro do subterrâneo"},
-    {"tipo": "luz", "em": "b05:^", "por_que": "virada do erro para o acerto do fim de tarde: a luz do sol do Pincio"},
-    {"tipo": "chicote", "em": "b07:seria", "por_que": "troca de bairro: do Coliseu para a Piazza Navona"},
-    {"tipo": "clarao", "em": "b08:foi", "por_que": "par da Luz de passagem (10.4): o último acerto, de novo no fim de tarde"}
-  ],
-
-  "sons": [
-    {"arquivo": "externos/keen.wav", "em": "b02:^", "alinhar": "pico", "pico_s": 0.96, "rel_db": -6, "por_que": "fim do gancho (CLAUDE.md 12)"},
-    {"arquivo": "externos/PDX_ar_longo.wav", "em": "b02:lá", "alinhar": "pico", "rel_db": -6, "por_que": "Mergulho"},
-    {"arquivo": "externos/PDX_impacto.wav", "em": "b02:28", "alinhar": "inicio", "rel_db": -4, "por_que": "número 28"},
-    {"arquivo": "externos/PDX_impacto.wav", "em": "b02:batalha", "alinhar": "inicio", "rel_db": -8, "por_que": "alçapões abrem"},
-    {"arquivo": "externos/PDX_impacto.wav", "em": "b03:esgota", "alinhar": "inicio", "rel_db": -4, "por_que": "carimbo ESGOTADO"},
-    {"arquivo": "externos/PDX_pagina.wav", "em": "b04:7", "alinhar": "inicio", "rel_db": -8, "por_que": "calendário 7 dias"},
-    {"arquivo": "externos/PDX_ar_longo.wav", "em": "b05:^", "alinhar": "pico", "desloc_s": -0.067, "rel_db": -6, "por_que": "Luz de passagem (pico do som no 1º quadro do pico de luz)"},
-    {"arquivo": "externos/PDX_pagina.wav", "em": "b06:60", "alinhar": "inicio", "rel_db": -8, "por_que": "60 dias"},
-    {"arquivo": "externos/PDX_impacto.wav", "em": "b06:esgotando", "alinhar": "inicio", "rel_db": -4, "por_que": "carimbo ESGOTADO"},
-    {"arquivo": "externos/PDX_impacto.wav", "em": "b06:muito", "alinhar": "inicio", "rel_db": -6, "por_que": "MUITO CARO"},
-    {"arquivo": "externos/PDX_swish.wav", "em": "b07:seria", "alinhar": "pico", "rel_db": -6, "por_que": "Chicote"},
-    {"arquivo": "PD_clack_v1.wav", "em": "cta:placa", "desloc_s": 0.28, "alinhar": "inicio", "rel_db": -6, "por_que": "clack da placa no CTA (único som do DS)"}
-  ],
-
-  "cta": {
-    "em": "b10:^",
-    "placa_atraso_s": 0.25,
-    "rotulo": "MANDA PRA QUEM VAI",
-    "destino": "CONHECER ROMA",
-    "legenda_ds": [["b10:^", "Já salva esse vídeo"], ["b10:e", "e manda pra quem vai"], ["b10:conhecer", "conhecer Roma com você."]]
+  {
+   "arquivo": "externos/PDX_ar_longo.wav",
+   "em": "b02:lá",
+   "alinhar": "pico",
+   "rel_db": -6,
+   "por_que": "Mergulho"
   },
-
-  "legenda": {"y": 1320, "max_palavras": 4, "max_caracteres": 24},
-
-  "fundo_animacao": {"opacidade": 0.38, "por_que": "Decisão do Diego (30/11/2026): animação sempre com imagem no fundo, com opacidade; nunca fundo preto liso"}
+  {
+   "arquivo": "externos/PDX_impacto.wav",
+   "em": "b02:28",
+   "alinhar": "inicio",
+   "rel_db": -4,
+   "por_que": "número 28"
+  },
+  {
+   "arquivo": "externos/PDX_impacto.wav",
+   "em": "b02:batalha",
+   "alinhar": "inicio",
+   "rel_db": -8,
+   "por_que": "alçapões abrem"
+  },
+  {
+   "arquivo": "externos/PDX_impacto.wav",
+   "em": "b03:esgota",
+   "alinhar": "inicio",
+   "rel_db": -4,
+   "por_que": "carimbo ESGOTADO"
+  },
+  {
+   "arquivo": "externos/PDX_pagina.wav",
+   "em": "b04:7",
+   "alinhar": "inicio",
+   "rel_db": -8,
+   "por_que": "calendário 7 dias"
+  },
+  {
+   "arquivo": "externos/PDX_pagina.wav",
+   "em": "b06:60",
+   "alinhar": "inicio",
+   "rel_db": -8,
+   "por_que": "60 dias"
+  },
+  {
+   "arquivo": "externos/PDX_impacto.wav",
+   "em": "b06:esgotando",
+   "alinhar": "inicio",
+   "rel_db": -4,
+   "por_que": "carimbo ESGOTADO"
+  },
+  {
+   "arquivo": "externos/PDX_impacto.wav",
+   "em": "b06:muito",
+   "alinhar": "inicio",
+   "rel_db": -6,
+   "por_que": "MUITO CARO"
+  },
+  {
+   "arquivo": "PD_clack_v1.wav",
+   "em": "cta:placa",
+   "desloc_s": 0.28,
+   "alinhar": "inicio",
+   "rel_db": -6,
+   "por_que": "clack da placa no CTA (único som do DS)"
+  }
+ ],
+ "cta": {
+  "em": "b10:^",
+  "placa_atraso_s": 0.25,
+  "rotulo": "MANDA PRA QUEM VAI",
+  "destino": "CONHECER ROMA",
+  "legenda_ds": [
+   [
+    "b10:^",
+    "Já salva esse vídeo"
+   ],
+   [
+    "b10:e",
+    "e manda pra quem vai"
+   ],
+   [
+    "b10:conhecer",
+    "conhecer Roma com você."
+   ]
+  ]
+ },
+ "legenda": {
+  "y": 1320,
+  "max_palavras": 4,
+  "max_largura_px": 800,
+  "nota": "Inter 800 66 px, centro x 540, y 1320; cada palavra fica âmbar quando é dita e assim fica (padrão dos Reels da Disney e de Roma); tempos do alinhamento forçado (alinhar.py)."
+ },
+ "fundo_animacao": {
+  "veu": 0.4,
+  "por_que": "Pedido do Diego (29 e 30/11/2026): animação nunca em fundo preto; imagem de Roma com véu #14120F a 40% (padrão do Reel de Roma de 29/11)."
+ },
+ "gancho_nota": "Padrão dos Reels da Disney (19/11) e de Roma (29/11): Anton, x 72, topo y 300, tamanho fixo por linha, sombra das letras, linha de peso em âmbar #E0AE5C; cada linha entra na palavra dita. Larguras medidas na fonte (fontTools): 821, 855, 866 · 845, 822, 842 · 844, 839, 838 px (≤ 872).",
+ "cor": {
+  "saida": "HDR HLG 10 bits (BT.2020, arib-std-b67), HEVC Main10, tag hvc1",
+  "por_que": "Pedido do Diego (30/11/2026): filmagens o mais fiéis ao real possível. Sem conversão de cor nas filmagens (como o Bruges REV2, 23/11/2026). Gráficos e fotos (SDR) entram pelo BT.2408 (branco SDR = 203 nits = 75% HLG)."
+ }
 }

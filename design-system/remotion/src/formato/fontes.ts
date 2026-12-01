@@ -33,6 +33,10 @@ export const FMT = {
   painel: "#1E1B17",
 } as const;
 
+/** Sombras das letras dos Reels do perfil (src/roma/estilo.ts e src/disney/estilo.ts, sem mudança de valor). Nada escurece a tela atrás do texto. */
+export const SOMBRA_LETRA = "0 2px 3px rgba(0,0,0,0.75), 0 3px 0 rgba(0,0,0,0.35), 0 4px 22px rgba(0,0,0,0.9), 0 0 40px rgba(0,0,0,0.45)";
+export const SOMBRA_TITULO = "0 3px 6px rgba(0,0,0,0.6), 0 6px 40px rgba(0,0,0,0.65), 0 0 80px rgba(0,0,0,0.35)";
+
 /** Contorno escuro nas letras (fica, CLAUDE.md 12): 8 sombras duras + 1 difusa. Sem caixa nem degradê atrás. */
 export const contorno = (px: number, difusa = 22): string =>
   [

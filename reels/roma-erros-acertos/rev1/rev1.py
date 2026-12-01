@@ -3,12 +3,14 @@
 
 Rode de dentro desta pasta:
     python3 rev1.py voz        # corta as 10 narrações na fala, junta na ordem do roteiro, loudness −16 LUFS
-    python3 rev1.py fotos      # só as fotos (sem refazer os vídeos)
-    python3 rev1.py midia      # cenas: HLG → SDR (técnico), 1080 × 1920, estabilização; fotos 9:16; sons
+    python3 alinhar.py         # alinhamento forçado palavra a palavra (wav2vec2) → _tmp/palavras.json
+    python3 rev1.py fotos      # fotos (9:16 ou cartão), fundos das animações e sons em _tmp/public
     python3 rev1.py props      # linha do tempo: palavras, cenas, gancho, legendas, sons e CTA → _tmp/props.json
-    python3 rev1.py render     # Remotion, composição "Narrado" (design-system/remotion)
-    python3 rev1.py master     # loudness do master: −14 LUFS integrados, pico ≤ −1 dBTP (DS V2, 4.6)
-    python3 rev1.py qa         # quadros de conferência, folha de contato e medidas
+    python3 rev1.py hdr        # trechos do acervo em HLG 10 bits, estabilizados, sem conversão de cor (hdr.py)
+    python3 rev1.py base       # trilha de imagem HDR (acervo + preto onde a cena é só gráfico)
+    python3 rev1.py render     # Remotion "Narrado", camada de gráficos com alfa (ProRes 4444) + voz e efeitos
+    python3 rev1.py master     # composição HDR (BT.2408), áudio −14 LUFS / −1 dBTP, versão SDR e prévia
+    python3 rev1.py qa         # quadros de conferência, folha de contato e capa (da versão SDR)
     python3 rev1.py tudo
 
 Entradas: rev1.json (decisões), transcricao_large-v3.json (palavras com tempo) e os brutos em ../fonte/
@@ -30,7 +32,8 @@ PUBLIC = os.path.join(TMP, "public")
 REMOTION = os.path.normpath(os.path.join(AQUI, "..", "..", "..", "design-system", "remotion"))
 SONS = os.path.normpath(os.path.join(AQUI, "..", "..", "..", "design-system", "sons"))
 SAIDA_BRUTA = os.path.join(TMP, "reel_sem_master.mp4")
-SAIDA = os.path.join(AQUI, "reel_roma-erros-acertos_rev1.mp4")
+SAIDA = os.path.join(AQUI, "reel_roma-erros-acertos_rev1_hdr.mp4")
+SAIDA_SDR = os.path.join(AQUI, "reel_roma-erros-acertos_rev1_sdr.mp4")
 PREVIA = os.path.join(AQUI, "reel_roma-erros-acertos_rev1_previa.mp4")
 CAPA = os.path.join(AQUI, "capa_roma-erros-acertos_rev1.jpg")
 CHROME = "/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell"
@@ -143,8 +146,9 @@ def voz():
 # ------------------------------------------------------------------ linha do tempo
 
 
-def linha_do_tempo(d):
-    """Palavras com tempo na linha do tempo do Reel (s) e início/fim de cada bloco."""
+def linha_do_tempo(d, usar_alinhamento=True):
+    """Palavras com tempo na linha do tempo do Reel (s) e início/fim de cada bloco.
+    Com _tmp/palavras.json (alinhar.py, wav2vec2), os tempos das palavras vêm do alinhamento forçado; senão, do Whisper."""
     with open(os.path.join(AQUI, "transcricao_large-v3.json"), encoding="utf-8") as f:
         tr = json.load(f)
     v = d["voz"]
@@ -170,6 +174,18 @@ def linha_do_tempo(d):
         blocos[b] = (t, t + o - i, lst)
         palavras += lst
         t += o - i
+    arq_al = os.path.join(TMP, "palavras.json")
+    if usar_alinhamento and os.path.exists(arq_al):
+        with open(arq_al, encoding="utf-8") as f:
+            al = json.load(f)
+        for b in v["ordem"]:
+            ab = [x for x in al if x["bloco"] == b]
+            lst = blocos[b][2]
+            if len(ab) != len(lst):
+                sys.exit(f"alinhamento do bloco {b} não bate com a transcrição ({len(ab)} × {len(lst)})")
+            for w, x in zip(lst, ab):
+                if x["fim"] > x["ini"]:
+                    w["ini"], w["fim"] = x["ini"], x["fim"]
     return blocos, palavras, t
 
 
@@ -341,6 +357,21 @@ def midia(so_fotos=False):
 # ------------------------------------------------------------------ props
 
 
+_INTER = None
+
+
+def largura_inter(txt, tam=66):
+    """Largura do texto em Inter 800 (avanço dos glifos, fontTools), como nos Reels da Disney e de Roma."""
+    global _INTER
+    if _INTER is None:
+        from fontTools.ttLib import TTFont
+
+        f = TTFont(os.path.join(REMOTION, "node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2"))
+        _INTER = (f.getBestCmap(), f["hmtx"].metrics, f["head"].unitsPerEm)
+    cmap, hm, upm = _INTER
+    return sum(hm[cmap.get(ord(c), cmap[ord("?")])][0] for c in txt) / upm * tam
+
+
 def agrupar_legenda(ws, max_pal, max_car):
     """Grupos de 1 a max_pal palavras, ≤ max_car caracteres, 1 linha. Custo mínimo por frase (FORMATOS_REELS 6):
     penaliza grupo longe de ~20 caracteres, grupo que termina em palavra funcional e grupo que atravessa pontuação."""
@@ -370,7 +401,7 @@ def agrupar_legenda(ws, max_pal, max_car):
         for i in range(max(0, j - max_pal), j):
             g = ws[i:j]
             txt = " ".join(w["t"] for w in g)
-            if len(txt) > max_car and j - i > 1:
+            if largura_inter(txt) > max_car and j - i > 1:
                 continue
             c = (len(txt) - 20) ** 2 / 40
             if norm(g[-1]["t"]) in funcionais and j < n:
@@ -415,7 +446,7 @@ def props():
             x["alcaDepois"] = ms(ALCA_CHICOTE)
         if c.get("fundo"):
             ext = "mp4" if "video" in c["fundo"] else "jpg"
-            x["params"] = dict(c.get("params", {}), fundo=f"fundo_{c['id']}.{ext}", fundoOpacidade=d["fundo_animacao"]["opacidade"])
+            x["params"] = dict(c.get("params", {}), fundo=f"fundo_{c['id']}.{ext}", veu=d["fundo_animacao"]["veu"])
         if c.get("cartao"):
             from PIL import Image
 
@@ -433,8 +464,8 @@ def props():
         gancho.append({
             "ini": ms(ancora(blocos, g["ini"], d)) if g["ini"] != "b09:^" else 0,
             "fim": ms(ancora(blocos, g["fim"], d)),
-            "y": g["y"],
-            "linhas": [{"texto": l["texto"], "em": ms(ancora(blocos, l["em"], d, palavra_exata=True)), "max": l["max"], "destaque": l.get("destaque", False)} for l in g["linhas"]],
+            "topo": g["topo"],
+            "linhas": [{"texto": l["texto"], "em": ms(ancora(blocos, l["em"], d, palavra_exata=True) - 0.04), "tam": l["tam"], "destaque": l.get("destaque", False)} for l in g["linhas"]],
         })
     # legenda do formato: blocos do meio (sem o gancho e sem o CTA)
     meio = [w for w in palavras if w["bloco"] not in ("09", "10")]
@@ -444,11 +475,12 @@ def props():
         ws = [w for w in meio if w["bloco"] == b]
         if not ws:
             continue
-        for g in agrupar_legenda(ws, L["max_palavras"], L["max_caracteres"]):
-            grupos.append({"ini": ms(g[0]["ini"]), "fim": ms(g[-1]["fim"]), "palavras": [{"t": w["t"], "ini": ms(w["ini"]), "fim": ms(w["fim"])} for w in g]})
-    for a, b in zip(grupos[:-1], grupos[1:]):
-        a["fim"] = min(b["ini"], a["fim"] + 350)
-    grupos[-1]["fim"] += 300
+        for g in agrupar_legenda(ws, L["max_palavras"], L["max_largura_px"]):
+            grupos.append({"ini": ms(g[0]["ini"] - 0.05), "fim": ms(g[-1]["fim"]), "palavras": [{"t": w["t"], "ini": ms(w["ini"]), "fim": ms(w["fim"])} for w in g]})
+    # como na Disney: o grupo fica até o próximo começar (se a pausa for < 0,6 s); senão, até 0,3 s depois da última palavra
+    for k, a in enumerate(grupos):
+        prox = grupos[k + 1]["ini"] if k + 1 < len(grupos) else None
+        a["fim"] = prox if prox is not None and prox - a["fim"] < 600 else a["fim"] + 300
     # sons
     voz_lufs, _ = lufs(os.path.join(PUBLIC, "voz.wav"))
     cta_ini = ancora(blocos, d["cta"]["em"], d)
@@ -486,6 +518,7 @@ def props():
         "gancho": gancho,
         "legendas": grupos,
         "legendaY": L["y"],
+        "camada": "graficos",
         "cta": {"ini": ms(cta_ini), "placaEm": ms(cta_ini + c["placa_atraso_s"]), "rotulo": c["rotulo"], "destino": c["destino"], "legendaDS": leg_ds},
     }
     with open(os.path.join(TMP, "props.json"), "w", encoding="utf-8") as f:
@@ -496,11 +529,81 @@ def props():
 # ------------------------------------------------------------------ render, master, qa
 
 
+# ------------------------------------------------------------------ HDR: filmagens fiéis ao original
+
+
+def q30(ms):
+    return round(ms * 30 / 1000)
+
+
+def hdr_cenas():
+    """Trechos do acervo em HLG 10 bits (hdr.py): cenas de vídeo e vídeos de fundo das animações, com o número exato de
+    quadros que a cena ocupa no Remotion. Sem conversão de cor."""
+    import hdr
+
+    d = carregar()
+    with open(os.path.join(TMP, "props.json"), encoding="utf-8") as f:
+        p = json.load(f)
+    pasta = os.path.join(TMP, "hdr")
+    os.makedirs(pasta, exist_ok=True)
+    por_id = {c["id"]: c for c in d["cenas"]}
+    medidas = {}
+    arq_m = os.path.join(TMP, "medidas_hdr.json")
+    medidas_antes = json.load(open(arq_m)) if os.path.exists(arq_m) else {}
+    for c in p["cenas"]:
+        cj = por_id[c["id"]]
+        n = q30(c["fim"]) - q30(c["ini"])
+        if c["tipo"] == "video":
+            fv, src = cj["fonte"], cj["src"]
+        elif cj.get("fundo", {}).get("video"):
+            fv, src = cj["fundo"]["video"], cj["fundo"]["src"]
+        else:
+            continue
+        arq = os.path.join(FONTE, d["fontes_video"][fv]["arquivo"])
+        zoom = (round(0.32 * 30), 1.9) if cj.get("saida") == "mergulho" else None
+        saida = os.path.join(pasta, f"{c['id']}.mov")
+        if os.path.exists(saida) and os.environ.get("REFAZER") != "1" and c["id"] in medidas_antes:
+            medidas[c["id"]] = medidas_antes[c["id"]]
+            continue
+        ta, td = hdr.trecho_hlg(arq, src, n, saida, zoom_fim=zoom, foco=tuple(cj.get("foco", [0.5, 0.5])))
+        medidas[c["id"]] = {"fonte": fv, "src": src, "quadros": n, "tremor_antes_px": round(ta, 2), "tremor_depois_px": round(td, 2)}
+        print(f"HDR {c['id']}: {fv} {src:.2f} s, {n} quadros · tremor {ta:.2f} → {td:.2f} px", flush=True)
+        with open(arq_m, "w") as f:
+            json.dump({**medidas_antes, **medidas}, f, indent=1, ensure_ascii=False)
+    with open(os.path.join(TMP, "medidas_hdr.json"), "w") as f:
+        json.dump(medidas, f, indent=1, ensure_ascii=False)
+
+
+def base_hdr():
+    """A trilha de imagem HDR: os trechos do acervo no lugar das suas cenas e preto nas cenas que são só gráfico/foto."""
+    import hdr
+
+    with open(os.path.join(TMP, "props.json"), encoding="utf-8") as f:
+        p = json.load(f)
+    pasta = os.path.join(TMP, "hdr")
+    partes = []
+    for c in p["cenas"]:
+        n = q30(c["fim"]) - q30(c["ini"])
+        arq = os.path.join(pasta, f"{c['id']}.mov")
+        if not os.path.exists(arq):
+            arq = os.path.join(pasta, f"preto_{n}.mov")
+            if not os.path.exists(arq):
+                hdr.preto_hlg(n, arq)
+        partes.append(arq)
+    total = q30(p["duracaoMs"])
+    soma = sum(q30(c["fim"]) - q30(c["ini"]) for c in p["cenas"])
+    if soma != total:
+        sys.exit(f"base HDR: {soma} quadros nas cenas × {total} na composição")
+    hdr.juntar(partes, os.path.join(TMP, "base_hdr.mov"))
+    print(f"base HDR: {len(partes)} partes, {total} quadros")
+
+
 def render(extra=None):
-    cmd = ["npx", "remotion", "render", "src/index.ts", "Narrado", SAIDA_BRUTA,
+    """Camada de gráficos (legenda, gancho, fotos, animações, CTA) com alfa, sem os vídeos do acervo, + voz e efeitos."""
+    cmd = ["npx", "remotion", "render", "src/index.ts", "Narrado", os.path.join(TMP, "graficos.mov"),
            f"--props={os.path.join(TMP, 'props.json')}", f"--public-dir={PUBLIC}",
-           f"--browser-executable={CHROME}", "--codec=h264", "--crf=18", "--audio-codec=aac", "--audio-bitrate=320k",
-           "--concurrency=4", "--color-space=bt709"]
+           f"--browser-executable={CHROME}", "--codec=prores", "--prores-profile=4444", "--image-format=png",
+           "--pixel-format=yuva444p10le", "--concurrency=4"]
     if extra:
         cmd += extra
     print("  $", " ".join(cmd))
@@ -510,44 +613,50 @@ def render(extra=None):
 
 
 def master():
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", SAIDA_BRUTA, "-af", "loudnorm=I=-14:TP=-1.0:LRA=11:print_format=json", "-f", "null", "-"],
+    """Compõe a camada de gráficos sobre a base HDR (BT.2408) e masteriza o áudio: −14 LUFS, pico ≤ −1 dBTP (DS V2, 4.6)."""
+    import hdr
+
+    graf = os.path.join(TMP, "graficos.mov")
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", graf, "-af", "loudnorm=I=-14:TP=-1.0:LRA=11:print_format=json", "-vn", "-f", "null", "-"],
                        capture_output=True, text=True)
     j = json.loads(r.stderr[r.stderr.rfind("{"):])
     af = (f"loudnorm=I=-14:TP=-1.0:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}"
           f":measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,aresample=48000")
-    sh(["ffmpeg", "-v", "error", "-y", "-i", SAIDA_BRUTA, "-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
-        "-movflags", "+faststart", SAIDA])
-    l, p = lufs(SAIDA)
-    print(f"master: {l:.1f} LUFS, pico {p} dBFS")
-    sh(["ffmpeg", "-v", "error", "-y", "-i", SAIDA, "-vf", "scale=540:960", "-c:v", "libx264", "-crf", "28", "-preset", "veryfast",
+    hdr.compor(os.path.join(TMP, "base_hdr.mov"), graf, af, SAIDA)
+    l, pk = lufs(SAIDA)
+    print(f"master HDR: {l:.1f} LUFS, pico {pk} dBFS → {SAIDA}")
+    # versão SDR (para tela comum e para conferir): filmagem com a conversão técnica do Reel de Roma (Reinhard, npl 203) e os
+    # gráficos por cima já em SDR (sem ida e volta pelo HLG, que acinzentaria o branco das letras)
+    fc = (f"[0:v]{hdr.HLG_PARA_SDR},format=yuv420p[b];[1:v]format=yuva444p10le[g];"
+          "[b][g]overlay=format=yuv420:alpha=straight:eof_action=pass,format=yuv420p[v]")
+    sh(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(TMP, "base_hdr.mov"), "-i", graf, "-i", SAIDA, "-filter_complex", fc,
+        "-map", "[v]", "-map", "2:a", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+        "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-c:a", "copy", "-movflags", "+faststart", SAIDA_SDR])
+    sh(["ffmpeg", "-v", "error", "-y", "-i", SAIDA_SDR, "-vf", "scale=540:960", "-c:v", "libx264", "-crf", "28", "-preset", "veryfast",
         "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", PREVIA])
 
 
 def qa():
-    d = carregar()
     pasta = os.path.join(AQUI, "qa_frames")
     os.makedirs(pasta, exist_ok=True)
     with open(os.path.join(TMP, "props.json"), encoding="utf-8") as f:
         p = json.load(f)
-    tempos = []
-    for c in p["cenas"]:
-        tempos.append((c["id"], (c["ini"] + min(c["fim"], c["ini"] + 1500)) / 2000))
+    tempos = [(c["id"], (c["ini"] + min(c["fim"], c["ini"] + 1500)) / 2000) for c in p["cenas"]]
     for nome, t in tempos:
-        sh(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.3f}", "-i", SAIDA, "-frames:v", "1", "-vf", "scale=540:960", os.path.join(pasta, f"{nome}.jpg")])
+        sh(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.3f}", "-i", SAIDA_SDR, "-frames:v", "1", "-vf", "scale=540:960", os.path.join(pasta, f"{nome}.jpg")])
     from PIL import Image, ImageDraw
 
-    ims = [(n, Image.open(os.path.join(pasta, f"{n}.jpg"))) for n, _ in tempos]
-    col = 8
-    lin = math.ceil(len(ims) / col)
-    w, h = 270, 480
+    col, w, h = 8, 270, 480
+    lin = math.ceil(len(tempos) / col)
     folha = Image.new("RGB", (col * w, lin * (h + 24)), "white")
     dr = ImageDraw.Draw(folha)
-    for k, (n, im) in enumerate(ims):
+    for k, (n, t) in enumerate(tempos):
         x, y = (k % col) * w, (k // col) * (h + 24)
-        folha.paste(im.resize((w, h)), (x, y + 24))
-        dr.text((x + 4, y + 5), f"{n} · {dict(tempos)[n]:.1f}s", fill="black")
+        folha.paste(Image.open(os.path.join(pasta, f"{n}.jpg")).resize((w, h)), (x, y + 24))
+        dr.text((x + 4, y + 5), f"{n} · {t:.1f}s", fill="black")
     folha.save(os.path.join(pasta, "folha_de_contato.jpg"), quality=88)
-    sh(["ffmpeg", "-v", "error", "-y", "-ss", "2.2", "-i", SAIDA, "-frames:v", "1", "-q:v", "2", CAPA])
+    fim_gancho = p["gancho"][0]["fim"] / 1000 - 0.2
+    sh(["ffmpeg", "-v", "error", "-y", "-ss", f"{fim_gancho:.3f}", "-i", SAIDA_SDR, "-frames:v", "1", "-q:v", "2", CAPA])
     print("qa: quadros em qa_frames/, capa", CAPA)
 
 
@@ -556,14 +665,14 @@ if __name__ == "__main__":
     os.makedirs(TMP, exist_ok=True)
     if etapa in ("voz", "tudo"):
         voz()
-    if etapa in ("midia", "tudo"):
-        midia()
-    if etapa == "fotos":
+    if etapa in ("fotos", "tudo"):
         midia(so_fotos=True)
-    if etapa == "fundos":
-        fundos()
     if etapa in ("props", "tudo"):
         props()
+    if etapa in ("hdr", "tudo"):
+        hdr_cenas()
+    if etapa in ("base", "tudo"):
+        base_hdr()
     if etapa in ("render", "tudo"):
         render(sys.argv[2:] if etapa == "render" else None)
     if etapa in ("master", "tudo"):

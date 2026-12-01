@@ -11,13 +11,12 @@
 import React from "react";
 import { Audio, Video } from "@remotion/media";
 import { AbsoluteFill, Easing, Img, Sequence, staticFile, useVideoConfig, CalculateMetadataFunction } from "remotion";
-import { fitText } from "@remotion/layout-utils";
 import { kf, useMs } from "../ds/tempo";
 import { useDesfoqueX } from "../ds/material";
 import { Placa } from "../ds/Placa";
 import { LegendaPadrao } from "../ds/Legendas";
 import { ANIMACOES, FundoTransparente, NomeAnimacao } from "./Animacoes";
-import { FMT, contorno } from "./fontes";
+import { FMT, SOMBRA_LETRA, SOMBRA_TITULO } from "./fontes";
 
 const OUT = Easing.out(Easing.cubic);
 const IN = Easing.in(Easing.cubic);
@@ -45,8 +44,8 @@ export type CenaNarrado = {
   saida?: TipoTransicao;
 };
 
-export type LinhaGancho = { texto: string; em: number; max: number; destaque?: boolean };
-export type BlocoGancho = { ini: number; fim: number; y: number; linhas: LinhaGancho[] };
+export type LinhaGancho = { texto: string; em: number; tam: number; destaque?: boolean };
+export type BlocoGancho = { ini: number; fim: number; topo: number; linhas: LinhaGancho[] };
 export type PalavraLeg = { t: string; ini: number; fim: number };
 export type GrupoLeg = { ini: number; fim: number; palavras: PalavraLeg[] };
 export type SomNarrado = { arquivo: string; em: number; volume: number };
@@ -61,6 +60,8 @@ export type PropsNarrado = {
   gancho: BlocoGancho[];
   legendas: GrupoLeg[];
   legendaY: number;
+  /** "tudo": Reel inteiro (prévia SDR). "graficos": sem os vídeos do acervo (transparente onde eles entram), para compor sobre o HDR. */
+  camada?: "tudo" | "graficos";
   cta: { ini: number; placaEm: number; rotulo?: string; destino: string; legendaDS: GrupoDS[] } | null;
 };
 
@@ -128,7 +129,7 @@ const efeitoTransicao = (c: CenaNarrado, tc: number) => {
 
 /* ---------------- cenas ---------------- */
 
-const Cena: React.FC<{ c: CenaNarrado }> = ({ c }) => {
+const Cena: React.FC<{ c: CenaNarrado; camada: "tudo" | "graficos" }> = ({ c, camada }) => {
   const t = useMs();
   const tc = t - (c.alcaAntes ?? 0);
   const dur = c.fim - c.ini;
@@ -140,6 +141,9 @@ const Cena: React.FC<{ c: CenaNarrado }> = ({ c }) => {
   const filtros = [blur > 0.05 ? `blur(${blur}px)` : "", brilho !== 1 ? `brightness(${brilho})` : "", filter ?? ""].filter(Boolean).join(" ");
 
   let conteudo: React.ReactNode = null;
+  if (c.tipo === "video" && camada === "graficos") {
+    return null; // o vídeo do acervo entra por baixo, em HDR, sem passar pelo navegador
+  }
   if (c.tipo === "video" && c.arquivo) {
     conteudo = <Video src={staticFile(c.arquivo)} muted objectFit="cover" style={{ width: "100%", height: "100%" }} />;
   } else if (c.tipo === "foto" && c.arquivo && c.params?.cartao) {
@@ -151,9 +155,10 @@ const Cena: React.FC<{ c: CenaNarrado }> = ({ c }) => {
       <AbsoluteFill style={{ background: FMT.fundo, overflow: "hidden" }}>
         {defs}
         {/* a própria foto, com opacidade, no fundo (nunca fundo preto liso; Diego, 30/11/2026) */}
-        <AbsoluteFill style={{ opacity: 0.38, transform: `scale(${1.25 * kb})` }}>
+        <AbsoluteFill style={{ transform: `scale(${1.25 * kb})` }}>
           <Img src={staticFile(c.arquivo)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         </AbsoluteFill>
+        <AbsoluteFill style={{ background: FMT.fundo, opacity: 0.4 }} />
         <div
           style={{
             position: "absolute",
@@ -177,17 +182,23 @@ const Cena: React.FC<{ c: CenaNarrado }> = ({ c }) => {
   } else if (c.tipo === "anim" && c.anim) {
     const A = ANIMACOES[c.anim] as React.FC<Record<string, unknown>>;
     const fundo = c.params?.fundo as string | undefined;
-    const op = Number(c.params?.fundoOpacidade ?? 0.38);
+    const veu = Number(c.params?.veu ?? 0.4);
     const kbFundo = kf(tc, [0, dur], [1.0, 1.07]);
+    const fundoVideo = !!fundo && /\.mp4$/.test(fundo);
     conteudo = fundo ? (
-      <AbsoluteFill style={{ background: FMT.fundo }}>
-        <AbsoluteFill style={{ opacity: op, transform: `scale(${kbFundo})` }}>
-          {/\.mp4$/.test(fundo) ? (
-            <Video src={staticFile(fundo)} muted objectFit="cover" style={{ width: "100%", height: "100%" }} />
-          ) : (
-            <Img src={staticFile(fundo)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-          )}
-        </AbsoluteFill>
+      <AbsoluteFill>
+        {/* imagem de Roma atrás da animação, com véu escuro de 40% (pedido do Diego: nada de fundo preto). Vídeo do acervo:
+            na camada "graficos" ele entra por baixo, em HDR; aqui só o véu. */}
+        {fundoVideo && camada === "graficos" ? null : (
+          <AbsoluteFill style={{ transform: `scale(${kbFundo})` }}>
+            {fundoVideo ? (
+              <Video src={staticFile(fundo)} muted objectFit="cover" style={{ width: "100%", height: "100%" }} />
+            ) : (
+              <Img src={staticFile(fundo)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+            )}
+          </AbsoluteFill>
+        )}
+        <AbsoluteFill style={{ background: FMT.fundo, opacity: veu }} />
         <FundoTransparente.Provider value>
           <A beats={c.beats ?? {}} {...(c.params ?? {})} />
         </FundoTransparente.Provider>
@@ -237,84 +248,54 @@ const LuzDePassagem: React.FC<{ em: number }> = ({ em }) => {
 
 /* ---------------- gancho ---------------- */
 
-const LARGURA_TEXTO = 872; // zona segura x 72–944
-
+/** Gancho em letras garrafais (Anton, x 72), cada linha entra quando é dita; a linha de peso em âmbar. Igual aos Reels da Disney e de Roma. */
 const Gancho: React.FC<{ blocos: BlocoGancho[] }> = ({ blocos }) => {
   const t = useMs();
   const b = blocos.find((x) => t >= x.ini && t < x.fim);
   if (!b) return null;
-  let y = b.y;
+  const sai = kf(t, [b.fim - 80, b.fim], [1, 0]);
   return (
-    <AbsoluteFill>
-      {b.linhas.map((l, i) => {
-        const tam = Math.min(l.max, fitText({ text: l.texto, withinWidth: LARGURA_TEXTO, fontFamily: "Anton" }).fontSize);
-        const topo = y;
-        y += tam * 1.04;
-        if (t < l.em) return null;
-        const e = kf(t, [l.em, l.em + 160], [0, 1], OUT);
+    <div style={{ opacity: sai, position: "absolute", left: 72, right: 72, top: b.topo, textShadow: SOMBRA_TITULO }}>
+      {b.linhas.map((l, k) => {
+        const e = l.em <= b.ini ? 1 : kf(t, [l.em, l.em + 160], [0, 1], OUT);
         return (
-          <div
-            key={i}
-            style={{
-              position: "absolute",
-              left: 72,
-              top: topo,
-              fontFamily: "Anton",
-              fontSize: tam,
-              lineHeight: 1.04,
-              whiteSpace: "nowrap",
-              color: l.destaque ? FMT.destaque : "#FFFFFF",
-              textShadow: contorno(4, 30),
-              opacity: e,
-              transform: `translateY(${(1 - e) * 24}px)`,
-            }}
-          >
+          <div key={k} style={{ font: `400 ${l.tam}px Anton`, lineHeight: 1.02, whiteSpace: "nowrap", color: l.destaque ? FMT.destaque : "#FFFFFF", opacity: e, translate: `0 ${(1 - e) * 24}px` }}>
             {l.texto}
           </div>
         );
       })}
-    </AbsoluteFill>
+    </div>
   );
 };
 
 /* ---------------- legenda que acompanha a voz ---------------- */
 
+const mistura = (k: number) => {
+  const a = [255, 255, 255];
+  const b = [0xe0, 0xae, 0x5c];
+  return `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * k)).join(",")})`;
+};
+
+/** Legenda que acende com a voz: o grupo (1 a 4 palavras) aparece branco e cada palavra fica âmbar quando é dita, e assim fica.
+ * Inter 800 66 px, centro x 540, y 1320, sombra das letras (sem caixa, sem degradê). Igual aos Reels da Disney e de Roma. */
 const Legenda: React.FC<{ grupos: GrupoLeg[]; y: number }> = ({ grupos, y }) => {
   const t = useMs();
   const g = grupos.find((x) => t >= x.ini && t < x.fim);
   if (!g) return null;
   const e = kf(t, [g.ini, g.ini + 120], [0, 1], OUT);
-  // palavra ativa: a última que já começou
-  let ativa = -1;
-  g.palavras.forEach((p, i) => {
-    if (t >= p.ini) ativa = i;
-  });
   return (
-    <div
-      style={{
-        position: "absolute",
-        left: 0,
-        right: 0,
-        marginInline: "auto",
-        width: 936,
-        top: y - 40,
-        textAlign: "center",
-        fontFamily: "Inter",
-        fontWeight: 800,
-        fontSize: 66,
-        lineHeight: 1.1,
-        whiteSpace: "nowrap",
-        textShadow: contorno(3),
-        opacity: e,
-        transform: `scale(${0.94 + 0.06 * e})`,
-      }}
-    >
-      {g.palavras.map((p, i) => (
-        <React.Fragment key={i}>
-          {i > 0 ? " " : ""}
-          <span style={{ color: i === ativa ? FMT.destaque : "#FFFFFF" }}>{p.t}</span>
-        </React.Fragment>
-      ))}
+    <div style={{ position: "absolute", left: 0, right: 0, top: y, translate: "0 -50%", textAlign: "center", padding: "0 90px", font: "800 66px Inter",
+      lineHeight: 1.1, textShadow: SOMBRA_LETRA, scale: String(0.94 + 0.06 * e), opacity: e, whiteSpace: "nowrap" }}>
+      {g.palavras.map((w, i) => {
+        const k = kf(t, [w.ini - 20, w.ini + 60], [0, 1], OUT); // acende em 80 ms, no início da palavra
+        const atual = t >= w.ini && t < w.fim;
+        return (
+          <React.Fragment key={i}>
+            {i ? " " : null}
+            <span style={{ color: k >= 1 ? FMT.destaque : k <= 0 ? "#FFFFFF" : mistura(k), display: "inline-block", translate: `0 ${atual ? -3 : 0}px` }}>{w.t}</span>
+          </React.Fragment>
+        );
+      })}
     </div>
   );
 };
@@ -325,13 +306,13 @@ export const Narrado: React.FC<PropsNarrado> = (p) => {
   const { fps } = useVideoConfig();
   const ctaQ = p.cta ? q(p.cta.ini, fps) : Infinity;
   return (
-    <AbsoluteFill style={{ background: "#000" }}>
+    <AbsoluteFill style={{ background: p.camada === "graficos" ? "transparent" : "#000" }}>
       {p.cenas.map((c) => {
         const de = q(c.ini - (c.alcaAntes ?? 0), fps);
         const ate = q(c.fim + (c.alcaDepois ?? 0), fps);
         return (
           <Sequence key={c.id} from={de} durationInFrames={Math.max(1, ate - de)} name={`cena ${c.id}`}>
-            <Cena c={c} />
+            <Cena c={c} camada={p.camada ?? "tudo"} />
           </Sequence>
         );
       })}
