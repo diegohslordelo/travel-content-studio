@@ -1,6 +1,6 @@
 # QA · Reel "Florença não quer você lá" (3 pulos do gato) · REV1
 
-**Entrega:** `reel_florenca-nao-quer-voce_rev1.mp4` (master, H.264 CRF 10) · `reel_florenca-nao-quer-voce_rev1_postar.mp4` (o mesmo vídeo em CRF 18, para baixar e subir) · capa `capa_florenca-nao-quer-voce_rev1.jpg` · legendas do post em `legenda_post.md` · créditos em `creditos.md` · folha de quadros em `qa_frames/folha_1s.jpg`.
+**Entrega:** `reel_florenca-nao-quer-voce_rev1.mp4` (master, H.264 CRF 10, 298 MB) · `reel_florenca-nao-quer-voce_rev1_postar.mp4` (o mesmo vídeo em CRF 18, 89 MB, para baixar e subir) · capa `capa_florenca-nao-quer-voce_rev1.jpg` · legendas do post em `legenda_post.md` · créditos em `creditos.md` · folha de quadros em `qa_frames/folha_1s.jpg`.
 
 **Pedido do Diego (01/12/2026):**
 - decupar a gravação da pasta `Florença/Reel` do Drive (`265E083E.mp4`, 185 s), sem tirar nada do que ele falou, do jeito que falou;
@@ -106,9 +106,9 @@ O Commons recusou as buscas por limite de acesso (erro 429) a maior parte da ses
 
 | # | Ponto | Resultado |
 |---|---|---|
-| 1 | Duração | MEDIDA_DURACAO |
+| 1 | Duração | 75,13 s (voz de 74,13 s + 1 s de cauda no CTA) |
 | 2 | Formato | 1080 × 1920, 30 qps, H.264 CRF 10, AAC 320 kb/s 48 kHz |
-| 3 | Áudio | MEDIDA_AUDIO |
+| 3 | Áudio | **−14,0 LUFS** integrados, LRA de 1,5 LU, pico de **−1,5 dBFS** (limitador em −1 dBTP com sobreamostragem 4×) |
 | 4 | Tempo na tela | Acervo e rosto ≥ 2,0 s (o gancho tem 1,63 s, a duração da frase); fotos ≥ 1,27 s; animações ≥ 1,27 s |
 | 5 | Legendas | 99 grupos de 1 a 4 palavras, sempre 1 linha, centrados em x 540; largura máxima de 800 px pela métrica da fonte |
 | 6 | Nada na tela fora da fala | Todos os textos na tela são palavras ditas; os números dos selos (1, 2, 3) correspondem a "Primeiro", "Segundo" e "Em terceiro" |
