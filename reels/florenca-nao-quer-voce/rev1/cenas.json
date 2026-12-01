@@ -241,7 +241,8 @@
      "lado": "dir"
     }
    ],
-   "nota": "Gancho igual ao da Disney: fita zebrada (desenho) sobre o Duomo; o texto entra linha a linha no tempo da fala"
+   "nota": "Gancho igual ao da Disney: fita zebrada (desenho) sobre o Duomo; o texto entra linha a linha no tempo da fala",
+   "foco_y": 0.25
   },
   {
    "id": "sentada",
@@ -452,7 +453,8 @@
      "cor": "ambar"
     }
    ],
-   "nota": "fachada e cúpula (28/12 12h32)"
+   "nota": "fachada e cúpula (28/12 12h32)",
+   "foco_y": 0.15
   },
   {
    "id": "abre",
