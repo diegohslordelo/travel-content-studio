@@ -254,7 +254,8 @@ def resolver(anc, palavras):
 # ---------------------------------------------------------------- planos do acervo
 def broll(c, ini_q, fim_q):
     """Recorta o trecho do plano na proporção da camada (tela dividida 1080×900 ou cheia 1080×1920), com a rotação do
-    iPhone aplicada (nos de Florença a etiqueta está certa). Estabiliza (vidstab, 2 passadas) quando 'estabilizar' é pedido.
+    iPhone aplicada (nos de Florença a etiqueta está certa). Estabiliza (vidstab, 2 passadas) quando 'estabilizar' é pedido: só o tremor da mão (zoom fixo de 5%, deslocamento
+    de até 24 px), sem o zoom automático, que reenquadrava as panorâmicas e cortava a cúpula e o Davi na prévia.
     Nunca muda a velocidade."""
     b = dict(cen["broll"][c["arquivo"]])
     ini = c.get("ini_src", b["ini"])
@@ -263,7 +264,7 @@ def broll(c, ini_q, fim_q):
     dur = nq / FPS
     if ini + dur > b["fim_limpo"] + 1e-6:
         raise SystemExit(f"plano curto demais: {c['id']} precisa de {dur:.2f} s de {c['arquivo']} desde {ini} (limpo até {b['fim_limpo']})")
-    chave = json.dumps([c["arquivo"], b, ini, {k: c.get(k) for k in ("foco_x", "foco_x_fim", "foco_y", "zoom_src", "layout", "estabilizar")}, nq], sort_keys=True)
+    chave = json.dumps(["v2", c["arquivo"], b, ini, {k: c.get(k) for k in ("foco_x", "foco_x_fim", "foco_y", "zoom_src", "layout", "estabilizar")}, nq], sort_keys=True)
     nome = f"broll/{c['id']}_{hashlib.md5(chave.encode()).hexdigest()[:8]}.mp4"
     out = os.path.join(PUB, nome)
     if os.path.exists(out):
@@ -284,7 +285,7 @@ def broll(c, ini_q, fim_q):
         trf = os.path.join(TMP, f"{c['id']}.trf")
         sh(["ffmpeg", "-v", "error", "-y", "-ss", f"{ini:.3f}", "-i", src, "-t", f"{dur + 0.5:.3f}",
             "-vf", f"{base},vidstabdetect=shakiness=6:accuracy=15:result={trf}", "-f", "null", "-"])
-        base += f",vidstabtransform=input={trf}:smoothing=24:optzoom=1:zoomspeed=0.2:interpol=bicubic"
+        base += f",vidstabtransform=input={trf}:smoothing=20:optzoom=0:zoom=5:maxshift=24:maxangle=0.03:crop=black:interpol=bicubic"
     vf = f"{base},{crop},scale={w}:{h}:flags=lanczos,fps={FPS},format=yuv420p"
     sh(["ffmpeg", "-v", "error", "-y", "-ss", f"{ini:.3f}", "-i", src, "-vf", vf, "-frames:v", str(nq), "-an", *X264, out])
     return nome

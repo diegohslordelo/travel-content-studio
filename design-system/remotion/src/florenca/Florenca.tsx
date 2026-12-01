@@ -435,9 +435,10 @@ const Legenda: React.FC<{ p: PropsFlorenca; tS: number; cena: Cena }> = ({ p, tS
         const k = ease((tS - w.ini + 0.02) / 0.08); // acende em 80 ms, no início da palavra
         const atual = tS >= w.ini && tS < w.fim;
         return (
-          <span key={i} style={{ color: brancoParaAmbar(k), display: "inline-block", translate: `0 ${atual ? -3 : 0}px` }}>
-            {(i ? " " : "") + w.texto}
-          </span>
+          <React.Fragment key={i}>
+            {i > 0 && " "}
+            <span style={{ color: brancoParaAmbar(k), display: "inline-block", translate: `0 ${atual ? -3 : 0}px` }}>{w.texto}</span>
+          </React.Fragment>
         );
       })}
     </div>

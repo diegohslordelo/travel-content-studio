@@ -19,10 +19,9 @@
    "nota": "fachada da Catedral com as portas e a fila (28/12 12h38)"
   },
   "IMG_5570.MOV": {
-   "ini": 0.4,
+   "ini": 2.6,
    "fim_limpo": 30.0,
-   "estabilizar": true,
-   "nota": "Duomo e o movimento na praça (28/12 12h56)"
+   "nota": "cúpula e fachada do Duomo, plano estável (28/12 12h56)"
   },
   "IMG_5555.MOV": {
    "ini": 6.0,
@@ -432,8 +431,8 @@
    "id": "de_graca",
    "tipo": "broll",
    "layout": "split",
-   "arquivo": "IMG_5570.MOV",
-   "ini_src": 0.4,
+   "arquivo": "IMG_5554.MOV",
+   "ini_src": 12.0,
    "ini": "f6:a#2-0.05",
    "fim": "f6:abre-0.05",
    "kb": [
@@ -452,7 +451,8 @@
      "em": "f6:graça-0.05",
      "cor": "ambar"
     }
-   ]
+   ],
+   "nota": "fachada e cúpula (28/12 12h32)"
   },
   {
    "id": "abre",
@@ -498,8 +498,8 @@
     {
      "texto": "MUITO CHEIO",
      "em": "f6:cheio-0.05",
-     "x": 540,
-     "y": 560,
+     "x": 600,
+     "y": 720,
      "giro": -8,
      "tam": 104
     }
@@ -522,8 +522,8 @@
    "id": "pago",
    "tipo": "broll",
    "layout": "full",
-   "arquivo": "IMG_5554.MOV",
-   "ini_src": 8.0,
+   "arquivo": "IMG_5570.MOV",
+   "ini_src": 2.6,
    "ini": "f7:^",
    "fim": "f7:a#2-0.05",
    "kb": [
@@ -558,7 +558,7 @@
      "tam": 170
     }
    ],
-   "nota": "cúpula do Duomo e o Campanário (com andaime) no mesmo quadro, do acervo do Diego"
+   "nota": "cúpula do Duomo (plano mais estável do acervo: tremor 0,2–0,45%)"
   },
   {
    "id": "gratis",
@@ -713,7 +713,8 @@
      "em": "f10:tarde-0.05",
      "cor": "ambar"
     }
-   ]
+   ],
+   "foco_y": 0.3
   },
   {
    "id": "por_do_sol",
