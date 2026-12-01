@@ -112,7 +112,8 @@
   "chianti": {
    "arquivo": "IMG_5982.MOV",
    "t": 0.6
-  }
+  },
+  "mercado": "mercado_central.jpg"
  },
  "gancho": {
   "topo": 290,
@@ -842,7 +843,7 @@
    "layout": "split",
    "fundo": "fundo_por_do_sol2",
    "ini": "f12:^",
-   "fim": "f12:antes-0.05",
+   "fim": "f12:você#2-0.05",
    "marcos": {
     "dica": "f12:dica-0.05"
    },
@@ -864,37 +865,47 @@
       "em": "f12:ouro-0.05",
       "tam": 104,
       "cor": "ambar"
+     },
+     {
+      "texto": "ANTES DO PÔR DO SOL",
+      "em": "f12:pôr-0.05",
+      "tam": 34,
+      "cor": "papel",
+      "fonte": "texto"
      }
     ]
    }
   },
   {
    "id": "mercado",
-   "tipo": "anim",
-   "anim": "mercado",
+   "tipo": "foto",
    "layout": "split",
-   "fundo": "fundo_rua2",
-   "ini": "f12:antes-0.05",
+   "ini": "f12:você#2-0.05",
    "fim": "f12:compra-0.05",
-   "marcos": {
-    "garrafas": "f12:Mercado-0.3"
-   },
-   "dados": {
-    "linhas": [
-     {
-      "texto": "MERCADO",
-      "em": "f12:Mercado-0.05",
-      "tam": 120,
-      "cor": "ambar"
-     },
-     {
-      "texto": "CENTRAL",
-      "em": "f12:Central-0.05",
-      "tam": 120
-     }
-    ]
-   },
-   "nota": "desenho: não há imagem do Mercado Central no acervo e o Wikimedia Commons recusou o acesso nesta sessão (erro 429)"
+   "nota": "Mercado Central por fora, com o Duomo ao fundo: foto da internet (Wikimedia Commons, 'Firenze - Mercato Centrale (28880331908).jpg', Fred Romero, CC BY 2.0); o acervo não tem imagem do mercado",
+   "foto": "mercado",
+   "kb": [
+    1.0,
+    1.06
+   ],
+   "foco": [
+    0.55,
+    0.5
+   ],
+   "letreiro": [
+    {
+     "texto": "MERCADO",
+     "tam": 130,
+     "em": "f12:Mercado-0.05",
+     "cor": "ambar"
+    },
+    {
+     "texto": "CENTRAL",
+     "tam": 130,
+     "em": "f12:Central-0.05"
+    }
+   ],
+   "credito": "Foto: Fred Romero (Flickr), CC BY 2.0"
   },
   {
    "id": "vinho",

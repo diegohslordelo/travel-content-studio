@@ -63,6 +63,8 @@ type Cena = {
   saida?: Transicao | null;
   letreiro?: { texto: string; tam: number; em: number; cor?: string }[];
   carimbos?: Carimbo[];
+  /** crédito de foto da internet (licença livre), pequeno no canto da imagem */
+  credito?: string;
 };
 type Bloco = { linhas: string[]; tamanhos: number[]; cores: string[]; tempos: number[]; ini: number };
 type Chave = { ini: number; fim: number; tempos: number[]; linhas: { texto: string; estilo: "titulo" | "serifa" | "rotulo" }[] };
@@ -343,6 +345,20 @@ const Sobreposicoes: React.FC<{ cena: Cena; t: number; split: boolean }> = ({ ce
       {cena.letreiro && <Letreiro linhas={cena.letreiro} t={t} x={cena.numero !== undefined ? 250 : 72} top={split ? 300 : 360} />}
       {cena.numero !== undefined && <NumeroDica t={t} em={m.numero ?? 0} n={cena.numero} />}
       {cena.carimbos?.map((c, i) => <CarimboV key={i} c={c} t={t} />)}
+      {cena.credito && (
+        <div
+          style={{
+            position: "absolute",
+            right: 24,
+            bottom: split ? 70 : 560,
+            font: `700 22px ${TEXTO}`,
+            color: "rgba(255,255,255,0.85)",
+            textShadow: "0 1px 3px rgba(0,0,0,0.9)",
+          }}
+        >
+          {cena.credito}
+        </div>
+      )}
     </>
   );
 };

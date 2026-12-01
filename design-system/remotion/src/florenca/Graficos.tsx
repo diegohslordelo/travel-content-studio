@@ -252,6 +252,7 @@ export const Gato3: React.FC<{ t: number; marcos: Record<string, number>; fundo?
     <div style={{ position: "absolute", inset: 0 }}>
       <FundoImg src={fundo} t={t} />
       <svg width={1080} height={900} style={{ position: "absolute", inset: 0 }}>
+        <g transform="translate(0 80)">
         <path
           d={SKYLINE}
           fill="none"
@@ -265,7 +266,7 @@ export const Gato3: React.FC<{ t: number; marcos: Record<string, number>; fundo?
           const e = pop((t - (s0 + i * PASSO + DUR)) / 0.25);
           if (e <= 0) return null;
           return (
-            <g key={i} transform={`translate(${x} ${y - 150}) scale(${e})`}>
+            <g key={i} transform={`translate(${x + (i === 1 ? 70 : 0)} ${y - (i === 1 ? 60 : 130)}) scale(${e})`}>
               <circle r={30} fill={AMBAR} />
               <text y={13} textAnchor="middle" style={{ font: `400 40px ${TITULO}` }} fill={FUNDO}>
                 {i + 1}
@@ -275,6 +276,7 @@ export const Gato3: React.FC<{ t: number; marcos: Record<string, number>; fundo?
         })}
         <g transform={`translate(${gx} ${gy}) scale(${1 / squash} ${squash})`}>
           <GatoSentado cor={AMBAR} />
+        </g>
         </g>
       </svg>
       <Rotulos t={t} x={60} y={60} w={960} linhas={linhas} alinhar="center" />
@@ -428,8 +430,8 @@ export const Mapa: React.FC<{ t: number; marcos: Record<string, number>; fundo?:
         />
         {pinta > 0 && (
           <text
-            x={proj(43.7745, 11.2575)[0]}
-            y={proj(43.7745, 11.2575)[1]}
+            x={proj(43.7712, 11.2608)[0]}
+            y={proj(43.7712, 11.2608)[1]}
             textAnchor="middle"
             style={{ font: `400 ${Math.round(64 * pinta)}px ${TITULO}` }}
             fill={AMBAR}
@@ -519,7 +521,7 @@ export const DicaOuro: React.FC<{ t: number; marcos: Record<string, number>; fun
 /** Barraca de traço com garrafas e taças (não há imagem do mercado no acervo; o desenho não se passa por foto). */
 export const Mercado: React.FC<{ t: number; marcos: Record<string, number>; fundo?: string; linhas: Linha[] }> = ({ t, marcos, fundo, linhas }) => {
   const e = ease((t - 0.03) / 0.4);
-  const mg = marcos.garrafas ?? 0.6;
+  const mg = Math.min(marcos.garrafas ?? 0.6, 0.35);
   const garrafas = [-150, -90, -30, 30, 90, 150];
   return (
     <div style={{ position: "absolute", inset: 0 }}>
