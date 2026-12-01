@@ -301,7 +301,7 @@ O Diego muitas vezes junta tomadas ou muda palavras. Regras [decisão do Diego, 
 - **Um CTA** por post. Linhas informativas (ex.: "o vídeo completo está no link da bio") são informação, não um 2º pedido; teste sem elas se os salvamentos caírem.
 - Fatos externos conferidos, com fonte registrada no QA.
 - Se o Diego decidir tirar os créditos das imagens da legenda, registre o risco de licença (seção 8.6).
-- [julgamento] Instagram: ~6 hashtags no fim. TikTok: gancho nos primeiros ~100 caracteres e ~5 hashtags. Shorts: título ≤ 100 caracteres e 3 hashtags. Limites de caracteres conferidos na web em fonte de terceiros (22/10/2026): reconferir ao postar.
+- [julgamento] Instagram: até 5 hashtags no fim (limite de 5 por legenda, decisão do Diego, 01/12/2026; CLAUDE.md, 9). TikTok: gancho nos primeiros ~100 caracteres e até 5 hashtags. Shorts: título ≤ 100 caracteres e 3 hashtags. Limites de caracteres conferidos na web em fonte de terceiros (22/10/2026): reconferir ao postar.
 
 ---
 

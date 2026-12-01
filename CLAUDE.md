@@ -170,6 +170,7 @@ Complementa esta lista o checklist pré-publicação da referência de conteúdo
 - **Elementos da marca** não entram de forma arbitrária: cada uso precisa de função, conforme o DS V2.
 - **Proibido:** repost e conteúdo com marca d'água; introduções, logos ou vinhetas no início; engajamento artificial (referência de conteúdo, seção 9).
 - **Regras visuais de texto e legenda:** estão no DS V2.
+- **Hashtags: no máximo 5 por legenda, em qualquer plataforma** (decisão do Diego, 01/12/2026: "as plataformas só permitem no máximo 5 hashtags"). Vale para toda legenda, de Reel, carrossel ou qualquer post, e substitui os "~6" de `docs/FORMATOS_REELS.md`, 8. Conferir a contagem antes de entregar.
 
 ## 10. Arquivo e viagens já realizadas
 

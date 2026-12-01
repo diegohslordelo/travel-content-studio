@@ -27,5 +27,5 @@ Ir pra Barcelona é muito caro? Nem sempre. 👀
 
 📍 Barcelona, Espanha
 
-#barcelona #viagemeuropa #viagembarata #dicasdeviagem #espanha #primeirodia
+#barcelona #viagemeuropa #viagembarata #dicasdeviagem #primeirodia
 ```
