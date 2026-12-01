@@ -1,0 +1,162 @@
+{
+ "cor": "HEVC 10 bits, HLG (arib-std-b67), BT.2020, igual aos brutos",
+ "som": "nenhum (faixa muda)",
+ "versoes": {
+  "A": {
+   "arquivo": "reel_barcelona-gratis_rev3_A.mp4",
+   "duracao_s": 28.5,
+   "cortes": [
+    {
+     "id": "gancho_andando",
+     "de": 0.0,
+     "ate": 3.0,
+     "texto": "Ir pra Barcelona é muito caro"
+    },
+    {
+     "id": "sagrada",
+     "de": 3.0,
+     "ate": 5.5,
+     "texto": "Vista da Sagrada Família | 0 euros"
+    },
+    {
+     "id": "montjuic",
+     "de": 5.5,
+     "ate": 8.0,
+     "texto": "Montjuïc | 0 euros"
+    },
+    {
+     "id": "barceloneta",
+     "de": 8.0,
+     "ate": 10.5,
+     "texto": "Barceloneta | 0 euros"
+    },
+    {
+     "id": "arco",
+     "de": 10.5,
+     "ate": 13.0,
+     "texto": "Arco do Triunfo | 0 euros"
+    },
+    {
+     "id": "cidadela",
+     "de": 13.0,
+     "ate": 15.5,
+     "texto": "Parque da Cidadela | 0 euros"
+    },
+    {
+     "id": "rambla",
+     "de": 15.5,
+     "ate": 18.0,
+     "texto": "La Rambla | 0 euros"
+    },
+    {
+     "id": "beijo",
+     "de": 18.0,
+     "ate": 20.5,
+     "texto": "Muro do Beijo | 0 euros"
+    },
+    {
+     "id": "catedral",
+     "de": 20.5,
+     "ate": 23.0,
+     "texto": "Catedral de Barcelona (por fora) | 0 euros"
+    },
+    {
+     "id": "batllo",
+     "de": 23.0,
+     "ate": 24.23,
+     "texto": "Casa Batlló e Casa Milà (por fora) | 0 euros"
+    },
+    {
+     "id": "mila",
+     "de": 24.23,
+     "ate": 25.5,
+     "texto": ""
+    },
+    {
+     "id": "parkguell",
+     "de": 25.5,
+     "ate": 28.5,
+     "texto": ""
+    }
+   ]
+  },
+  "B": {
+   "arquivo": "reel_barcelona-gratis_rev3_B.mp4",
+   "duracao_s": 28.5,
+   "cortes": [
+    {
+     "id": "gancho_selfie",
+     "de": 0.0,
+     "ate": 3.0,
+     "texto": "Ir pra Barcelona é muito caro"
+    },
+    {
+     "id": "sagrada",
+     "de": 3.0,
+     "ate": 5.5,
+     "texto": "Vista da Sagrada Família | 0 euros"
+    },
+    {
+     "id": "montjuic",
+     "de": 5.5,
+     "ate": 8.0,
+     "texto": "Montjuïc | 0 euros"
+    },
+    {
+     "id": "barceloneta",
+     "de": 8.0,
+     "ate": 10.5,
+     "texto": "Barceloneta | 0 euros"
+    },
+    {
+     "id": "arco",
+     "de": 10.5,
+     "ate": 13.0,
+     "texto": "Arco do Triunfo | 0 euros"
+    },
+    {
+     "id": "cidadela",
+     "de": 13.0,
+     "ate": 15.5,
+     "texto": "Parque da Cidadela | 0 euros"
+    },
+    {
+     "id": "rambla",
+     "de": 15.5,
+     "ate": 18.0,
+     "texto": "La Rambla | 0 euros"
+    },
+    {
+     "id": "beijo",
+     "de": 18.0,
+     "ate": 20.5,
+     "texto": "Muro do Beijo | 0 euros"
+    },
+    {
+     "id": "catedral",
+     "de": 20.5,
+     "ate": 23.0,
+     "texto": "Catedral de Barcelona (por fora) | 0 euros"
+    },
+    {
+     "id": "batllo",
+     "de": 23.0,
+     "ate": 24.23,
+     "texto": "Casa Batlló e Casa Milà (por fora) | 0 euros"
+    },
+    {
+     "id": "mila",
+     "de": 24.23,
+     "ate": 25.5,
+     "texto": ""
+    },
+    {
+     "id": "parkguell",
+     "de": 25.5,
+     "ate": 28.5,
+     "texto": ""
+    }
+   ]
+  }
+ }
+}
