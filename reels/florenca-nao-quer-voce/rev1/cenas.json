@@ -114,7 +114,8 @@
    "t": 0.6
   },
   "mercado": "mercado_central.jpg",
-  "mapa_google": "mapa_google.png"
+  "mapa_google": "mapa_google.png",
+  "mapa_google_cheio": "mapa_google_cheio.png"
  },
  "gancho": {
   "topo": 290,
@@ -601,12 +602,11 @@
    "anim": "mapa_real",
    "layout": "split",
    "ini": "f8:^",
-   "fim": "f8:porque-0.05",
+   "fim": "f8:Aproveita-0.05",
    "numero": 2,
    "marcos": {
     "numero": "f8:Segundo",
-    "marca": "f8:nessa",
-    "print": "f8:print"
+    "marca": "f8:nessa"
    },
    "dados": {
     "mapa": "mapa_google",
@@ -615,12 +615,28 @@
    "nota": "print do Google Maps enviado pelo Diego (02/12/2026), só recortado; centro circulado à mão"
   },
   {
+   "id": "mapa_print",
+   "tipo": "anim",
+   "anim": "mapa_real",
+   "layout": "full",
+   "ini": "f8:Aproveita-0.05",
+   "fim": "f8b:porque-0.05",
+   "marcos": {
+    "marca": "f8:Aproveita-3",
+    "print": "f8:print"
+   },
+   "dados": {
+    "mapa": "mapa_google_cheio"
+   },
+   "nota": "pedido do Diego (02/12/2026): em 'tira print' o mapa já está em tela cheia com o centro circulado; depois do som da foto fica 1,8 s parado, sem fala, para dar tempo do print"
+  },
+  {
    "id": "andar",
    "tipo": "broll",
    "layout": "full",
    "arquivo": "IMG_5591.MOV",
    "ini_src": 5.0,
-   "ini": "f8:porque-0.05",
+   "ini": "f8b:porque-0.05",
    "fim": "f9:^",
    "transicao": "whip",
    "kb": [
@@ -631,12 +647,12 @@
     {
      "texto": "ANDAR PELA",
      "tam": 110,
-     "em": "f8:andar-0.05"
+     "em": "f8b:andar-0.05"
     },
     {
      "texto": "CIDADE",
      "tam": 160,
-     "em": "f8:cidade-0.05",
+     "em": "f8b:cidade-0.05",
      "cor": "ambar"
     }
    ]
@@ -1063,7 +1079,7 @@
   },
   {
    "arquivo": "PDX_swish.wav",
-   "em": "f8:porque-0.05",
+   "em": "f8b:porque-0.05",
    "desl": 0.1,
    "rel_db": -6,
    "alinhar": "pico",

@@ -182,11 +182,23 @@ def voz_e_fala():
         seg = y[int(round(a * SR)):int(round(a * SR)) + m].copy()
         seg[:fade] *= np.linspace(0, 1, fade)
         seg[-fade:] *= np.linspace(1, 0, fade)
+        # pausa depois do trecho (pedido do Diego, 02/12/2026: tempo para a pessoa tirar o print do mapa): som ambiente do
+        # quarto, tirado de um trecho sem fala da própria gravação (edicao.json, audio.tom_quarto); a imagem fica parada
+        pq = round(fa.get("pausa_depois", 0) * FPS)
+        if pq:
+            t0, t1 = ed["audio"]["tom_quarto"]
+            tom = y[int(t0 * SR):int(t1 * SR)].copy()
+            mp = int(round(pq / FPS * SR))
+            tom = np.tile(tom, mp // len(tom) + 1)[:mp]
+            tom[:fade] *= np.linspace(0, 1, fade)
+            tom[-fade:] *= np.linspace(1, 0, fade)
+            seg = np.concatenate([seg, tom])
         pedacos.append(seg)
-        trechos.append({"fala": fa["id"], "in": a, "out": round(a + nq / FPS, 4), "inicio": round(t, 4), "quadros": nq, "pb": bool(fa.get("pb"))})
+        trechos.append({"fala": fa["id"], "in": a, "out": round(a + nq / FPS, 4), "inicio": round(t, 4), "quadros": nq + pq, "pausa_q": pq,
+                        "pb": bool(fa.get("pb"))})
         for w in alin[fa["id"]]:
             palavras.append({"fala": fa["id"], "texto": w["texto"], "ini": round(t + w["ini"] - a, 3), "fim": round(t + w["fim"] - a, 3), "prob": w["prob"]})
-        t += nq / FPS
+        t += (nq + pq) / FPS
     voz = np.concatenate(pedacos)
     voz, frases_rel = nivelar_frases(voz, palavras)
     sf.write(os.path.join(TMP, "voz_igualada.wav"), voz.astype(np.float32), SR)
@@ -215,7 +227,9 @@ def voz_e_fala():
     for i, tr in enumerate(trechos):
         p = os.path.join(TMP, f"fala_{i}_{tr['in']:.3f}_{tr['quadros']}.mp4")
         if not os.path.exists(p):
-            sh(["ffmpeg", "-v", "error", "-y", "-ss", f"{tr['in']:.4f}", "-i", arq, "-vf", f"{conv}scale=1080:1920:flags=lanczos,fps={FPS}",
+            pausa = f",tpad=stop_mode=clone:stop={tr['pausa_q']}" if tr.get("pausa_q") else ""  # pausa: último quadro parado
+            sh(["ffmpeg", "-v", "error", "-y", "-ss", f"{tr['in']:.4f}", "-i", arq, "-vf",
+                f"{conv}scale=1080:1920:flags=lanczos,fps={FPS},trim=end_frame={tr['quadros'] - tr.get('pausa_q', 0)}{pausa}",
                 "-frames:v", str(tr["quadros"]), "-an", *X264, p])
         partes.append(p)
     lst = os.path.join(TMP, "fala.txt")
@@ -237,7 +251,7 @@ def resolver(anc, palavras):
     """'f2:menos', 'f6:de#2', 'f3:mais-0.05', 'f2:^' (início do trecho), número em s. Devolve segundos no tempo do Reel."""
     if isinstance(anc, (int, float)):
         return float(anc)
-    m = re.match(r"^(f\d+):([^#+\-]+)(?:#(\d+))?([+\-][\d.]+)?$", anc)
+    m = re.match(r"^(f\d+[a-z]?):([^#+\-]+)(?:#(\d+))?([+\-][\d.]+)?$", anc)
     if not m:
         raise ValueError(anc)
     fala, pal, n, desl = m.group(1), m.group(2), int(m.group(3) or 1), float(m.group(4) or 0)

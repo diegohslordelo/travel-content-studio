@@ -32,10 +32,10 @@
    "id": "f4",
    "fonte": "Q",
    "in": 31.3,
-   "out": 33.8,
+   "out": 32.733,
    "texto": "Rapaz, é gente, viu, véi.",
    "pb": true,
-   "nota": "preto e branco; inclui o gole depois da frase (32,8–33,8 s)"
+   "nota": "preto e branco; corta no quadro em que a xícara encosta na boca (32,73 s), logo depois do 'véi' (pedido do Diego, 02/12/2026: sem mostrar o gole)"
   },
   {
    "id": "f5",
@@ -62,8 +62,17 @@
    "id": "f8",
    "fonte": "Q",
    "in": 101.66,
+   "out": 106.31,
+   "texto": "Segundo, quando for fechar sua hospedagem, fica nessa parte daqui que eu estou marcando na tela. Aproveita e tira print,",
+   "pausa_depois": 1.8,
+   "nota": "depois de 'tira print' o mapa fica 1,8 s parado em tela cheia, sem fala, para dar tempo do print (pedido do Diego, 02/12/2026); o corte cai no silêncio de 106,28–106,37 s"
+  },
+  {
+   "id": "f8b",
+   "fonte": "Q",
+   "in": 106.31,
    "out": 109.78,
-   "texto": "Segundo, quando for fechar sua hospedagem, fica nessa parte daqui que eu estou marcando na tela. Aproveita e tira print, porque uma das partes mais gostosas da experiência de Florença é você andar pela cidade."
+   "texto": "porque uma das partes mais gostosas da experiência de Florença é você andar pela cidade."
   },
   {
    "id": "f9",
@@ -113,6 +122,10 @@
   "fade_ms": 12,
   "passa_alta_hz": 70,
   "alvo_lufs": -14,
-  "pico_dbtp": -1
+  "pico_dbtp": -1,
+  "tom_quarto": [
+   96.2,
+   98.0
+  ]
  }
 }

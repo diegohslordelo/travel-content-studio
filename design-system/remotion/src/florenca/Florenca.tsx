@@ -56,6 +56,7 @@ type Cena = {
     /** chave em `imagens` do print do mapa (anim "mapa_real") */
     mapa?: string;
     estacao?: boolean;
+    cheia?: boolean;
   };
   /** ponto (0–1) para onde a aproximação lenta do plano caminha (ex.: o Duomo na vista do Piazzale) */
   kbOrigem?: [number, number];
@@ -410,7 +411,7 @@ const ApoioConteudo: React.FC<{ p: PropsFlorenca; cena: Cena }> = ({ p, cena }) 
         {cena.anim === "gato3" && <Gato3 t={t} marcos={m} fundo={fundo} linhas={linhas} />}
         {cena.anim === "relogio" && <Relogio t={t} marcos={m} fundo={fundo} linhas={linhas} de={d.de ?? [10, 15]} para={d.para} semHora={d.semHora} />}
         {cena.anim === "mapa" && <Mapa t={t} marcos={m} fundo={fundo} linhas={linhas} pinos={d.pinos} />}
-        {cena.anim === "mapa_real" && d.mapa && <MapaReal t={t} marcos={m} src={p.imagens[d.mapa].arquivo} estacao={d.estacao} />}
+        {cena.anim === "mapa_real" && d.mapa && <MapaReal t={t} marcos={m} src={p.imagens[d.mapa].arquivo} estacao={d.estacao} cheia={cena.layout === "full"} />}
         {cena.anim === "transporte" && <Transporte t={t} marcos={m} fundo={fundo} linhas={linhas} />}
         {cena.anim === "ouro" && <DicaOuro t={t} marcos={m} fundo={fundo} linhas={linhas} />}
         {cena.anim === "mercado" && <Mercado t={t} marcos={m} fundo={fundo} linhas={linhas} />}

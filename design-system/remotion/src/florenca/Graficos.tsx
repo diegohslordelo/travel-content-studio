@@ -573,42 +573,44 @@ export const Mercado: React.FC<{ t: number; marcos: Record<string, number>; fund
  * "print" a tela pisca como captura; no marco "estacao" o pino da estação (fim dos trilhos) pulsa e a rota até o
  * Duomo se desenha. Coordenadas em px do recorte de 1080 × 900.
  */
-const CIRC = { cx: 600, cy: 468, rx: 412, ry: 292, giro: -6 };
-const ESTACAO_MAPA: [number, number] = [222, 96];
-const DUOMO_MAPA: [number, number] = [650, 300];
-const circuloAMao = () => {
+type GeoMapa = { h: number; circ: { cx: number; cy: number; rx: number; ry: number; giro: number }; estacao: [number, number]; duomo: [number, number]; fique: [number, number]; credito: boolean };
+/** Tela dividida: recorte (0, 1000)–(1010, 1842) do print, escala 1,069. */
+const GEO_SPLIT: GeoMapa = { h: 900, circ: { cx: 600, cy: 468, rx: 412, ry: 292, giro: -6 }, estacao: [222, 96], duomo: [650, 300], fique: [620, 612], credito: true };
+/** Tela cheia: recorte (0, 495)–(940, 2166) do print, escala 1,149 (o logo do Google Maps fica no rodapé). */
+const GEO_CHEIA: GeoMapa = { h: 1920, circ: { cx: 645, cy: 1083, rx: 425, ry: 314, giro: -6 }, estacao: [238, 683], duomo: [698, 903], fique: [666, 1236], credito: false };
+const circuloAMao = (c: GeoMapa["circ"]) => {
   const n = 96;
   const pts: string[] = [];
   for (let k = 0; k <= n; k++) {
     const a = -1.9 + (k / n) * Math.PI * 2 * 1.07; // passa um pouco do ponto inicial, como quem circula à mão
     const r = 1 + 0.025 * Math.sin(3 * a + 0.6) + 0.012 * Math.sin(7 * a);
-    const x = CIRC.rx * r * Math.cos(a);
-    const y = CIRC.ry * r * Math.sin(a);
-    const g = (CIRC.giro * Math.PI) / 180;
-    const xr = CIRC.cx + x * Math.cos(g) - y * Math.sin(g);
-    const yr = CIRC.cy + x * Math.sin(g) + y * Math.cos(g);
-    pts.push(`${k ? "L" : "M"}${xr.toFixed(1)} ${yr.toFixed(1)}`);
+    const x = c.rx * r * Math.cos(a);
+    const y = c.ry * r * Math.sin(a);
+    const g = (c.giro * Math.PI) / 180;
+    pts.push(`${k ? "L" : "M"}${(c.cx + x * Math.cos(g) - y * Math.sin(g)).toFixed(1)} ${(c.cy + x * Math.sin(g) + y * Math.cos(g)).toFixed(1)}`);
   }
   return pts.join(" ");
 };
-const CIRCULO = circuloAMao();
+const CIRCULOS = { split: circuloAMao(GEO_SPLIT.circ), cheia: circuloAMao(GEO_CHEIA.circ) };
 
-export const MapaReal: React.FC<{ t: number; marcos: Record<string, number>; src: string; estacao?: boolean }> = ({ t, marcos, src, estacao = false }) => {
+export const MapaReal: React.FC<{ t: number; marcos: Record<string, number>; src: string; estacao?: boolean; cheia?: boolean }> = ({ t, marcos, src, estacao = false, cheia = false }) => {
+  const G = cheia ? GEO_CHEIA : GEO_SPLIT;
+  const CIRCULO = cheia ? CIRCULOS.cheia : CIRCULOS.split;
   const mk = marcos.marca ?? 99;
   const ev = evolvePath(easeInOut((t - mk) / 0.9), CIRCULO);
   const fecha = ease((t - mk - 0.85) / 0.35);
   const flash = marcos.print !== undefined && t >= marcos.print ? clamp(1 - (t - marcos.print) / 0.25) : 0;
   const me = marcos.estacao ?? 99;
   const pulso = t >= me ? ((t - me) % 0.9) / 0.9 : 0;
-  const [ex, ey] = ESTACAO_MAPA;
-  const [dx, dy] = DUOMO_MAPA;
+  const [ex, ey] = G.estacao;
+  const [dx, dy] = G.duomo;
   const rotaD = `M${ex} ${ey + 6} Q ${ex + 120} ${dy + 40} ${dx - 40} ${dy + 20}`;
   const rota = evolvePath(easeInOut((t - me) / 0.6), rotaD);
   const ePino = pop((t - (estacao ? 0.1 : 99)) / 0.3);
   return (
     <div style={{ position: "absolute", inset: 0, background: "#F2F2F2" }}>
-      <Img src={staticFile(src)} style={{ position: "absolute", inset: 0, width: 1080, height: 900, scale: String(1.0 + 0.02 * clamp(t / 5)) }} />
-      <svg width={1080} height={900} style={{ position: "absolute", inset: 0 }}>
+      <Img src={staticFile(src)} style={{ position: "absolute", inset: 0, width: 1080, height: G.h, scale: String(1.0 + 0.02 * clamp(t / 5)) }} />
+      <svg width={1080} height={G.h} style={{ position: "absolute", inset: 0 }}>
         <path d={CIRCULO} fill={`rgba(224,174,92,${0.16 * fecha})`} stroke="none" />
         <path
           d={CIRCULO}
@@ -623,10 +625,10 @@ export const MapaReal: React.FC<{ t: number; marcos: Record<string, number>; src
         />
         {fecha > 0 && (
           <text
-            x={620}
-            y={612}
+            x={G.fique[0]}
+            y={G.fique[1]}
             textAnchor="middle"
-            style={{ font: `400 ${Math.round(88 * (0.85 + 0.15 * fecha))}px ${TITULO}` }}
+            style={{ font: `400 ${Math.round((cheia ? 104 : 88) * (0.85 + 0.15 * fecha))}px ${TITULO}` }}
             fill={AMBAR}
             stroke={FUNDO}
             strokeWidth={10}
@@ -643,18 +645,11 @@ export const MapaReal: React.FC<{ t: number; marcos: Record<string, number>; src
           <Pino x={ex} y={ey} e={ePino} cor={t >= me ? PALETA.vermelho : AMBAR} nome="ESTAÇÃO" pulso={pulso} />
         )}
       </svg>
-      <div
-        style={{
-          position: "absolute",
-          right: 20,
-          top: 14,
-          font: `700 22px ${TEXTO}`,
-          color: "#3C4043",
-          textShadow: "0 0 4px #fff, 0 0 2px #fff",
-        }}
-      >
-        Google Maps
-      </div>
+      {G.credito && (
+        <div style={{ position: "absolute", right: 20, top: 14, font: `700 22px ${TEXTO}`, color: "#3C4043", textShadow: "0 0 4px #fff, 0 0 2px #fff" }}>
+          Google Maps
+        </div>
+      )}
       {flash > 0 && <div style={{ position: "absolute", inset: 0, background: "#fff", opacity: flash * 0.85 }} />}
     </div>
   );
