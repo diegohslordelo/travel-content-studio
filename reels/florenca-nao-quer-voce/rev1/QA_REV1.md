@@ -52,10 +52,10 @@ Todo plano do acervo e todo trecho seu em tela cheia fica **2 s ou mais** na tel
 | 10 | 24.03–27.23 | muito cheio. Então chega antes das 10h para não pegar tanta fila assim. | multidão na lateral da Catedral; carimbo MUITO CHEIO; CHEGA ANTES / DAS 10H | IMG_5555 | tela dividida · vídeo | corte seco |
 | 11 | 27.23–29.87 | Lembrando que a subida na cúpula e no campanário é paga, | cúpula do Duomo; SUBIDA NA / CÚPULA / E NO CAMPANÁRIO; carimbo PAGO | IMG_5570 | tela cheia · vídeo | corte seco |
 | 12 | 29.87–31.47 | a parte gratuita é a entrada na igreja. | nave da Catedral por dentro; carimbo GRÁTIS; ENTRADA NA IGREJA | IMG_5832 (quadro) | tela dividida · foto | corte seco |
-| 13 | 31.47–36.10 | Segundo, quando for fechar sua hospedagem, fica nessa parte daqui que eu estou marcando na tela. Aproveita e tira print, | selo 2; mapa esquemático: Arno, estação, Duomo, Ponte Vecchio, Piazzale; o centro é contornado e pintado em 'nessa parte'; FIQUE AQUI; pisca como captura em 'print' | desenho | tela dividida · animação | corte seco |
+| 13 | 31.47–36.10 | Segundo, quando for fechar sua hospedagem, fica nessa parte daqui que eu estou marcando na tela. Aproveita e tira print, | selo 2; o seu print do Google Maps; o centro (Duomo, Repubblica, Quartiere 1, Ponte Vecchio) é circulado à mão em 'nessa parte'; FIQUE AQUI; pisca como captura em 'print' | print do Google Maps | tela dividida · animação | corte seco |
 | 14 | 36.10–39.60 | porque uma das partes mais gostosas da experiência de Florença é você andar pela cidade. | rua estreita do centro, a pé; ANDAR PELA / CIDADE | IMG_5591 | tela cheia · vídeo | whip |
 | 15 | 39.60–41.67 | Lá você não precisa gastar com transporte. | ônibus em traço riscado com X vermelho; SEM GASTAR / COM TRANSPORTE | desenho | tela dividida · animação | corte seco |
-| 16 | 41.67–43.70 | Eu mesmo só gastei para sair da estação de trem. | o mapa de novo; o pino da estação pulsa e a rota estação → centro acende | desenho | tela dividida · animação | corte seco |
+| 16 | 41.67–43.70 | Eu mesmo só gastei para sair da estação de trem. | o mesmo print com o centro circulado; o pino da estação (fim dos trilhos) pulsa e a rota até o Duomo se desenha | print do Google Maps | tela dividida · animação | corte seco |
 | 17 | 43.70–46.27 | Em terceiro, reserva um final de tarde para ver o pôr do sol | selo 3; o Davi do Piazzale; UM FINAL / DE TARDE | IMG_5905 | tela dividida · vídeo | corte seco |
 | 18 | 46.27–49.13 | na Piazzale Michelangelo, que você não vai se arrepender. | pôr do sol visto do Piazzale; PIAZZALE / MICHELANGELO | IMG_5964 | tela cheia · vídeo | corte seco |
 | 19 | 49.13–53.33 | Tem uma vista surreal de Florença e lá você consegue ter dimensão do tamanho da Catedral do Duomo. | vista de Florença do Piazzale; a aproximação caminha até o Duomo; VISTA / SURREAL | IMG_5939 | tela cheia · vídeo | zoom |
@@ -77,13 +77,14 @@ Todo plano do acervo e todo trecho seu em tela cheia fica **2 s ou mais** na tel
 
 **Da internet:**
 - print da La Nazione (06/12/2025), a página real recortada (logo, manchete e o parágrafo do dado), sem mudar texto;
-- foto do Mercado Central por fora (Fred Romero, Flickr, CC BY 2.0, via Wikimedia Commons), com o crédito na imagem e na legenda do post.
+- foto do Mercado Central por fora (Fred Romero, Flickr, CC BY 2.0, via Wikimedia Commons), com o crédito na imagem e na legenda do post;
+- o print do Google Maps que você mandou em 02/12/2026, só recortado (sem a barra de busca, os botões e o painel do app), com "Google Maps" no canto, já que o logo do app sai no recorte.
 
 O Commons recusou as buscas por limite de acesso (erro 429) a maior parte da sessão, então **a cúpula e o campanário ficaram com as imagens de vocês**: a cúpula aparece inteira (IMG_5570), e o Campanário (com andaime) aparece no gancho e no "de graça".
 
 **Estabilidade:** o tremor de cada plano foi medido (correlação de fase, `../_tmp/estabilidade.json`), e só entraram as janelas mais estáveis. Os planos andando (Catedral, multidão, ruas, Davi) foram estabilizados com `vidstab` com zoom fixo de 5% e deslocamento limitado: tira o tremor da mão sem reenquadrar.
 
-**Imagem que não engana (CLAUDE.md, 9):** fita, gato, relógio, mapa, ônibus e medalha são desenho chapado. O mapa é esquemático (não é mapa oficial). O relógio dos "45 minutos" não mostra hora, porque a fala não diz hora.
+**Imagem que não engana (CLAUDE.md, 9):** fita, gato, relógio, ônibus e medalha são desenho chapado. O mapa é o print real do Google Maps; o círculo e o pino são desenho por cima. O relógio dos "45 minutos" não mostra hora, porque a fala não diz hora.
 
 ## 3. Voz
 

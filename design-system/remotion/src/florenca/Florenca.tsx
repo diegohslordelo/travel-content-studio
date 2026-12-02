@@ -16,7 +16,7 @@ import { Audio, Video } from "@remotion/media";
 import { AbsoluteFill, CalculateMetadataFunction, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Placa, Modulo } from "../ds/Placa";
 import { Som } from "../ds/Som";
-import { DicaOuro, Gato3, Linha, Mapa, Marca, Mercado, Moradores, PrintCai, Relogio, Transporte, pop } from "./Graficos";
+import { DicaOuro, Gato3, Linha, Mapa, MapaReal, Marca, Mercado, Moradores, PrintCai, Relogio, Transporte, pop } from "./Graficos";
 import { PALETA, SERIFA, SOMBRA_GANCHO, SOMBRA_TEXTO, TEXTO, TITULO, brancoParaAmbar, clamp, ease, easeInOut, lerp } from "./estilo";
 
 type PalavraLeg = { texto: string; ini: number; fim: number };
@@ -35,7 +35,7 @@ type Cena = {
   foco?: [number, number];
   foco_fim?: [number, number];
   foto?: string;
-  anim?: "print" | "moradores" | "gato3" | "relogio" | "mapa" | "transporte" | "ouro" | "mercado";
+  anim?: "print" | "moradores" | "gato3" | "relogio" | "mapa" | "mapa_real" | "transporte" | "ouro" | "mercado";
   fundo?: string;
   dados?: {
     print?: string;
@@ -53,6 +53,9 @@ type Cena = {
     para?: [number, number];
     semHora?: boolean;
     pinos?: string[];
+    /** chave em `imagens` do print do mapa (anim "mapa_real") */
+    mapa?: string;
+    estacao?: boolean;
   };
   /** ponto (0–1) para onde a aproximação lenta do plano caminha (ex.: o Duomo na vista do Piazzale) */
   kbOrigem?: [number, number];
@@ -407,6 +410,7 @@ const ApoioConteudo: React.FC<{ p: PropsFlorenca; cena: Cena }> = ({ p, cena }) 
         {cena.anim === "gato3" && <Gato3 t={t} marcos={m} fundo={fundo} linhas={linhas} />}
         {cena.anim === "relogio" && <Relogio t={t} marcos={m} fundo={fundo} linhas={linhas} de={d.de ?? [10, 15]} para={d.para} semHora={d.semHora} />}
         {cena.anim === "mapa" && <Mapa t={t} marcos={m} fundo={fundo} linhas={linhas} pinos={d.pinos} />}
+        {cena.anim === "mapa_real" && d.mapa && <MapaReal t={t} marcos={m} src={p.imagens[d.mapa].arquivo} estacao={d.estacao} />}
         {cena.anim === "transporte" && <Transporte t={t} marcos={m} fundo={fundo} linhas={linhas} />}
         {cena.anim === "ouro" && <DicaOuro t={t} marcos={m} fundo={fundo} linhas={linhas} />}
         {cena.anim === "mercado" && <Mercado t={t} marcos={m} fundo={fundo} linhas={linhas} />}

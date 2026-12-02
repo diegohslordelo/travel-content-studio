@@ -563,3 +563,99 @@ export const Mercado: React.FC<{ t: number; marcos: Record<string, number>; fund
     </div>
   );
 };
+
+// ---------------------------------------------------------------- mapa real (print do Google Maps do Diego)
+/**
+ * Pedido do Diego (02/12/2026): o print do Google Maps que ele mandou, com o centro circulado (no lugar do mapa
+ * desenhado). O print foi só recortado (sem a barra de busca, os botões e o painel do app); o crédito do Google Maps
+ * fica no canto, porque o logo do app sai no recorte. No marco "marca" um círculo âmbar feito à mão contorna o centro
+ * histórico (Duomo, Repubblica, Quartiere 1, Ponte Vecchio); "FIQUE AQUI" entra quando o círculo fecha; no marco
+ * "print" a tela pisca como captura; no marco "estacao" o pino da estação (fim dos trilhos) pulsa e a rota até o
+ * Duomo se desenha. Coordenadas em px do recorte de 1080 × 900.
+ */
+const CIRC = { cx: 600, cy: 468, rx: 412, ry: 292, giro: -6 };
+const ESTACAO_MAPA: [number, number] = [222, 96];
+const DUOMO_MAPA: [number, number] = [650, 300];
+const circuloAMao = () => {
+  const n = 96;
+  const pts: string[] = [];
+  for (let k = 0; k <= n; k++) {
+    const a = -1.9 + (k / n) * Math.PI * 2 * 1.07; // passa um pouco do ponto inicial, como quem circula à mão
+    const r = 1 + 0.025 * Math.sin(3 * a + 0.6) + 0.012 * Math.sin(7 * a);
+    const x = CIRC.rx * r * Math.cos(a);
+    const y = CIRC.ry * r * Math.sin(a);
+    const g = (CIRC.giro * Math.PI) / 180;
+    const xr = CIRC.cx + x * Math.cos(g) - y * Math.sin(g);
+    const yr = CIRC.cy + x * Math.sin(g) + y * Math.cos(g);
+    pts.push(`${k ? "L" : "M"}${xr.toFixed(1)} ${yr.toFixed(1)}`);
+  }
+  return pts.join(" ");
+};
+const CIRCULO = circuloAMao();
+
+export const MapaReal: React.FC<{ t: number; marcos: Record<string, number>; src: string; estacao?: boolean }> = ({ t, marcos, src, estacao = false }) => {
+  const mk = marcos.marca ?? 99;
+  const ev = evolvePath(easeInOut((t - mk) / 0.9), CIRCULO);
+  const fecha = ease((t - mk - 0.85) / 0.35);
+  const flash = marcos.print !== undefined && t >= marcos.print ? clamp(1 - (t - marcos.print) / 0.25) : 0;
+  const me = marcos.estacao ?? 99;
+  const pulso = t >= me ? ((t - me) % 0.9) / 0.9 : 0;
+  const [ex, ey] = ESTACAO_MAPA;
+  const [dx, dy] = DUOMO_MAPA;
+  const rotaD = `M${ex} ${ey + 6} Q ${ex + 120} ${dy + 40} ${dx - 40} ${dy + 20}`;
+  const rota = evolvePath(easeInOut((t - me) / 0.6), rotaD);
+  const ePino = pop((t - (estacao ? 0.1 : 99)) / 0.3);
+  return (
+    <div style={{ position: "absolute", inset: 0, background: "#F2F2F2" }}>
+      <Img src={staticFile(src)} style={{ position: "absolute", inset: 0, width: 1080, height: 900, scale: String(1.0 + 0.02 * clamp(t / 5)) }} />
+      <svg width={1080} height={900} style={{ position: "absolute", inset: 0 }}>
+        <path d={CIRCULO} fill={`rgba(224,174,92,${0.16 * fecha})`} stroke="none" />
+        <path
+          d={CIRCULO}
+          fill="none"
+          stroke={AMBAR}
+          strokeWidth={12}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeDasharray={ev.strokeDasharray}
+          strokeDashoffset={ev.strokeDashoffset}
+          style={{ filter: "drop-shadow(0 3px 4px rgba(0,0,0,0.35))" }}
+        />
+        {fecha > 0 && (
+          <text
+            x={620}
+            y={612}
+            textAnchor="middle"
+            style={{ font: `400 ${Math.round(88 * (0.85 + 0.15 * fecha))}px ${TITULO}` }}
+            fill={AMBAR}
+            stroke={FUNDO}
+            strokeWidth={10}
+            paintOrder="stroke"
+            opacity={fecha}
+          >
+            FIQUE AQUI
+          </text>
+        )}
+        {estacao && t >= me && (
+          <path d={rotaD} fill="none" stroke={PALETA.vermelho} strokeWidth={8} strokeDasharray={rota.strokeDasharray} strokeDashoffset={rota.strokeDashoffset} strokeLinecap="round" />
+        )}
+        {estacao && (
+          <Pino x={ex} y={ey} e={ePino} cor={t >= me ? PALETA.vermelho : AMBAR} nome="ESTAÇÃO" pulso={pulso} />
+        )}
+      </svg>
+      <div
+        style={{
+          position: "absolute",
+          right: 20,
+          top: 14,
+          font: `700 22px ${TEXTO}`,
+          color: "#3C4043",
+          textShadow: "0 0 4px #fff, 0 0 2px #fff",
+        }}
+      >
+        Google Maps
+      </div>
+      {flash > 0 && <div style={{ position: "absolute", inset: 0, background: "#fff", opacity: flash * 0.85 }} />}
+    </div>
+  );
+};

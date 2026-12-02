@@ -113,7 +113,8 @@
    "arquivo": "IMG_5982.MOV",
    "t": 0.6
   },
-  "mercado": "mercado_central.jpg"
+  "mercado": "mercado_central.jpg",
+  "mapa_google": "mapa_google.png"
  },
  "gancho": {
   "topo": 290,
@@ -597,9 +598,8 @@
   {
    "id": "mapa",
    "tipo": "anim",
-   "anim": "mapa",
+   "anim": "mapa_real",
    "layout": "split",
-   "fundo": "fundo_vista",
    "ini": "f8:^",
    "fim": "f8:porque-0.05",
    "numero": 2,
@@ -609,8 +609,10 @@
     "print": "f8:print"
    },
    "dados": {
-    "linhas": []
-   }
+    "mapa": "mapa_google",
+    "estacao": false
+   },
+   "nota": "print do Google Maps enviado pelo Diego (02/12/2026), só recortado; centro circulado à mão"
   },
   {
    "id": "andar",
@@ -669,9 +671,8 @@
   {
    "id": "estacao",
    "tipo": "anim",
-   "anim": "mapa",
+   "anim": "mapa_real",
    "layout": "split",
-   "fundo": "fundo_vista",
    "ini": "f9:Eu-0.05",
    "fim": "f10:^",
    "marcos": {
@@ -679,14 +680,10 @@
     "estacao": "f9:estação-0.05"
    },
    "dados": {
-    "linhas": [],
-    "pinos": [
-     "estacao",
-     "duomo",
-     "ponte",
-     "piazzale"
-    ]
-   }
+    "mapa": "mapa_google",
+    "estacao": true
+   },
+   "nota": "print do Google Maps enviado pelo Diego (02/12/2026), só recortado; centro circulado à mão; pino na estação (fim dos trilhos) e rota até o Duomo"
   },
   {
    "id": "piazzale",
