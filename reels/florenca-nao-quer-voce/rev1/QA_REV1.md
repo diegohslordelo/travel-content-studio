@@ -18,7 +18,7 @@
 
 ## 1. A fala: o que entrou
 
-A gravação já vem editada por você, com transições de movimento entre as tomadas. Entram **15 trechos** (o trecho do "tira print" foi dividido para a pausa), na ordem da gravação, cortados só no silêncio e **sem acelerar**. Dos trechos que você gravou mais de uma vez, ficou a última tomada completa:
+A gravação já vem editada por você, com transições de movimento entre as tomadas. Entram **15 trechos** (o do "tira print" foi dividido só para ancorar as cenas; a fala segue contínua), na ordem da gravação, cortados só no silêncio e **sem acelerar**. Dos trechos que você gravou mais de uma vez, ficou a última tomada completa:
 
 | Trecho | Tomadas na gravação | Entrou |
 |---|---|---|
@@ -30,7 +30,7 @@ A gravação já vem editada por você, com transições de movimento entre as t
 
 **Preto e branco:** "Rapaz, é gente, viu, véi." (31,3–32,73 s da gravação, 11,20–12,63 s no Reel). O corte cai no quadro em que a xícara encosta na boca, logo depois do "véi": o gole não aparece (pedido seu, 02/12/2026). Volta à cor no "Mas calma".
 
-**Pausa para o print (pedido seu, 02/12/2026):** em "Aproveita e tira print" o mapa já está em tela cheia, com o centro circulado. Em "print" a tela pisca com o som da foto e o mapa fica **2,1 s parado, sem fala** (1,8 s de pausa com o som ambiente do próprio quarto, tirado de 96,2–98,0 s da gravação), antes de "porque uma das partes…".
+**Print do mapa (pedido seu, 02/12/2026):** em "Aproveita e tira print" o mapa já está em tela cheia, com o centro circulado, e fica assim durante toda a frase ("…porque uma das partes mais gostosas da experiência de Florença"), 3,2 s no total. Em "print" a tela pisca com o som da foto. Sem pausa muda: a fala segue contínua, e a rua andando entra em "é você andar pela cidade".
 
 **Corte no meio da sentada:** o "Pelo menos…" começa em 10,8 s da gravação, com você ainda se ajeitando na cadeira, como na Disney.
 
@@ -38,7 +38,7 @@ A gravação já vem editada por você, com transições de movimento entre as t
 
 ## 2. Decupagem visual (cena por cena)
 
-Todo plano do acervo e todo trecho seu em tela cheia fica **2 s ou mais** na tela, exceto o gancho (1,63 s, a duração da frase). Fotos e animações ficam entre 1,27 e 4,80 s. Cada troca cai numa palavra.
+Todo plano do acervo e todo trecho seu em tela cheia fica **2 s ou mais** na tela, exceto o gancho (1,63 s, a duração da frase). Fotos e animações ficam entre 1,10 e 4,80 s. Cada troca cai numa palavra.
 
 | # | Tempo (s) | Fala | Imagem | Fonte | Composição | Entrada |
 |---|---|---|---|---|---|---|
@@ -55,22 +55,22 @@ Todo plano do acervo e todo trecho seu em tela cheia fica **2 s ou mais** na tel
 | 11 | 26.17–28.80 | Lembrando que a subida na cúpula e no campanário é paga, | cúpula do Duomo; SUBIDA NA / CÚPULA / E NO CAMPANÁRIO; carimbo PAGO | IMG_5570 | tela cheia · vídeo | corte seco |
 | 12 | 28.80–30.40 | a parte gratuita é a entrada na igreja. | nave da Catedral por dentro; carimbo GRÁTIS; ENTRADA NA IGREJA | IMG_5832 (quadro) | tela dividida · foto | corte seco |
 | 13 | 30.40–34.07 | Segundo, quando for fechar sua hospedagem, fica nessa parte daqui que eu estou marcando na tela. | selo 2; o seu print do Google Maps; o centro (Duomo, Repubblica, Quartiere 1, Ponte Vecchio) é circulado à mão em 'nessa parte'; FIQUE AQUI | print do Google Maps | tela dividida · animação | corte seco |
-| 14 | 34.07–36.87 | Aproveita e tira print, (pausa de 1,8 s) | o mesmo mapa em tela cheia, já circulado; pisca como captura em 'print' (som da foto) e fica 2,1 s parado, sem fala, para dar tempo do print | print do Google Maps | tela cheia · animação | corte seco |
-| 15 | 36.87–40.33 | porque uma das partes mais gostosas da experiência de Florença é você andar pela cidade. | rua estreita do centro, a pé; ANDAR PELA / CIDADE | IMG_5591 | tela cheia · vídeo | whip |
-| 16 | 40.33–42.40 | Lá você não precisa gastar com transporte. | ônibus em traço riscado com X vermelho; SEM GASTAR / COM TRANSPORTE | desenho | tela dividida · animação | corte seco |
-| 17 | 42.40–44.43 | Eu mesmo só gastei para sair da estação de trem. | o print com o centro circulado; o pino da estação (fim dos trilhos) pulsa e a rota até o Duomo se desenha | print do Google Maps | tela dividida · animação | corte seco |
-| 18 | 44.43–47.00 | Em terceiro, reserva um final de tarde para ver o pôr do sol | selo 3; o Davi do Piazzale; UM FINAL / DE TARDE | IMG_5905 | tela dividida · vídeo | corte seco |
-| 19 | 47.00–49.87 | na Piazzale Michelangelo, que você não vai se arrepender. | pôr do sol visto do Piazzale; PIAZZALE / MICHELANGELO | IMG_5964 | tela cheia · vídeo | corte seco |
-| 20 | 49.87–54.07 | Tem uma vista surreal de Florença e lá você consegue ter dimensão do tamanho da Catedral do Duomo. | vista de Florença do Piazzale; a aproximação caminha até o Duomo; VISTA / SURREAL | IMG_5939 | tela cheia · vídeo | zoom |
-| 21 | 54.07–55.77 | Mas chega uns 45 minutos antes para | relógio sem hora escrita, ponteiros voltam 45 minutos; 45 MIN / ANTES | desenho | tela dividida · animação | corte seco |
-| 22 | 55.77–57.03 | pegar um bom lugar na escada. | a escadaria do Piazzale lotada (quadro parado); UM BOM LUGAR / NA ESCADA | IMG_5936 (quadro) | tela dividida · foto | corte seco |
-| 23 | 57.03–60.77 | E a dica extra para fechar com chave de ouro é que antes de você subir para assistir o pôr do sol, | medalha com a chave; DICA EXTRA / CHAVE / DE OURO / ANTES DO PÔR DO SOL | desenho | tela dividida · animação | corte seco |
-| 24 | 60.77–62.10 | você passa no Mercado Central | Mercado Central por fora, com o Duomo ao fundo (foto da internet, com crédito); MERCADO / CENTRAL | Commons, CC BY 2.0 | tela dividida · foto | corte seco |
-| 25 | 62.10–63.53 | e compra um bom vinho da Toscana. | a garrafa de Chianti de vocês (quadro parado); UM BOM VINHO / DA TOSCANA | IMG_5982 (quadro) | tela cheia · foto | corte seco |
-| 26 | 63.53–65.70 | A gente fez isso e valeu a pena demais. No fim, | pôr do sol no Piazzale; VALEU A PENA / DEMAIS | IMG_5963 | tela cheia · vídeo | dissolve |
-| 27 | 65.70–67.77 | Florença não quer o turista que corre, ela quer quem | você em tela cheia; NÃO QUER O / turista que corre | gravação | você em tela cheia · — | corte seco |
-| 28 | 67.77–71.30 | gasta tempo nas suas ruas charmosas e que conhece a cidade do jeito certo. | rua de pedra do centro; RUAS / CHARMOSAS; DO JEITO / certo | IMG_5718 | tela cheia · vídeo | corte seco |
-| 29 | 71.30–75.87 | Se você gostou, já segue esse perfil, que toda semana dou dicas de viagens por aqui. | pôr do sol no Arno + placa do DS V2 JÁ SEGUE ESSE PERFIL / PRIMEIRO DIA → | IMG_5812 | tela cheia · vídeo | corte seco |
+| 14 | 34.07–37.23 | Aproveita e tira print, porque uma das partes mais gostosas da experiência de Florença | o mesmo mapa em tela cheia, já circulado, durante toda a frase do print (tempo de tirar o print); pisca com o som da foto em 'print' | print do Google Maps | tela cheia · animação | corte seco |
+| 15 | 37.23–39.70 | é você andar pela cidade. Lá você não precisa | rua estreita do centro, a pé; ANDAR PELA / CIDADE | IMG_5591 | tela cheia · vídeo | whip |
+| 16 | 39.70–41.53 | gastar com transporte. Eu mesmo só gastei para | ônibus em traço riscado com X vermelho; SEM GASTAR / COM TRANSPORTE | desenho | tela dividida · animação | corte seco |
+| 17 | 41.53–42.63 | sair da estação de trem. | o print com o centro circulado; o pino da estação (fim dos trilhos) pulsa e a rota até o Duomo se desenha | print do Google Maps | tela dividida · animação | corte seco |
+| 18 | 42.63–45.20 | Em terceiro, reserva um final de tarde para ver o pôr do sol | selo 3; o Davi do Piazzale; UM FINAL / DE TARDE | IMG_5905 | tela dividida · vídeo | corte seco |
+| 19 | 45.20–48.07 | na Piazzale Michelangelo, que você não vai se arrepender. | pôr do sol visto do Piazzale; PIAZZALE / MICHELANGELO | IMG_5964 | tela cheia · vídeo | corte seco |
+| 20 | 48.07–52.27 | Tem uma vista surreal de Florença e lá você consegue ter dimensão do tamanho da Catedral do Duomo. | vista de Florença do Piazzale; a aproximação caminha até o Duomo; VISTA / SURREAL | IMG_5939 | tela cheia · vídeo | zoom |
+| 21 | 52.27–53.97 | Mas chega uns 45 minutos antes para | relógio sem hora escrita, ponteiros voltam 45 minutos; 45 MIN / ANTES | desenho | tela dividida · animação | corte seco |
+| 22 | 53.97–55.23 | pegar um bom lugar na escada. | a escadaria do Piazzale lotada (quadro parado); UM BOM LUGAR / NA ESCADA | IMG_5936 (quadro) | tela dividida · foto | corte seco |
+| 23 | 55.23–58.97 | E a dica extra para fechar com chave de ouro é que antes de você subir para assistir o pôr do sol, | medalha com a chave; DICA EXTRA / CHAVE / DE OURO / ANTES DO PÔR DO SOL | desenho | tela dividida · animação | corte seco |
+| 24 | 58.97–60.30 | você passa no Mercado Central | Mercado Central por fora, com o Duomo ao fundo (foto da internet, com crédito); MERCADO / CENTRAL | Commons, CC BY 2.0 | tela dividida · foto | corte seco |
+| 25 | 60.30–61.73 | e compra um bom vinho da Toscana. | a garrafa de Chianti de vocês (quadro parado); UM BOM VINHO / DA TOSCANA | IMG_5982 (quadro) | tela cheia · foto | corte seco |
+| 26 | 61.73–63.90 | A gente fez isso e valeu a pena demais. No fim, | pôr do sol no Piazzale; VALEU A PENA / DEMAIS | IMG_5963 | tela cheia · vídeo | dissolve |
+| 27 | 63.90–65.97 | Florença não quer o turista que corre, ela quer quem | você em tela cheia; NÃO QUER O / turista que corre | gravação | você em tela cheia · — | corte seco |
+| 28 | 65.97–69.50 | gasta tempo nas suas ruas charmosas e que conhece a cidade do jeito certo. | rua de pedra do centro; RUAS / CHARMOSAS; DO JEITO / certo | IMG_5718 | tela cheia · vídeo | corte seco |
+| 29 | 69.50–74.07 | Se você gostou, já segue esse perfil, que toda semana dou dicas de viagens por aqui. | pôr do sol no Arno + placa do DS V2 JÁ SEGUE ESSE PERFIL / PRIMEIRO DIA → | IMG_5812 | tela cheia · vídeo | corte seco |
 
 **Equilíbrio (29 cenas, média de 2,6 s):** você em tela cheia 3 · tela dividida com vídeo do acervo 5 · tela cheia com vídeo do acervo 7 · animações 10 · fotos 4 (três são quadros parados de vídeos de vocês com menos de 1,3 s ou para ilustrar a fala: a nave da Catedral, a escadaria e a garrafa de Chianti; uma é da internet: o Mercado Central).
 
@@ -113,7 +113,7 @@ O Commons recusou as buscas por limite de acesso (erro 429) a maior parte da ses
 | 1 | Duração | 75,87 s (voz de 74,87 s, com a pausa de 1,8 s do print, + 1 s de cauda no CTA) |
 | 2 | Formato | 1080 × 1920, 30 qps, H.264 CRF 10, AAC 320 kb/s 48 kHz |
 | 3 | Áudio | **−14,0 LUFS** integrados, LRA de 1,6 LU, pico de **−1,5 dBFS** (limitador em −1 dBTP com sobreamostragem 4×) |
-| 4 | Tempo na tela | Acervo e rosto ≥ 2,0 s (o gancho tem 1,63 s, a duração da frase); fotos ≥ 1,27 s; animações ≥ 1,27 s |
+| 4 | Tempo na tela | Acervo e rosto ≥ 2,0 s (o gancho tem 1,63 s, a duração da frase); fotos ≥ 1,27 s; animações ≥ 1,10 s |
 | 5 | Legendas | 99 grupos de 1 a 4 palavras, sempre 1 linha, centrados em x 540; largura máxima de 800 px pela métrica da fonte |
 | 6 | Nada na tela fora da fala | Todos os textos na tela são palavras ditas; os números dos selos (1, 2, 3) correspondem a "Primeiro", "Segundo" e "Em terceiro" |
 | 7 | Sons | Sem keen e sem música. Efeitos `PDX_*` nos volumes de trabalho (swish −6, impacto −4/−6, obturador −8, ar −6 dB da voz) e o *clack* do CTA |
@@ -141,7 +141,6 @@ Brutos em `../fonte/` (fora do git): `fonte/quarto/` (a gravação), `fonte/acer
 
 ## 8. Conferir no ouvido (o Claude não escuta)
 
-- **A pausa do print (35,05–36,87 s):** 1,8 s com o som ambiente do quarto. Confira se o ar fica natural com a música.
 - **Início do "Mas calma" (12,63 s):** o corte cai 0,1 s antes do "Mas", logo depois do movimento da câmera na sua gravação. Confira se não sobra ruído do movimento.
-- **Junções entre trechos:** 14 emendas no silêncio, sem espaço entre as falas (a única pausa é a do print).
+- **Junções entre trechos:** 14 emendas no silêncio, sem espaço entre as falas.
 - **Volume dos efeitos e do *clack*:** nenhum foi ouvido por humano.

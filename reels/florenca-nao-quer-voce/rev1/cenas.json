@@ -620,7 +620,7 @@
    "anim": "mapa_real",
    "layout": "full",
    "ini": "f8:Aproveita-0.05",
-   "fim": "f8b:porque-0.05",
+   "fim": "f8b:é-0.05",
    "marcos": {
     "marca": "f8:Aproveita-3",
     "print": "f8:print"
@@ -628,7 +628,7 @@
    "dados": {
     "mapa": "mapa_google_cheio"
    },
-   "nota": "pedido do Diego (02/12/2026): em 'tira print' o mapa já está em tela cheia com o centro circulado; depois do som da foto fica 1,8 s parado, sem fala, para dar tempo do print"
+   "nota": "pedido do Diego (02/12/2026): o mapa fica em tela cheia, circulado, durante 'Aproveita e tira print, porque uma das partes mais gostosas da experiência de Florença' (é o tempo de tirar o print); som da foto em 'print'; sem pausa muda"
   },
   {
    "id": "andar",
@@ -636,8 +636,8 @@
    "layout": "full",
    "arquivo": "IMG_5591.MOV",
    "ini_src": 5.0,
-   "ini": "f8b:porque-0.05",
-   "fim": "f9:^",
+   "ini": "f8b:é-0.05",
+   "fim": "f9:gastar-0.05",
    "transicao": "whip",
    "kb": [
     1.0,
@@ -655,7 +655,8 @@
      "em": "f8b:cidade-0.05",
      "cor": "ambar"
     }
-   ]
+   ],
+   "nota": "a rua a pé em 'é você andar pela cidade' e 'Lá você não precisa'"
   },
   {
    "id": "transporte",
@@ -663,8 +664,8 @@
    "anim": "transporte",
    "layout": "split",
    "fundo": "fundo_rua",
-   "ini": "f9:^",
-   "fim": "f9:Eu-0.05",
+   "ini": "f9:gastar-0.05",
+   "fim": "f9:sair-0.05",
    "marcos": {
     "xis": "f9:transporte-0.05"
    },
@@ -689,7 +690,7 @@
    "tipo": "anim",
    "anim": "mapa_real",
    "layout": "split",
-   "ini": "f9:Eu-0.05",
+   "ini": "f9:sair-0.05",
    "fim": "f10:^",
    "marcos": {
     "marca": "f9:Eu-3",
@@ -1079,7 +1080,7 @@
   },
   {
    "arquivo": "PDX_swish.wav",
-   "em": "f8b:porque-0.05",
+   "em": "f8b:é-0.05",
    "desl": 0.1,
    "rel_db": -6,
    "alinhar": "pico",

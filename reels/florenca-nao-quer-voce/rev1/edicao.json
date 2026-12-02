@@ -64,8 +64,7 @@
    "in": 101.66,
    "out": 106.31,
    "texto": "Segundo, quando for fechar sua hospedagem, fica nessa parte daqui que eu estou marcando na tela. Aproveita e tira print,",
-   "pausa_depois": 1.8,
-   "nota": "depois de 'tira print' o mapa fica 1,8 s parado em tela cheia, sem fala, para dar tempo do print (pedido do Diego, 02/12/2026); o corte cai no silêncio de 106,28–106,37 s"
+   "nota": "dividido em 'tira print,' só para ancorar as cenas; f8b começa no mesmo instante (106,31 s), sem pausa: a fala segue contínua (pedido do Diego, 02/12/2026: sem trecho parado)"
   },
   {
    "id": "f8b",
