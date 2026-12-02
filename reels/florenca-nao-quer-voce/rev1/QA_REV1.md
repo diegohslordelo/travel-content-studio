@@ -1,6 +1,6 @@
 # QA · Reel "Florença não quer você lá" (3 pulos do gato) · REV1
 
-**Entrega:** `reel_florenca-nao-quer-voce_rev1.mp4` (master, H.264 CRF 10, 298 MB) · `reel_florenca-nao-quer-voce_rev1_postar.mp4` (o mesmo vídeo em CRF 18, 89 MB, para baixar e subir) · capa `capa_florenca-nao-quer-voce_rev1.jpg` · legendas do post em `legenda_post.md` · créditos em `creditos.md` · folha de quadros em `qa_frames/folha_1s.jpg`.
+**Entrega:** `reel_florenca-nao-quer-voce_rev1.mp4` (master, H.264 CRF 10, 300 MB) · `reel_florenca-nao-quer-voce_rev1_postar.mp4` (o mesmo vídeo em CRF 18, 90 MB, para baixar e subir) · capa `capa_florenca-nao-quer-voce_rev1.jpg` · legendas do post em `legenda_post.md` · créditos em `creditos.md` · folha de quadros em `qa_frames/folha_1s.jpg`.
 
 **Pedido do Diego (01/12/2026):**
 - decupar a gravação da pasta `Florença/Reel` do Drive (`265E083E.mp4`, 185 s), sem tirar nada do que ele falou, do jeito que falou;
