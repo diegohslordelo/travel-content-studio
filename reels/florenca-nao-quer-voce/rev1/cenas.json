@@ -336,7 +336,7 @@
    "layout": "split",
    "fundo": "fundo_ponte",
    "ini": "f3:Isso-0.05",
-   "fim": "f4:^",
+   "fim": "f5:^",
    "marcos": {
     "dez": "f3:10#2"
    },
@@ -359,11 +359,11 @@
    }
   },
   {
-   "id": "rapaz",
+   "id": "calma",
    "tipo": "fala",
-   "ini": "f4:^",
-   "fim": "f5:três-0.05",
-   "nota": "'Rapaz, é gente, viu, véi.' e o gole em preto e branco (pedido do Diego); volta à cor no 'Mas calma'"
+   "ini": "f5:^",
+   "fim": "f5:você-0.05",
+   "nota": "você em tela cheia em 'Mas calma, eu vou te dar três pulos do gato' (o take 'Rapaz, é gente…' saiu a pedido do Diego, 02/12/2026)"
   },
   {
    "id": "gato",
@@ -371,16 +371,16 @@
    "anim": "gato3",
    "layout": "split",
    "fundo": "fundo_vista",
-   "ini": "f5:três-0.05",
+   "ini": "f5:você-0.05",
    "fim": "f6:^",
    "marcos": {
-    "pulos": "f5:pulos-0.05"
+    "pulos": "f5:você+0.1"
    },
    "dados": {
     "linhas": [
      {
       "texto": "3 PULOS DO GATO",
-      "em": "f5:três-0.05",
+      "em": "f5:você-0.05",
       "tam": 104,
       "cor": "ambar"
      },
@@ -1051,8 +1051,8 @@
   },
   {
    "arquivo": "PDX_swish.wav",
-   "em": "f5:pulos",
-   "desl": 0.1,
+   "em": "f5:você",
+   "desl": 0.2,
    "rel_db": -6,
    "alinhar": "pico",
    "nota": "1º pulo do gato"

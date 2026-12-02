@@ -1,5 +1,5 @@
 {
- "nota": "Voz do Reel (REV1): a gravação do quarto que o Diego subiu em Drive Florença/Reel (265E083E.mp4, 185,1 s, 01/12/2026), já editada por ele, com tomadas repetidas e transições de movimento entre elas. Entra tudo o que ele falou, na ordem e com as palavras dele; de cada trecho repetido fica a ÚLTIMA tomada completa (as anteriores são tentativas interrompidas: 'Primeiro ponto, a entrada da…' em 47,6 s, 50,8 s e 61,3 s; 'lembrando que a subida…' em 82,4 s e 86,7 s; 'Tem uma vista surreal…' em 131,4 s e 141,1 s). Cortes só no silêncio, sem acelerar. f4 ('Rapaz, é gente, viu, véi.') fica em preto e branco com o gole que vem depois (pedido do Diego). Texto conferido: Whisper large-v3 no arquivo inteiro e de novo em cada trecho duvidoso.",
+ "nota": "Voz do Reel (REV1): a gravação do quarto que o Diego subiu em Drive Florença/Reel (265E083E.mp4, 185,1 s, 01/12/2026), já editada por ele, com tomadas repetidas e transições de movimento entre elas. Entra tudo o que ele falou, na ordem e com as palavras dele; de cada trecho repetido fica a ÚLTIMA tomada completa (as anteriores são tentativas interrompidas: 'Primeiro ponto, a entrada da…' em 47,6 s, 50,8 s e 61,3 s; 'lembrando que a subida…' em 82,4 s e 86,7 s; 'Tem uma vista surreal…' em 131,4 s e 141,1 s). Cortes só no silêncio, sem acelerar. f4 ('Rapaz, é gente, viu, véi.') fica em preto e branco com o gole que vem depois (pedido do Diego). Texto conferido: Whisper large-v3 no arquivo inteiro e de novo em cada trecho duvidoso. REV1 (02/12/2026, pedido do Diego): o take 'Rapaz, é gente, viu, véi.' saiu do vídeo.",
  "fonte_dir": "../fonte/quarto",
  "fps": 30,
  "fontes": {
@@ -27,15 +27,6 @@
    "in": 19.0,
    "out": 25.76,
    "texto": "Florença tem 360 mil habitantes e recebeu mais de 4 milhões de turistas em 10 meses. Isso dá mais de 10 turistas por morador."
-  },
-  {
-   "id": "f4",
-   "fonte": "Q",
-   "in": 31.3,
-   "out": 32.733,
-   "texto": "Rapaz, é gente, viu, véi.",
-   "pb": true,
-   "nota": "preto e branco; corta no quadro em que a xícara encosta na boca (32,73 s), logo depois do 'véi' (pedido do Diego, 02/12/2026: sem mostrar o gole)"
   },
   {
    "id": "f5",

@@ -5,7 +5,7 @@
   "ruido_abaixo_da_fala_db_antes": 54.8,
   "reducao_ruido": 0.4,
   "piso_bruto_db": -72.9,
-  "piso_final_db": -44.0
+  "piso_final_db": -43.1
  },
  "frases": [
   {
@@ -14,8 +14,8 @@
    "fim": 1.458,
    "texto": "Florença não quer você lá.",
    "antes_lufs": -17.5,
-   "ganho_db": -4.2,
-   "depois_lufs": -15.1
+   "ganho_db": -3.9,
+   "depois_lufs": -15.0
   },
   {
    "fala": "f2",
@@ -23,8 +23,8 @@
    "fim": 4.332,
    "texto": "Pelo menos não se você for igual a todo mundo.",
    "antes_lufs": -15.5,
-   "ganho_db": -6.0,
-   "depois_lufs": -15.7
+   "ganho_db": -5.9,
+   "depois_lufs": -15.8
   },
   {
    "fala": "f3",
@@ -32,8 +32,8 @@
    "fim": 9.187,
    "texto": "Florença tem 360 mil habitantes e recebeu mais de 4 milhões de turistas em 10 meses.",
    "antes_lufs": -19.5,
-   "ganho_db": -2.2,
-   "depois_lufs": -15.9
+   "ganho_db": -1.9,
+   "depois_lufs": -15.8
   },
   {
    "fala": "f3",
@@ -41,345 +41,309 @@
    "fim": 11.073,
    "texto": "Isso dá mais de 10 turistas por morador.",
    "antes_lufs": -19.2,
+   "ganho_db": -2.2,
+   "depois_lufs": -15.6
+  },
+  {
+   "fala": "f5",
+   "ini": 11.26,
+   "fim": 11.863,
+   "texto": "Mas calma,",
+   "antes_lufs": -18.0,
+   "ganho_db": -3.3,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f5",
+   "ini": 11.863,
+   "fim": 15.08,
+   "texto": "eu vou te dar três pulos do gato pra você conhecer Florença da melhor forma.",
+   "antes_lufs": -18.9,
    "ganho_db": -2.4,
    "depois_lufs": -15.7
   },
   {
-   "fala": "f4",
-   "ini": 11.442,
-   "fim": 11.866,
-   "texto": "Rapaz,",
-   "antes_lufs": -27.9,
-   "ganho_db": 6.0,
-   "depois_lufs": -16.0
-  },
-  {
-   "fala": "f4",
-   "ini": 11.886,
-   "fim": 12.31,
-   "texto": "é gente,",
-   "antes_lufs": -22.5,
-   "ganho_db": 0.9,
-   "depois_lufs": -15.7
-  },
-  {
-   "fala": "f4",
-   "ini": 12.33,
-   "fim": 12.411,
-   "texto": "viu,",
-   "antes_lufs": -29.3,
-   "ganho_db": 6.0,
-   "depois_lufs": -17.7
-  },
-  {
-   "fala": "f4",
-   "ini": 12.492,
-   "fim": 12.613,
-   "texto": "véi.",
-   "antes_lufs": -32.9,
-   "ganho_db": 6.0,
-   "depois_lufs": -20.3
-  },
-  {
-   "fala": "f5",
-   "ini": 12.693,
-   "fim": 13.296,
-   "texto": "Mas calma,",
-   "antes_lufs": -18.0,
-   "ganho_db": -3.6,
-   "depois_lufs": -15.9
-  },
-  {
-   "fala": "f5",
-   "ini": 13.296,
-   "fim": 16.513,
-   "texto": "eu vou te dar três pulos do gato pra você conhecer Florença da melhor forma.",
-   "antes_lufs": -18.9,
-   "ganho_db": -2.7,
-   "depois_lufs": -15.7
-  },
-  {
    "fala": "f6",
-   "ini": 16.68,
-   "fim": 17.402,
+   "ini": 15.247,
+   "fim": 15.969,
    "texto": "Primeiro ponto,",
    "antes_lufs": -15.2,
    "ganho_db": -6.0,
-   "depois_lufs": -15.8
-  },
-  {
-   "fala": "f6",
-   "ini": 17.482,
-   "fim": 19.566,
-   "texto": "a entrada da Catedral Santa Maria del Fiore,",
-   "antes_lufs": -21.3,
-   "ganho_db": -0.3,
-   "depois_lufs": -15.4
-  },
-  {
-   "fala": "f6",
-   "ini": 19.666,
-   "fim": 20.648,
-   "texto": "a principal de Florença,",
-   "antes_lufs": -22.2,
-   "ganho_db": 0.6,
    "depois_lufs": -15.9
   },
   {
    "fala": "f6",
-   "ini": 20.749,
-   "fim": 21.55,
-   "texto": "ela é de graça.",
-   "antes_lufs": -22.5,
-   "ganho_db": 0.9,
+   "ini": 16.049,
+   "fim": 18.133,
+   "texto": "a entrada da Catedral Santa Maria del Fiore,",
+   "antes_lufs": -21.3,
+   "ganho_db": -0.0,
    "depois_lufs": -15.3
   },
   {
    "fala": "f6",
-   "ini": 21.59,
-   "fim": 22.552,
+   "ini": 18.233,
+   "fim": 19.215,
+   "texto": "a principal de Florença,",
+   "antes_lufs": -22.2,
+   "ganho_db": 0.9,
+   "depois_lufs": -15.9
+  },
+  {
+   "fala": "f6",
+   "ini": 19.316,
+   "fim": 20.117,
+   "texto": "ela é de graça.",
+   "antes_lufs": -22.5,
+   "ganho_db": 1.1,
+   "depois_lufs": -15.3
+  },
+  {
+   "fala": "f6",
+   "ini": 20.157,
+   "fim": 21.119,
    "texto": "Ela abre às 10h15,",
    "antes_lufs": -24.5,
-   "ganho_db": 2.9,
-   "depois_lufs": -15.7
-  },
-  {
-   "fala": "f6",
-   "ini": 22.593,
-   "fim": 23.715,
-   "texto": "só que fica muito cheio.",
-   "antes_lufs": -23.4,
-   "ganho_db": 1.8,
-   "depois_lufs": -15.8
-  },
-  {
-   "fala": "f6",
-   "ini": 23.735,
-   "fim": 26.08,
-   "texto": "Então chega antes das 10h para não pegar tanta fila assim.",
-   "antes_lufs": -24.8,
    "ganho_db": 3.2,
    "depois_lufs": -15.7
   },
   {
+   "fala": "f6",
+   "ini": 21.16,
+   "fim": 22.282,
+   "texto": "só que fica muito cheio.",
+   "antes_lufs": -23.4,
+   "ganho_db": 2.0,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f6",
+   "ini": 22.302,
+   "fim": 24.647,
+   "texto": "Então chega antes das 10h para não pegar tanta fila assim.",
+   "antes_lufs": -24.8,
+   "ganho_db": 3.5,
+   "depois_lufs": -15.7
+  },
+  {
    "fala": "f7",
-   "ini": 26.267,
-   "fim": 28.82,
+   "ini": 24.833,
+   "fim": 27.386,
    "texto": "Lembrando que a subida na cúpula e no campanário é paga,",
    "antes_lufs": -21.9,
-   "ganho_db": 0.3,
+   "ganho_db": 0.5,
+   "depois_lufs": -15.4
+  },
+  {
+   "fala": "f7",
+   "ini": 27.406,
+   "fim": 28.893,
+   "texto": "a parte gratuita é a entrada na igreja.",
+   "antes_lufs": -22.1,
+   "ganho_db": 0.8,
    "depois_lufs": -15.5
   },
   {
-   "fala": "f7",
-   "ini": 28.84,
-   "fim": 30.327,
-   "texto": "a parte gratuita é a entrada na igreja.",
-   "antes_lufs": -22.1,
-   "ganho_db": 0.5,
-   "depois_lufs": -15.6
-  },
-  {
    "fala": "f8",
-   "ini": 30.52,
-   "fim": 30.881,
+   "ini": 29.087,
+   "fim": 29.448,
    "texto": "Segundo,",
    "antes_lufs": -21.6,
-   "ganho_db": -0.0,
-   "depois_lufs": -15.2
+   "ganho_db": 0.2,
+   "depois_lufs": -15.1
   },
   {
    "fala": "f8",
-   "ini": 30.921,
-   "fim": 32.003,
+   "ini": 29.488,
+   "fim": 30.57,
    "texto": "quando for fechar sua hospedagem,",
    "antes_lufs": -20.7,
-   "ganho_db": -1.0,
+   "ganho_db": -0.7,
    "depois_lufs": -15.4
   },
   {
    "fala": "f8",
-   "ini": 32.064,
-   "fim": 34.108,
+   "ini": 30.631,
+   "fim": 32.675,
    "texto": "fica nessa parte daqui que eu estou marcando na tela.",
    "antes_lufs": -23.3,
-   "ganho_db": 1.6,
-   "depois_lufs": -15.9
+   "ganho_db": 1.9,
+   "depois_lufs": -15.8
   },
   {
    "fala": "f8",
-   "ini": 34.128,
-   "fim": 34.99,
+   "ini": 32.695,
+   "fim": 33.557,
    "texto": "Aproveita e tira print,",
    "antes_lufs": -20.7,
-   "ganho_db": -1.0,
+   "ganho_db": -0.7,
    "depois_lufs": -16.1
   },
   {
    "fala": "f8b",
-   "ini": 35.107,
-   "fim": 38.437,
+   "ini": 33.673,
+   "fim": 37.003,
    "texto": "porque uma das partes mais gostosas da experiência de Florença é você andar pela cidade.",
    "antes_lufs": -24.8,
-   "ganho_db": 3.1,
+   "ganho_db": 3.4,
    "depois_lufs": -15.6
   },
   {
    "fala": "f9",
-   "ini": 38.694,
-   "fim": 40.643,
+   "ini": 37.261,
+   "fim": 39.21,
    "texto": "Lá você não precisa gastar com transporte.",
    "antes_lufs": -20.2,
-   "ganho_db": -1.4,
+   "ganho_db": -1.2,
    "depois_lufs": -15.6
   },
   {
    "fala": "f9",
-   "ini": 40.663,
-   "fim": 42.512,
+   "ini": 39.23,
+   "fim": 41.079,
    "texto": "Eu mesmo só gastei para sair da estação de trem.",
    "antes_lufs": -22.2,
-   "ganho_db": 0.6,
+   "ganho_db": 0.9,
    "depois_lufs": -15.5
   },
   {
    "fala": "f10",
-   "ini": 42.814,
-   "fim": 43.295,
+   "ini": 41.381,
+   "fim": 41.862,
    "texto": "Em terceiro,",
-   "antes_lufs": -20.6,
-   "ganho_db": -1.1,
+   "antes_lufs": -20.5,
+   "ganho_db": -0.8,
    "depois_lufs": -15.3
   },
   {
    "fala": "f10",
-   "ini": 43.356,
-   "fim": 46.507,
+   "ini": 41.923,
+   "fim": 45.074,
    "texto": "reserva um final de tarde para ver o pôr do sol na Piazzale Michelangelo,",
    "antes_lufs": -19.6,
-   "ganho_db": -2.1,
-   "depois_lufs": -15.8
+   "ganho_db": -1.8,
+   "depois_lufs": -15.7
   },
   {
    "fala": "f10",
-   "ini": 46.527,
-   "fim": 47.933,
+   "ini": 45.094,
+   "fim": 46.5,
    "texto": "que você não vai se arrepender.",
    "antes_lufs": -21.8,
-   "ganho_db": 0.1,
+   "ganho_db": 0.4,
    "depois_lufs": -15.8
   },
   {
    "fala": "f11",
-   "ini": 48.187,
-   "fim": 52.219,
+   "ini": 46.753,
+   "fim": 50.785,
    "texto": "Tem uma vista surreal de Florença e lá você consegue ter dimensão do tamanho da Catedral do Duomo.",
    "antes_lufs": -23.8,
-   "ganho_db": 2.2,
+   "ganho_db": 2.5,
    "depois_lufs": -15.7
   },
   {
    "fala": "f11",
-   "ini": 52.319,
-   "fim": 55.187,
+   "ini": 50.885,
+   "fim": 53.753,
    "texto": "Mas chega uns 45 minutos antes para pegar um bom lugar na escada.",
    "antes_lufs": -21.7,
+   "ganho_db": 0.3,
+   "depois_lufs": -15.9
+  },
+  {
+   "fala": "f12",
+   "ini": 53.98,
+   "fim": 57.569,
+   "texto": "E a dica extra para fechar com chave de ouro é que antes de você subir para assistir o pôr do sol,",
+   "antes_lufs": -21.4,
    "ganho_db": 0.0,
    "depois_lufs": -15.9
   },
   {
    "fala": "f12",
-   "ini": 55.413,
-   "fim": 59.002,
-   "texto": "E a dica extra para fechar com chave de ouro é que antes de você subir para assistir o pôr do sol,",
-   "antes_lufs": -21.4,
-   "ganho_db": -0.3,
-   "depois_lufs": -15.9
-  },
-  {
-   "fala": "f12",
-   "ini": 59.022,
-   "fim": 61.769,
+   "ini": 57.589,
+   "fim": 60.336,
    "texto": "você passa no Mercado Central e compra um bom vinho da Toscana.",
    "antes_lufs": -22.7,
-   "ganho_db": 1.1,
-   "depois_lufs": -16.5
+   "ganho_db": 1.4,
+   "depois_lufs": -16.4
   },
   {
    "fala": "f12",
-   "ini": 61.789,
-   "fim": 63.353,
+   "ini": 60.356,
+   "fim": 61.92,
    "texto": "A gente fez isso e valeu a pena demais.",
    "antes_lufs": -21.1,
-   "ganho_db": -0.5,
+   "ganho_db": -0.2,
    "depois_lufs": -16.7
   },
   {
    "fala": "f13",
-   "ini": 63.581,
-   "fim": 63.882,
+   "ini": 62.148,
+   "fim": 62.449,
    "texto": "No fim,",
    "antes_lufs": -20.0,
-   "ganho_db": -1.6,
+   "ganho_db": -1.3,
    "depois_lufs": -16.0
   },
   {
    "fala": "f13",
-   "ini": 63.922,
-   "fim": 65.427,
+   "ini": 62.489,
+   "fim": 63.994,
    "texto": "Florença não quer o turista que corre,",
    "antes_lufs": -18.3,
-   "ganho_db": -3.4,
-   "depois_lufs": -16.2
+   "ganho_db": -3.1,
+   "depois_lufs": -16.1
   },
   {
    "fala": "f13",
-   "ini": 65.547,
-   "fim": 69.38,
+   "ini": 64.114,
+   "fim": 67.947,
    "texto": "ela quer quem gasta tempo nas suas ruas charmosas e que conhece a cidade do jeito certo.",
    "antes_lufs": -24.0,
-   "ganho_db": 2.4,
-   "depois_lufs": -16.0
+   "ganho_db": 2.7,
+   "depois_lufs": -15.9
   },
   {
    "fala": "f14",
-   "ini": 69.547,
-   "fim": 70.149,
+   "ini": 68.113,
+   "fim": 68.715,
    "texto": "Se você gostou,",
    "antes_lufs": -15.7,
-   "ganho_db": -5.9,
+   "ganho_db": -5.6,
    "depois_lufs": -15.5
   },
   {
    "fala": "f14",
-   "ini": 70.169,
-   "fim": 70.991,
+   "ini": 68.735,
+   "fim": 69.557,
    "texto": "já segue esse perfil,",
    "antes_lufs": -19.2,
-   "ganho_db": -2.4,
-   "depois_lufs": -15.8
+   "ganho_db": -2.1,
+   "depois_lufs": -15.7
   },
   {
    "fala": "f14",
-   "ini": 71.011,
-   "fim": 72.957,
+   "ini": 69.577,
+   "fim": 71.523,
    "texto": "que toda semana dou dicas de viagens por aqui.",
    "antes_lufs": -22.1,
-   "ganho_db": 0.4,
-   "depois_lufs": -15.8
+   "ganho_db": 0.7,
+   "depois_lufs": -15.7
   }
  ],
  "resumo_frases": {
-  "frases": 40,
+  "frases": 36,
   "antes": {
-   "min": -32.9,
+   "min": -24.8,
    "max": -15.2,
-   "desvio": 3.41
+   "desvio": 2.47
   },
   "depois": {
-   "min": -20.3,
-   "max": -15.1,
-   "desvio": 0.82
+   "min": -16.7,
+   "max": -15.0,
+   "desvio": 0.33
   }
  }
 }
