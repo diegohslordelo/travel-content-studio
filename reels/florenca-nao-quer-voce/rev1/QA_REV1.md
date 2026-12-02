@@ -1,6 +1,6 @@
 # QA · Reel "Florença não quer você lá" (3 pulos do gato) · REV1
 
-**Entrega:** `reel_florenca-nao-quer-voce_rev1.mp4` (master, H.264 CRF 10, 294 MB) · `reel_florenca-nao-quer-voce_rev1_postar.mp4` (o mesmo vídeo em CRF 18, 88 MB, para baixar e subir) · capa `capa_florenca-nao-quer-voce_rev1.jpg` · legendas do post em `legenda_post.md` · créditos em `creditos.md` · folha de quadros em `qa_frames/folha_1s.jpg`.
+**Entrega:** `reel_florenca-nao-quer-voce_rev1.mp4` (master, H.264 CRF 10, 292 MB) · `reel_florenca-nao-quer-voce_rev1_postar.mp4` (o mesmo vídeo em CRF 18, 88 MB, para baixar e subir) · capa `capa_florenca-nao-quer-voce_rev1.jpg` · legendas do post em `legenda_post.md` · créditos em `creditos.md` · folha de quadros em `qa_frames/folha_1s.jpg`.
 
 **Pedido do Diego (01/12/2026):**
 - decupar a gravação da pasta `Florença/Reel` do Drive (`265E083E.mp4`, 185 s), sem tirar nada do que ele falou, do jeito que falou;
@@ -109,7 +109,7 @@ O Commons recusou as buscas por limite de acesso (erro 429) a maior parte da ses
 
 | # | Ponto | Resultado |
 |---|---|---|
-| 1 | Duração | 74,07 s (voz de 73,07 s + 1 s de cauda no CTA) |
+| 1 | Duração | 72,63 s (voz de 71,63 s + 1 s de cauda no CTA) |
 | 2 | Formato | 1080 × 1920, 30 qps, H.264 CRF 10, AAC 320 kb/s 48 kHz |
 | 3 | Áudio | **−14,0 LUFS** integrados, LRA de 1,4 LU, pico de **−1,5 dBFS** (limitador em −1 dBTP com sobreamostragem 4×) |
 | 4 | Tempo na tela | Acervo e rosto ≥ 2,0 s (o gancho tem 1,63 s, a duração da frase); fotos ≥ 1,27 s; animações ≥ 1,10 s |
@@ -134,7 +134,7 @@ Brutos em `../fonte/` (fora do git): `fonte/quarto/` (a gravação), `fonte/acer
 ## 7. Decisões do Diego antes de postar
 
 1. **"A entrada da Catedral Santa Maria del Fiore"** (sem o "de"): é como está na última tomada. As tomadas anteriores tinham "da Catedral **de** Santa Maria del Fiore".
-2. **Duração de 74,1 s**, quase a mesma da Disney (78,5 s), como pedido para a comparação. A promessa da lista ("três pulos do gato") cai aos 12,3 s, antes dos 20 s.
+2. **Duração de 72,6 s**, quase a mesma da Disney (78,5 s), como pedido para a comparação. A promessa da lista ("três pulos do gato") cai aos 12,3 s, antes dos 20 s.
 3. **Horário da Catedral (10h15):** vem de guias e da tabela de 2026 da prefeitura. Em feriado muda; vale conferir no dia de postar.
 
 ## 8. Conferir no ouvido (o Claude não escuta)
