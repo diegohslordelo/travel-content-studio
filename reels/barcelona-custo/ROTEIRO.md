@@ -44,14 +44,14 @@ Hotel = 52% do total (213 ÷ 405,95): "mais da metade foi só pra dormir".
 
 ### Opção A · AIDA + gancho "resultado primeiro" (formato Narrado)
 
-**Gancho:** "Três dias em Barcelona por 406 euros por pessoa."
-**Na tela (letras garrafais, linha a linha no tempo da fala):** `3 DIAS EM BARCELONA` / `POR` / `406 EUROS` (a palavra de peso maior).
+**Gancho:** "Quanto custa passar três dias em Barcelona? A gente anotou cada euro." O total fica só para o fim (linha 11): o gancho abre a pergunta e o vídeo segura até a resposta.
+**Na tela (letras garrafais, linha a linha no tempo da fala):** `QUANTO CUSTA` / `3 DIAS EM` / `BARCELONA?` (BARCELONA maior).
 **Sinal que favorece:** salvamento (lista de custo por categoria é material de consulta) e envio para quem vai junto. Mesma estrutura dos Reels de Madrid e Amsterdam: permite comparar formatos iguais (referência de conteúdo, 8.3).
 
 | # | Tempo (estim.) | Etapa | Fala | Imagem / fundo (backlog do master do vlog) | Transição | Som |
 |---|---|---|---|---|---|---|
-| 1 | 0,0–3,0 | Atenção | Três dias em Barcelona por 406 euros por pessoa. | Sagrada Família de fora, plano mais estável (dia 3, ≈ 24:00–25:50) + gancho escrito | — | `keen` com o pico no corte 3,0 s (−6 dB da voz) |
-| 2 | 3,0–6,5 | Atenção | E isso com hotel, Sagrada Família, Park Güell e Camp Nou. | Interior da Sagrada (≈ 25:00) → Park Güell, sala hipóstila (≈ 30:00) → Camp Nou (≈ 01:04–01:20) | Corte seco na palavra | — |
+| 1 | 0,0–3,5 | Atenção | Quanto custa passar três dias em Barcelona? A gente anotou cada euro. | Sagrada Família de fora, plano mais estável (dia 3, ≈ 24:00–25:50) + gancho escrito | — | `keen` com o pico no corte 3,5 s (−6 dB da voz) |
+| 2 | 3,5–6,5 | Atenção | Com hotel, Sagrada Família, Park Güell e Camp Nou. | Interior da Sagrada (≈ 25:00) → Park Güell, sala hipóstila (≈ 30:00) → Camp Nou (≈ 01:04–01:20) | Corte seco na palavra | — |
 | 3 | 6,5–9,5 | Interesse | Começa pelo hotel: quatro noites, 426 euros o casal. | Entrada / quarto do hotel (≈ 02:45) | Corte seco | — |
 | 4 | 9,5–14,0 | Interesse | 213 pra cada um. Mais da metade da viagem foi só pra dormir. | Quarto (continuação) → rua de Gràcia de manhã (≈ 00:09) | Corte seco em "dormir" | — |
 | 5 | 14,0–18,5 | Interesse | Transporte: passe de metrô e ônibus de 72 horas, 27 euros e meio. | O passe na mão (≈ 03:02–03:14) → metrô até Montjuïc (≈ 03:21–03:29) | **Chicote com desfoque** no trem saindo | `PDX_swish` (−6 dB) no pico do movimento |
@@ -68,13 +68,13 @@ Duração estimada: **≈ 49 s**. Passa 4 s do alvo de 45 s do formato (`FORMATO
 
 ### Opção B · Análise Estratégica (Conflito → Resultado → 3 motivos → Moral), formato Narrado
 
-**Gancho:** "Barcelona é cara? A gente gastou 406 euros por pessoa em três dias."
-**Na tela:** `BARCELONA É CARA?` / `406 EUROS` / `3 DIAS`.
+**Gancho:** "Barcelona é cara? A gente anotou cada euro de três dias lá." (total só na linha 9)
+**Na tela:** `BARCELONA É` / `CARA?`.
 **Sinal que favorece:** envio e comentário (a pergunta convida a discordar) e salvamento (os 3 motivos são método).
 
 | # | Tempo (estim.) | Etapa | Fala | Imagem / fundo | Transição | Som |
 |---|---|---|---|---|---|---|
-| 1 | 0,0–3,5 | Conflito + Resultado | Barcelona é cara? A gente gastou 406 euros por pessoa em três dias. | Sagrada Família de fora + gancho escrito | — | `keen` no corte |
+| 1 | 0,0–3,5 | Conflito | Barcelona é cara? A gente anotou cada euro de três dias lá. | Sagrada Família de fora + gancho escrito | — | `keen` no corte |
 | 2 | 3,5–6,0 | Resultado | Com hotel e passeio. E foram três escolhas. | Park Güell → Camp Nou | Corte seco | — |
 | 3 | 6,0–11,0 | Motivo 1 | Primeira: o passe de 72 horas. 27 euros e meio de metrô e ônibus. | Passe na mão → metrô | Chicote com desfoque | `PDX_swish` |
 | 4 | 11,0–14,0 | Motivo 1 | No primeiro dia, a gente ainda andou uns 18 quilômetros. | Os dois andando em Montjuïc | Corte seco | — |
@@ -90,7 +90,7 @@ Duração estimada: **≈ 44 s**.
 
 ## 4. Recomendação: Opção A
 
-A responde exatamente à busca "quanto custa 3 dias em Barcelona", entrega o custo por categoria (o que faz salvar) e repete a estrutura de Madrid e Amsterdam, então o resultado dá para comparar com os dois mudando só a cidade (referência de conteúdo, 8.3). A B tem o gancho mais provocativo e é boa candidata para o **próximo teste** da série (estrutura diferente, mesma cidade-tema), mas o motivo 3 depende da confirmação 5.
+A responde exatamente à busca (o gancho é a própria pergunta), segura o total até o fim, "quanto custa 3 dias em Barcelona", entrega o custo por categoria (o que faz salvar) e repete a estrutura de Madrid e Amsterdam, então o resultado dá para comparar com os dois mudando só a cidade (referência de conteúdo, 8.3). A B tem o gancho mais provocativo e é boa candidata para o **próximo teste** da série (estrutura diferente, mesma cidade-tema), mas o motivo 3 depende da confirmação 5.
 
 ## 5. Texto para gravar no quarto (Opção A)
 
@@ -98,10 +98,10 @@ A responde exatamente à busca "quanto custa 3 dias em Barcelona", entrega o cus
 
 ```
 BLOCO 1 (gancho, com energia)
-Três dias em Barcelona por 406 euros por pessoa.
+Quanto custa passar três dias em Barcelona? A gente anotou cada euro.
 
 BLOCO 2
-E isso com hotel, Sagrada Família, Park Güell e Camp Nou.
+Com hotel, Sagrada Família, Park Güell e Camp Nou.
 
 BLOCO 3
 Começa pelo hotel: quatro noites, 426 euros o casal.
