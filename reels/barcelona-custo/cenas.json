@@ -611,16 +611,11 @@
   "ini": "f16:Se-0.06",
   "entrada": "f16:salva-0.12",
   "rotulo": "SALVA ESSE VÍDEO",
-  "destino": "PRÓXIMA VIAGEM"
+  "destino": "PRÓXIMA VIAGEM",
+  "tamanho": "M",
+  "nota_tamanho": "DS V2, 2.7: o CTA 'botão' é placa pequena; tamanho M (75%, DS 2.8). Em G a placa media 911 px (x 72–983), acima dos 872 px da 2.1 e fora da zona segura (x 944)"
  },
  "sons": [
-  {
-   "som": "keen",
-   "em": "f02:Sabe-0.08",
-   "alinhar": "pico",
-   "rel_db": -6,
-   "nota": "som do fim do gancho (regra do Diego de 01/11/2026): pico no corte para a 1ª cena depois do gancho"
-  },
   {
    "som": "PDX_swish",
    "em": "f06:Começando-0.06",
@@ -641,5 +636,6 @@
    "rel_db": -4,
    "nota": "o total (€455) aparece em tela cheia (REFERENCIA_EDICAO_FORMATOS, 4.1: impacto em número, −4 dB)"
   }
- ]
+ ],
+ "sem_keen": "Diego, 03/12/2026: 'se você tiver colocado o efeito Kim, não coloque, tire ele.' Este Reel não tem o keen no fim do gancho (exceção à regra de 01/11/2026, CLAUDE.md 12)"
 }

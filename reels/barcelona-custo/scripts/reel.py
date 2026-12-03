@@ -11,7 +11,7 @@ Rode de dentro de reels/barcelona-custo/:
     python3 scripts/mapas.py         # dados dos mapas (Natural Earth e OpenStreetMap) → dados/mapa_*.json
     python3 scripts/reel.py props    # cenas.json + palavras → _tmp/props.json (cenas, legendas, gancho, mapas, valores, CTA)
     python3 scripts/reel.py broll    # trechos do vlog recortados em 9:16 e estabilizados (mudos, HLG → SDR) → public/broll/
-    python3 scripts/reel.py sons     # faixa de efeitos (keen + PDX_*) → public/sfx.wav
+    python3 scripts/reel.py sons     # faixa de efeitos (PDX_*; sem o keen, pedido do Diego) → public/sfx.wav
     python3 scripts/reel.py render   # Remotion, composição "ReelBarcelona", as duas versões
     python3 scripts/reel.py master   # H.264 ≤ 92 MB, −14 LUFS integrados, pico ≤ −1 dBTP → revN/reel_barcelona-custo_revN_{com,sem}-placar.mp4 (+ prévias)
     python3 scripts/reel.py capa     # capa 1080 × 1920 (quadro do gancho completo)
@@ -249,7 +249,7 @@ def props():
         "total": {"em": round(A(t["em"]), 3), "valorEm": round(A(t["valor_em"]), 3), "reaisEm": round(A(t["reais_em"]), 3), "pessoaEm": round(A(t["pessoa_em"]), 3), "valor": t["valor"], "reais": t["reais"],
                   "fim": round(A(c["placar"]["desligar"]), 3)},
         "comPlacar": True,
-        "cta": {"ini": round(cta_ini, 3), "rotulo": c["cta"]["rotulo"], "destino": c["cta"]["destino"], "entrada": round((A(c["cta"]["entrada"]) - cta_ini) * 1000)},
+        "cta": {"ini": round(cta_ini, 3), "rotulo": c["cta"]["rotulo"], "destino": c["cta"]["destino"], "tamanho": c["cta"].get("tamanho", "G"), "entrada": round((A(c["cta"]["entrada"]) - cta_ini) * 1000)},
         "mix": {"voz_lufs": round(medir_lufs("public/voz.wav"), 2), "clack_db_rel": -6},
         "sfx": os.path.exists(os.path.join(PUBLIC, "sfx.wav")),
     }

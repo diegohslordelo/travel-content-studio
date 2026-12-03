@@ -51,7 +51,7 @@ export type PropsBarcelona = {
   placar: { ligar: number; desligar: number };
   total: { em: number; valorEm: number; reaisEm: number; pessoaEm: number; valor: string; reais: string; fim: number };
   comPlacar: boolean;
-  cta: { ini: number; rotulo: string; destino: string; entrada: number };
+  cta: { ini: number; rotulo: string; destino: string; tamanho?: "G" | "M" | "P"; entrada: number };
   mix: { voz_lufs: number; clack_db_rel: number };
   sfx: boolean;
 };
@@ -657,9 +657,9 @@ export const ReelBarcelona: React.FC<PropsBarcelona> = (p) => {
       <Total p={p} tS={tS} />
       <Legenda p={p} tS={tS} />
       <Gancho p={p} tS={tS} />
-      {/* CTA: DS V2 (2.7: placa de direção com verbo + módulo de seta; Chegada; clack) */}
+      {/* CTA: DS V2 (2.7: placa pequena de direção com verbo + módulo de seta; Chegada; clack) */}
       <Sequence from={ctaQ} name="CTA (DS V2)">
-        <Placa rotulo={p.cta.rotulo} destino={p.cta.destino} modulo="seta" entrada={p.cta.entrada} />
+        <Placa rotulo={p.cta.rotulo} destino={p.cta.destino} modulo="seta" tamanho={p.cta.tamanho ?? "G"} entrada={p.cta.entrada} />
         <Som nome="clack" em={p.cta.entrada + 280} relDb={p.mix.clack_db_rel} refLufs={p.mix.voz_lufs} />
       </Sequence>
       {p.comPlacar && <MoedasPlacar p={p} />}
