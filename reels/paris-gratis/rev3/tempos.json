@@ -1,0 +1,142 @@
+{
+ "duracao_s": 39.0,
+ "cor": "HEVC 10 bits, HLG (arib-std-b67), BT.2020, igual aos brutos",
+ "som": "só o clack da placa do CTA (DS V2), a −6 dB da referência de −16 LUFS",
+ "cortes": [
+  {
+   "id": "gancho",
+   "fonte": "IMG_2761.MOV",
+   "entrada_s": 1.5,
+   "de": 0.0,
+   "ate": 3.0,
+   "texto": "Tudo que fizemos de graça em Paris em um dia",
+   "tremor_px_quadro": 6.0
+  },
+  {
+   "id": "marte",
+   "fonte": "IMG_2762.MOV",
+   "entrada_s": 1.5,
+   "de": 3.0,
+   "ate": 5.5,
+   "texto": "Campo de Marte | 0 euros",
+   "tremor_px_quadro": 1.5
+  },
+  {
+   "id": "trocadero",
+   "fonte": "IMG_2794.MOV",
+   "entrada_s": 0.3,
+   "de": 5.5,
+   "ate": 8.0,
+   "texto": "Trocadéro (vista da Torre Eiffel) | 0 euros",
+   "tremor_px_quadro": 2.4
+  },
+  {
+   "id": "arco",
+   "fonte": "IMG_2860.MOV",
+   "entrada_s": 0.5,
+   "de": 8.0,
+   "ate": 10.5,
+   "texto": "Arco do Triunfo (por fora) | 0 euros",
+   "tremor_px_quadro": 1.3
+  },
+  {
+   "id": "champs",
+   "fonte": "IMG_2886.MOV",
+   "entrada_s": 2.8,
+   "de": 10.5,
+   "ate": 13.0,
+   "texto": "Champs-Élysées | 0 euros",
+   "tremor_px_quadro": 2.7
+  },
+  {
+   "id": "concorde",
+   "fonte": "IMG_2906.MOV",
+   "entrada_s": 3.3,
+   "de": 13.0,
+   "ate": 15.5,
+   "texto": "Praça da Concórdia | 0 euros",
+   "tremor_px_quadro": 4.8
+  },
+  {
+   "id": "tulherias",
+   "fonte": "IMG_2944.MOV",
+   "entrada_s": 1.0,
+   "de": 15.5,
+   "ate": 18.0,
+   "texto": "Jardim das Tulherias | 0 euros",
+   "tremor_px_quadro": 0.3
+  },
+  {
+   "id": "louvre",
+   "fonte": "IMG_3019.MOV",
+   "entrada_s": 4.6,
+   "de": 18.0,
+   "ate": 20.5,
+   "texto": "Pirâmide do Louvre (por fora) | 0 euros",
+   "tremor_px_quadro": 0.7
+  },
+  {
+   "id": "terraco",
+   "fonte": "IMG_3062.MOV",
+   "entrada_s": 0.5,
+   "de": 20.5,
+   "ate": 23.0,
+   "texto": "Terraço da Galeries Lafayette | 0 euros",
+   "tremor_px_quadro": 5.0
+  },
+  {
+   "id": "cupula",
+   "fonte": "IMG_3066.MOV",
+   "entrada_s": 1.0,
+   "de": 23.0,
+   "ate": 25.5,
+   "texto": "Cúpula da Galeries Lafayette | 0 euros",
+   "tremor_px_quadro": 3.1
+  },
+  {
+   "id": "notredame",
+   "fonte": "IMG_3103.MOV",
+   "entrada_s": 1.0,
+   "de": 25.5,
+   "ate": 28.0,
+   "texto": "Notre-Dame | 0 euros",
+   "tremor_px_quadro": 1.8
+  },
+  {
+   "id": "notre_dentro",
+   "fonte": "IMG_3115.MOV",
+   "entrada_s": 1.0,
+   "de": 28.0,
+   "ate": 30.5,
+   "texto": "Notre-Dame por dentro | 0 euros",
+   "tremor_px_quadro": 2.6
+  },
+  {
+   "id": "panteao",
+   "fonte": "IMG_3133.MOV",
+   "entrada_s": 0.1,
+   "de": 30.5,
+   "ate": 33.0,
+   "texto": "Panteão (por fora) | 0 euros",
+   "tremor_px_quadro": 2.5
+  },
+  {
+   "id": "torre_final",
+   "fonte": "IMG_3172.MOV",
+   "entrada_s": 0.5,
+   "de": 33.0,
+   "ate": 36.0,
+   "texto": "Torre Eiffel brilhando | 0 euros",
+   "tremor_px_quadro": 0.1
+  },
+  {
+   "id": "cta",
+   "fonte": "IMG_3151.MOV",
+   "entrada_s": 2.6,
+   "de": 36.0,
+   "ate": 39.0,
+   "texto": "(CTA do DS: SALVA PRA VIAGEM / PRIMEIRO DIA →)",
+   "tremor_px_quadro": 1.9
+  }
+ ]
+}
