@@ -42,7 +42,7 @@ Hotel = 52% do total (213 ÷ 405,95): "mais da metade foi só pra dormir".
 
 ## 3. As duas opções
 
-### Opção A · AIDA + gancho "resultado primeiro" (formato Narrado)
+### Opção A · AIDA + gancho "pergunta direta" (formato Narrado)
 
 **Gancho:** "Quanto custa passar três dias em Barcelona? A gente anotou cada euro." O total fica só para o fim (linha 11): o gancho abre a pergunta e o vídeo segura até a resposta.
 **Na tela (letras garrafais, linha a linha no tempo da fala):** `QUANTO CUSTA` / `3 DIAS EM` / `BARCELONA?` (BARCELONA maior).
