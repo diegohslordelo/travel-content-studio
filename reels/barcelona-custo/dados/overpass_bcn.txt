@@ -1,0 +1,11 @@
+[out:json][timeout:120];
+(
+  way["highway"~"^(motorway|trunk|primary|secondary|tertiary|motorway_link|trunk_link|primary_link)$"](41.355,2.095,41.445,2.205);
+  way["leisure"~"^(park|garden|pitch|stadium)$"](41.355,2.095,41.445,2.205);
+  relation["leisure"~"^(park|garden)$"](41.355,2.095,41.445,2.205);
+  way["landuse"~"^(forest|grass|recreation_ground|cemetery)$"](41.355,2.095,41.445,2.205);
+  relation["landuse"~"^(forest)$"](41.355,2.095,41.445,2.205);
+  way["natural"~"^(wood|water|beach|coastline)$"](41.355,2.095,41.445,2.205);
+  way["building"]["name"~"Sagrada|Camp Nou"](41.355,2.095,41.445,2.205);
+);
+out geom;

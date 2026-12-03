@@ -1,16 +1,24 @@
 # Reel · Quanto custa 3 dias em Barcelona
 
-Reel narrado (Trello, formato 04) com a voz do Diego gravada no quarto sobre imagens da viagem a Barcelona. Mesma série dos Reels de custo de Madrid (`reels/madrid-custo/`, branch `claude/dazzling-einstein-p05tjf`) e de Amsterdam (`reels/ams-custo/`, branch `claude/kind-gates-swf1xo`). Padrão de edição do CLAUDE.md, seção 12. DS V2 só no CTA.
+Reel narrado (Trello, formato 04) com a voz do Diego gravada no quarto sobre imagens da viagem a Barcelona. Mesma série dos Reels de custo de Madrid (`reels/madrid-custo/`, branch `claude/dazzling-einstein-p05tjf`) e de Amsterdam (`reels/ams-custo/`, branch `claude/kind-gates-swf1xo`). Padrão de edição do CLAUDE.md, seção 12. DS V2 no CTA e, por pedido do Diego, no placar de dinheiro da versão com placar.
 
-| Arquivo / pasta | Estado |
+| Arquivo / pasta | O que é |
 |---|---|
 | `ROTEIRO.md` | Roteiro (2 opções + recomendação), números com fonte, texto de gravação e pendências · 03/12/2026 |
-| `rev1/` | Ainda não existe: depende da gravação do Diego |
+| `rev1/` | **REV1** (03/12/2026): duas versões, com e sem placar de dinheiro, capa, prévias e `QA_REV1.md` |
+| `legenda_post.md` | Legenda do Instagram, TikTok e Shorts |
+| `edicao.json` | As 16 gravações do Diego: texto gravado, trechos aproveitados (decupagem) e leituras para o alinhamento |
+| `cenas.json` | Gancho, as 29 cenas (plano do vlog, entrada, foco, aproximação), mapas, valores, placar, total, CTA e efeitos |
+| `dados/` | Mapas prontos (`mapa_espanha.json`, `mapa_bcn.json`), consulta Overpass e cortes de cena do vlog |
+| `scripts/` | Pipeline (abaixo) |
 
-## Próximos passos
+## Como refazer (de dentro desta pasta)
 
-1. Diego confirma os dados marcados "a confirmar" em `ROTEIRO.md` (seção 2) e escolhe a opção.
-2. Diego grava no quarto o texto da opção escolhida e envia ao Drive (`Youtube/Barcelona/Custo barcelona`, como em Madrid).
-3. Claude monta a REV1 pelo pipeline do Reel de Madrid (transcrição, voz decupada, alinhamento palavra a palavra, cenas, render no Remotion, QA).
+1. Baixar do Drive as 16 gravações (`Barcelona/Youtube/Reel`, "Praça Ernesto Lebram [N].m4a"; IDs em `edicao.json`) para `fonte/voz/voz_01.m4a` … `voz_16.m4a` e o master do vlog de Barcelona para `fonte/master/master_bcn.mov`.
+2. `python3 scripts/transcrever.py` (Whisper das 16 gravações) → `python3 scripts/cortes.py` (trechos de cada gravação, aparados no silêncio) → `python3 scripts/preparar.py` (voz decupada, `public/voz.wav`) → `python3 scripts/alinhar.py` (palavra a palavra, `_tmp/palavras.json`).
+3. `python3 scripts/mapas.py` (só se os mapas mudarem; entradas listadas no próprio script).
+4. `python3 scripts/reel.py props`, `broll`, `sons`, `props`, `render`, `master`, `capa`, `quadros`, `conferir` (ou `python3 scripts/reel.py tudo`). `VERSOES=com` ou `VERSOES=sem` renderiza só uma versão.
 
-Fora do git: `fonte/` (voz e clipes baixados do Drive), `_tmp/` e `public/`.
+O componente é `design-system/remotion/src/bcn/ReelBarcelona.tsx` (composição `ReelBarcelona`).
+
+Fora do git: `fonte/` (voz e master baixados do Drive), `_tmp/` e `public/`.

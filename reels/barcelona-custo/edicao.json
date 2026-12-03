@@ -1,0 +1,294 @@
+{
+ "reel": "barcelona-custo",
+ "titulo": "Quanto custa 3 dias em Barcelona (custos reais por pessoa)",
+ "formato": "Narrado (Trello, formato 04): a voz do Diego gravada no quarto (03/12/2026, 16 blocos, 'Praça Ernesto Lebram [N].m4a') sobre imagens da viagem (09 a 11/03/2026). Todos os 16 blocos entram, na ordem do Drive (pedido do Diego, 03/12/2026: 'não quero que você remova nenhuma fala minha').",
+ "fps": 30,
+ "nota": "texto_gravado = a fala (Whisper large-v3 e large-v3-turbo conferidos). Variantes {a|b} decididas por scripts/cortes.py pelo alinhamento forçado (wav2vec2 PT). Trechos: entrada 0,08 s antes da 1ª palavra e saída 0,15 s depois da última; pausa interna > 0,35 s cortada. A voz nunca é acelerada.",
+ "fontes_drive": {
+  "pasta_voz": "Barcelona/Youtube/Reel (1t1TCWhf331cy4m1TLEAJVutGQZ7x0T0Q)",
+  "master": "Barcelona/Youtube/copy_71526AEF-84EA-49ED-8F07-487197B471F9.mov (1caei0riSf82pYiGAhi_Zuhp6ByJLdi5k), vlog de Barcelona, 4K HLG 24 qps"
+ },
+ "audio": {
+  "passa_alta_hz": 70,
+  "afftdn": "afftdn=nr=8:nf=-58:tn=1",
+  "fade_in_ms": 10,
+  "fade_out_ms": 30
+ },
+ "cauda_s": 1.6,
+ "falas": [
+  {
+   "id": "f01",
+   "bloco": "01",
+   "fonte": "voz_01",
+   "arquivo_drive": "Praça Ernesto Lebram.m4a",
+   "id_drive": "1jqb6Fi1WsP5M6D3NWdmU5Cd1geLHnPKR",
+   "trechos": [
+    [
+     0.28,
+     5.0
+    ]
+   ],
+   "texto_gravado": "Quanto custa passar 3 dias em Barcelona e conhecer os principais pontos turísticos?",
+   "texto": "Quanto custa passar 3 dias em Barcelona e conhecer os principais pontos turísticos?",
+   "leituras": {}
+  },
+  {
+   "id": "f02",
+   "bloco": "02",
+   "fonte": "voz_02",
+   "arquivo_drive": "Praça Ernesto Lebram 2.m4a",
+   "id_drive": "1TAMJuSW4iOMLroOna2f2fbg-vpfJurFl",
+   "trechos": [
+    [
+     1.04,
+     3.48
+    ],
+    [
+     3.72,
+     11.29
+    ]
+   ],
+   "texto_gravado": "Sabe onde muita gente erra ao visitar Barcelona? Acha que economizar significa deixar de conhecer os lugares mais famosos, mas a gente visitou a Sagrada Família, o Parque Güell e até o Camp Nou.",
+   "texto": "Sabe onde muita gente erra ao visitar Barcelona? Acha que economizar significa deixar de conhecer os lugares mais famosos, mas a gente visitou a Sagrada Família, o Parque Güell e até o Camp Nou.",
+   "leituras": {
+    "Güell": "guel",
+    "Camp": "camp"
+   }
+  },
+  {
+   "id": "f03",
+   "bloco": "03",
+   "fonte": "voz_03",
+   "arquivo_drive": "Praça Ernesto Lebram 3.m4a",
+   "id_drive": "1Y9ajs_SKdbYLeI0RsbY49TZ59KupxWvO",
+   "trechos": [
+    [
+     1.6,
+     4.95
+    ]
+   ],
+   "texto_gravado": "Tudo isso sem deixar de conhecer o melhor da culinária de Barcelona.",
+   "texto": "Tudo isso sem deixar de conhecer o melhor da culinária de Barcelona.",
+   "leituras": {}
+  },
+  {
+   "id": "f04",
+   "bloco": "04",
+   "fonte": "voz_04",
+   "arquivo_drive": "Praça Ernesto Lebram 4.m4a",
+   "id_drive": "1rytNwOeddvxi-e0nngEhyNrU44_BlRlt",
+   "trechos": [
+    [
+     0.37,
+     3.42
+    ]
+   ],
+   "texto_gravado": "Tudo isso sem deixar de comer o melhor da culinária catalã.",
+   "texto": "Tudo isso sem deixar de comer o melhor da culinária catalã.",
+   "leituras": {}
+  },
+  {
+   "id": "f05",
+   "bloco": "05",
+   "fonte": "voz_05",
+   "arquivo_drive": "Praça Ernesto Lebram 5.m4a",
+   "id_drive": "1gVj3sxDAZ0SqMo03ZreOKE3krxvssRB0",
+   "trechos": [
+    [
+     0.42,
+     3.63
+    ]
+   ],
+   "texto_gravado": "A gente anotou tudo e eu vou te mostrar quanto ficou a nossa viagem {pra|para} lá.",
+   "texto": "A gente anotou tudo e eu vou te mostrar quanto ficou a nossa viagem para lá.",
+   "leituras": {}
+  },
+  {
+   "id": "f06",
+   "bloco": "06",
+   "fonte": "voz_06",
+   "arquivo_drive": "Praça Ernesto Lebram 6.m4a",
+   "id_drive": "17IOEkiAEUHQ0S71n6sjtkif2ofIHdax2",
+   "trechos": [
+    [
+     0.9,
+     6.46
+    ]
+   ],
+   "texto_gravado": "Começando pelo deslocamento, a gente foi de Madrid até Barcelona de trem e cada passagem custou 49 euros.",
+   "texto": "Começando pelo deslocamento, a gente foi de Madrid até Barcelona de trem e cada passagem custou 49 euros.",
+   "leituras": {
+    "Madrid": "madri"
+   }
+  },
+  {
+   "id": "f07",
+   "bloco": "07",
+   "fonte": "voz_07",
+   "arquivo_drive": "Praça Ernesto Lebram 7.m4a",
+   "id_drive": "1I1mZY5xwHKk00360gZy7ORFMf6G89Eto",
+   "trechos": [
+    [
+     0.5,
+     6.21
+    ]
+   ],
+   "texto_gravado": "Na hospedagem nós optamos por ficar no bairro Gràcia, que é um bairro mais residencial, e ficou 426 euros {pro|para o} casal.",
+   "texto": "Na hospedagem nós optamos por ficar no bairro Gràcia, que é um bairro mais residencial, e ficou 426 euros para o casal.",
+   "leituras": {
+    "Gràcia,": "grácia"
+   }
+  },
+  {
+   "id": "f08",
+   "bloco": "08",
+   "fonte": "voz_08",
+   "arquivo_drive": "Praça Ernesto Lebram 8.m4a",
+   "id_drive": "1aln02CXMsUew6jaC-Hvlcbg7t5ojIGiG",
+   "trechos": [
+    [
+     1.89,
+     7.54
+    ]
+   ],
+   "texto_gravado": "De transporte na cidade, nós compramos o passe de metrô e ônibus de 72 horas por 27 euros e 50.",
+   "texto": "De transporte na cidade, nós compramos o passe de metrô e ônibus de 72 horas por 27 euros e 50.",
+   "leituras": {}
+  },
+  {
+   "id": "f09",
+   "bloco": "09",
+   "fonte": "voz_09",
+   "arquivo_drive": "Praça Ernesto Lebram 9.m4a",
+   "id_drive": "1K09glReSqIZ-3ucnqnBLmKp-NfAr3F9h",
+   "trechos": [
+    [
+     0.38,
+     8.11
+    ]
+   ],
+   "texto_gravado": "O bairro que ficamos era um pouco mais afastado dos pontos turísticos, por isso que {pra|para} gente foi necessário. E olha que ainda assim andamos quase 20 km no primeiro dia.",
+   "texto": "O bairro que ficamos era um pouco mais afastado dos pontos turísticos, por isso que para gente foi necessário. E olha que ainda assim andamos quase 20 km no primeiro dia.",
+   "leituras": {
+    "km": "quilômetros"
+   }
+  },
+  {
+   "id": "f10",
+   "bloco": "10",
+   "fonte": "voz_10",
+   "arquivo_drive": "Praça Ernesto Lebram 10.m4a",
+   "id_drive": "1Xg9uCHuZTa9IzXfmtHMrBym-LrWhPuze",
+   "trechos": [
+    [
+     0.88,
+     5.78
+    ]
+   ],
+   "texto_gravado": "De ingresso compramos Camp Nou 31 euros, Sagrada Família 25 e Parque Güell 18.",
+   "texto": "De ingresso compramos Camp Nou 31 euros, Sagrada Família 25 e Parque Güell 18.",
+   "leituras": {
+    "Camp": "camp",
+    "Güell": "guel"
+   }
+  },
+  {
+   "id": "f11",
+   "bloco": "11",
+   "fonte": "voz_11",
+   "arquivo_drive": "Praça Ernesto Lebram 11.m4a",
+   "id_drive": "1cgoIHFytPBOdtBJ4hTWbbrgbT4NCm6h1",
+   "trechos": [
+    [
+     0.6,
+     5.99
+    ]
+   ],
+   "texto_gravado": "De alimentação a gente gastou aproximadamente 91 euros por pessoa, isso dá mais ou menos 30 euros por dia.",
+   "texto": "De alimentação a gente gastou aproximadamente 91 euros por pessoa, isso dá mais ou menos 30 euros por dia.",
+   "leituras": {}
+  },
+  {
+   "id": "f12",
+   "bloco": "12",
+   "fonte": "voz_12",
+   "arquivo_drive": "Praça Ernesto Lebram 12.m4a",
+   "id_drive": "1LExkslCvqB210oPtunmRhJkduXCbgNVZ",
+   "trechos": [
+    [
+     0.21,
+     3.31
+    ]
+   ],
+   "texto_gravado": "{Pra|Para} economizar aqui, a gente fez mercado {pra|para} tomar café da manhã no hotel.",
+   "texto": "Para economizar aqui, a gente fez mercado para tomar café da manhã no hotel.",
+   "leituras": {}
+  },
+  {
+   "id": "f13",
+   "bloco": "13",
+   "fonte": "voz_13",
+   "arquivo_drive": "Praça Ernesto Lebram 13.m4a",
+   "id_drive": "1nXebFqJjhbN-PAHNTyRhUULjGFNPZ939",
+   "trechos": [
+    [
+     0.4,
+     5.45
+    ]
+   ],
+   "texto_gravado": "Durante o dia era comida de rua no meio dos passeios e à noite a gente se permitia gastar um pouco mais com jantar.",
+   "texto": "Durante o dia era comida de rua no meio dos passeios e à noite a gente se permitia gastar um pouco mais com jantar.",
+   "leituras": {}
+  },
+  {
+   "id": "f14",
+   "bloco": "14",
+   "fonte": "voz_14",
+   "arquivo_drive": "Praça Ernesto Lebram 14.m4a",
+   "id_drive": "1Bj4S3I-3A_mmv6IIgfIh16D4wfco81m-",
+   "trechos": [
+    [
+     0.34,
+     5.6
+    ]
+   ],
+   "texto_gravado": "Somando tudo, ficou 455 euros por pessoa, mais ou menos 2.750 reais.",
+   "texto": "Somando tudo, ficou 455 euros por pessoa, mais ou menos 2.750 reais.",
+   "leituras": {
+    "2.750": "dois mil setecentos e cinquenta"
+   }
+  },
+  {
+   "id": "f15",
+   "bloco": "15",
+   "fonte": "voz_15",
+   "arquivo_drive": "Praça Ernesto Lebram 15.m4a",
+   "id_drive": "1K0P5dfl0xkCUQbJyLgTsgK5bYTACILDi",
+   "trechos": [
+    [
+     0.0,
+     5.58
+    ]
+   ],
+   "texto_gravado": "Você não precisa escolher entre viajar {pra|para} Barcelona e economizar, você só precisa saber onde vale a pena gastar o seu dinheiro.",
+   "texto": "Você não precisa escolher entre viajar pra Barcelona e economizar, você só precisa saber onde vale a pena gastar o seu dinheiro.",
+   "leituras": {}
+  },
+  {
+   "id": "f16",
+   "bloco": "16",
+   "fonte": "voz_16",
+   "arquivo_drive": "Praça Ernesto Lebram 16.m4a",
+   "id_drive": "15ofaRNUa80GqbtTXSpGW4WOk_aZX8S1_",
+   "trechos": [
+    [
+     0.52,
+     3.35
+    ]
+   ],
+   "texto_gravado": "Se você gostou, já salva esse vídeo {pra|para} sua próxima viagem.",
+   "texto": "Se você gostou, já salva esse vídeo para sua próxima viagem.",
+   "leituras": {}
+  }
+ ]
+}

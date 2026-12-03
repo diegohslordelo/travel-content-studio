@@ -1,0 +1,645 @@
+{
+ "nota": "Cenas ancoradas nas palavras ('fala:palavra', '#n' = n-ésima ocorrência na fala, ± segundos). Cada cena vai até o início da seguinte. Todas as imagens saem do vlog de Barcelona (master do Drive, 4K HLG 24 qps; 'in' = segundo do master, dentro de um único plano conferido pelos cortes de cena do vlog do YouTube). 'foco' = centro x/y do recorte 9:16 (0–1); zoom 1,10 dá margem para a estabilização. Toda imagem fica no mínimo 2 s na tela, exceto nas duas listas rápidas da fala ('Sagrada Família, o Parque Güell e até o Camp Nou' e 'Camp Nou 31 euros, Sagrada Família 25 e Parque Güell 18'), em que cada lugar aparece na palavra dele (1,5 a 1,6 s). Não existe no vlog imagem do trem nem do quarto do hotel: o trem vira o mapa da Espanha e o hotel aparece no mapa de Barcelona (pedido do Diego, 03/12/2026). Fundo dos mapas: imagem de Barcelona (pedido do Diego). Edição natural, corte seco na palavra, sem música (CLAUDE.md, 12).",
+ "gancho": {
+  "topo": 300,
+  "fim": "f02:Sabe-0.08",
+  "linhas": [
+   {
+    "texto": "QUANTO",
+    "tam": 236,
+    "em": "f01:Quanto-0.04"
+   },
+   {
+    "texto": "CUSTA",
+    "tam": 236,
+    "em": "f01:custa-0.04"
+   },
+   {
+    "texto": "BARCELONA?",
+    "tam": 0,
+    "em": "f01:Barcelona-0.04",
+    "cor": "ambar"
+   }
+  ],
+  "nota": "Pedido do Diego (03/12/2026): 'QUANTO CUSTA BARCELONA', fonte dos ganchos (Anton), branco com o mostarda (âmbar #E0AE5C), aparecendo aos poucos, no tempo da fala, como o da Grand-Place. tam 0 = maior tamanho que cabe em 872 px (calculado em scripts/reel.py). O resto da 1ª frase ('passar 3 dias em Barcelona e conhecer os principais pontos turísticos?') fica só na voz; a legenda começa depois do gancho."
+ },
+ "cenas": [
+  {
+   "id": "gancho_sagrada",
+   "ini": "0",
+   "video": {
+    "fonte": "master",
+    "in": 1572.25,
+    "foco": [
+     0.45,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "Sagrada Família com a palmeira, a câmera desliza para a direita (26:12 do vlog)"
+  },
+  {
+   "id": "gancho_batllo",
+   "ini": "f01:conhecer-0.10",
+   "video": {
+    "fonte": "master",
+    "in": 1290.35,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'os principais pontos turísticos': fachada da Casa Batlló (21:30)"
+  },
+  {
+   "id": "multidao_catalunya",
+   "ini": "f02:Sabe-0.08",
+   "video": {
+    "fonte": "master",
+    "in": 1228.2,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'muita gente': Plaça de Catalunya com os pombos e o povo andando (20:28)"
+  },
+  {
+   "id": "pedrera",
+   "ini": "f02:Acha-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 1367.6,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "Casa Milà (La Pedrera) no fim da tarde (22:47)"
+  },
+  {
+   "id": "sagrada_teto",
+   "ini": "f02:os-0.04",
+   "video": {
+    "fonte": "master",
+    "in": 1523.3,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'os lugares mais famosos… a Sagrada Família': o teto da basílica por dentro (25:23)"
+  },
+  {
+   "id": "guell_dragao",
+   "ini": "f02:Família+0.07",
+   "video": {
+    "fonte": "master",
+    "in": 1909.8,
+    "foco": [
+     0.42,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'o Parque Güell': o dragão de trencadís da escadaria (31:49)"
+  },
+  {
+   "id": "campnou_bolas",
+   "ini": "f02:o#2-0.02",
+   "video": {
+    "fonte": "master",
+    "in": 86.3,
+    "foco": [
+     0.45,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'até o Camp Nou': as Bolas de Ouro no museu do Barça (1:26,3; antes disso uma mão vermelha passa na frente da lente e a câmera anda); a placa '📍 Camp Nou' do vlog (1:13–1:16,75) fica de fora"
+  },
+  {
+   "id": "boqueria",
+   "ini": "f03:o-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 1162.6,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'o melhor da culinária de Barcelona': a entrada do Mercat de la Boqueria, a câmera sobe até o vitral (19:22)"
+  },
+  {
+   "id": "pa_amb_tomaquet",
+   "ini": "f04:deixar-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 1961.5,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'culinária catalã': pa amb tomàquet no Tapa Tapa (32:41)"
+  },
+  {
+   "id": "montjuic",
+   "ini": "f05:A+0.06",
+   "video": {
+    "fonte": "master",
+    "in": 217.98,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'quanto ficou a nossa viagem': Barcelona vista de Montjuïc (3:37,98; o plano acaba em 3:41,12 e o seguinte é selfie, por isso a cena começa 0,06 s depois do 'A')"
+  },
+  {
+   "id": "mapa_trem",
+   "ini": "f06:Começando-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 949.3,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "mapa": "espanha",
+   "nota": "fundo do mapa do trem: Plaça Reial (15:49). O vlog não tem imagem do trem"
+  },
+  {
+   "id": "gracia_vicens",
+   "ini": "f07:Na-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 695.4,
+    "foco": [
+     0.55,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'bairro Gràcia': a esquina da Casa Vicens, em Gràcia, com as bicicletas (11:35)"
+  },
+  {
+   "id": "vicens",
+   "ini": "f07:que-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 698.3,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'bairro mais residencial… 426 euros': a fachada da Casa Vicens (11:38)"
+  },
+  {
+   "id": "onibus_catalunya",
+   "ini": "f08:De-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 1243.9,
+    "foco": [
+     0.3,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'De transporte na cidade': ônibus da TMB na Plaça de Catalunya, com a Marina (20:43)"
+  },
+  {
+   "id": "metro_palau_reial",
+   "ini": "f08:de#2-0.04",
+   "video": {
+    "fonte": "master",
+    "in": 31.2,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'passe de metrô e ônibus': os dois saindo da estação de metrô Palau Reial (0:31)"
+  },
+  {
+   "id": "mapa_bcn",
+   "ini": "f09:O-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 830.5,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "mapa": "bcn",
+   "nota": "fundo do mapa de Gràcia: Catedral de Barcelona (13:50)"
+  },
+  {
+   "id": "marina_andando",
+   "ini": "f09:E-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 575.4,
+    "foco": [
+     0.6,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'andamos quase 20 km': a Marina atravessando a rua no Eixample (9:35)"
+  },
+  {
+   "id": "campnou_sala",
+   "ini": "f10:De-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 91.8,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'Camp Nou 31 euros': o Diego na sala de troféus do museu (1:31)"
+  },
+  {
+   "id": "sagrada_baixo",
+   "ini": "f10:Sagrada-0.20",
+   "video": {
+    "fonte": "master",
+    "in": 1425.4,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'Sagrada Família 25': as torres de baixo para cima (23:45)"
+  },
+  {
+   "id": "guell_banco",
+   "ini": "f10:Parque-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 1858.65,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'Parque Güell 18': o banco de trencadís (30:58)"
+  },
+  {
+   "id": "bravas",
+   "ini": "f11:a-0.04",
+   "video": {
+    "fonte": "master",
+    "in": 636.4,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'De alimentação': patatas bravas no L'Anxoveta, em Gràcia (10:36)"
+  },
+  {
+   "id": "tapas_momo",
+   "ini": "f11:pessoa,+0.04",
+   "video": {
+    "fonte": "master",
+    "in": 992.7,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'30 euros por dia': o prato de tapas do Momo (16:32)"
+  },
+  {
+   "id": "mercadona",
+   "ini": "f12:Para-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 579.3,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'fez mercado': a fachada do Mercadona, a Marina acena no fim (9:39)"
+  },
+  {
+   "id": "churros",
+   "ini": "f13:Durante-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 1693.3,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'comida de rua': a vitrine de churros da Xurreria Trébol (28:13)"
+  },
+  {
+   "id": "pizza_noite",
+   "ini": "f13:e-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 1398.3,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'à noite… jantar': o Diego comendo pizza na Pizzeria Eden, à noite (23:18)"
+  },
+  {
+   "id": "total_praia",
+   "ini": "f14:Somando-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 453.6,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "total sobre a praia da Barceloneta (7:33)"
+  },
+  {
+   "id": "sagrada_vitral",
+   "ini": "f15:Você+0.06",
+   "video": {
+    "fonte": "master",
+    "in": 1530.23,
+    "foco": [
+     0.55,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "os vitrais e o órgão da Sagrada Família (25:30,23); termina em 25:32,90, antes do corte para o teto que a lista de cortes do vlog não pegou (25:32,9)"
+  },
+  {
+   "id": "arco_triunfo",
+   "ini": "f15:você#2-0.20",
+   "video": {
+    "fonte": "master",
+    "in": 565.9,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'onde vale a pena gastar o seu dinheiro': o Arc de Triomf (9:25)"
+  },
+  {
+   "id": "cta_cascada",
+   "ini": "f16:Se-0.06",
+   "video": {
+    "fonte": "master",
+    "in": 527.4,
+    "foco": [
+     0.62,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "CTA sobre a Cascada do Parc de la Ciutadella, a câmera chega ao monumento (8:47)"
+  }
+ ],
+ "transicoes": {},
+ "mapas": {
+  "espanha": {
+   "madrid": "f06:Madrid-0.05",
+   "barcelona": "f06:Barcelona-0.05",
+   "rota_ini": "f06:Madrid+0.05",
+   "rota_fim": "f06:trem+0.30"
+  },
+  "bcn": {
+   "hotel": "f09:bairro-0.05",
+   "afastar": "f09:afastado-0.10",
+   "pontos": "f09:pontos-0.05",
+   "nota": "Pontos e linhas tracejadas do hotel até cada um, sem número de distância na tela (FORMATOS_REELS.md, 6: só texto que está na fala); a escala de 1 km dá a noção. Distâncias em linha reta (scripts/mapas.py): Park Güell 1,37 km, Sagrada Família 1,95 km, Plaça de Catalunya 2,31 km, Camp Nou 3,34 km"
+  }
+ },
+ "placar": {
+  "ligar": "f05:anotou-0.05",
+  "desligar": "f15:Você-0.06",
+  "nota": "Versão com placar: só dinheiro, sem tempo (pedido do Diego, 03/12/2026), somando por pessoa; som de moeda em cada soma (intervalo mínimo de 1,5 s da 4.6 do DS)"
+ },
+ "valores": [
+  {
+   "em": "f06:49-0.03",
+   "rotulo": "TREM",
+   "valor": "€49",
+   "soma": 49.0,
+   "mais": "+€49"
+  },
+  {
+   "em": "f07:426-0.03",
+   "rotulo": "HOTEL",
+   "valor": "€426 O CASAL",
+   "soma": 213.0,
+   "mais": "+€213",
+   "nota_mais": "POR PESSOA"
+  },
+  {
+   "em": "f08:27-0.03",
+   "rotulo": "PASSE 72 H",
+   "valor": "€27,50",
+   "soma": 27.5,
+   "mais": "+€27,50"
+  },
+  {
+   "em": "f10:31-0.03",
+   "rotulo": "CAMP NOU",
+   "valor": "€31",
+   "soma": 31.0,
+   "mais": "+€31"
+  },
+  {
+   "em": "f10:25-0.03",
+   "rotulo": "SAGRADA FAMÍLIA",
+   "valor": "€25",
+   "soma": 25.0,
+   "mais": "+€25"
+  },
+  {
+   "em": "f10:18-0.03",
+   "rotulo": "PARQUE GÜELL",
+   "valor": "€18",
+   "soma": 18.0,
+   "mais": "+€18"
+  },
+  {
+   "em": "f11:91-0.03",
+   "rotulo": "ALIMENTAÇÃO",
+   "valor": "≈ €91",
+   "soma": 91.45,
+   "mais": "+€91,45",
+   "nota": "registro: €182,90 do casal ÷ 2 = €91,45 (ROTEIRO.md)"
+  },
+  {
+   "em": "f11:30-0.03",
+   "rotulo": "POR DIA",
+   "valor": "≈ €30",
+   "soma": 0
+  }
+ ],
+ "total": {
+  "em": "f14:Somando-0.06",
+  "valor_em": "f14:455-0.03",
+  "reais_em": "f14:2.750-0.03",
+  "valor": "€455",
+  "reais": "≈ R$ 2.750",
+  "pessoa_em": "f14:por-0.03"
+ },
+ "cta": {
+  "ini": "f16:Se-0.06",
+  "entrada": "f16:salva-0.12",
+  "rotulo": "SALVA ESSE VÍDEO",
+  "destino": "PRÓXIMA VIAGEM"
+ },
+ "sons": [
+  {
+   "som": "keen",
+   "em": "f02:Sabe-0.08",
+   "alinhar": "pico",
+   "rel_db": -6,
+   "nota": "som do fim do gancho (regra do Diego de 01/11/2026): pico no corte para a 1ª cena depois do gancho"
+  },
+  {
+   "som": "PDX_swish",
+   "em": "f06:Começando-0.06",
+   "alinhar": "pico",
+   "rel_db": -6,
+   "nota": "o cartão do mapa do trem entra"
+  },
+  {
+   "som": "PDX_swish",
+   "em": "f09:O-0.06",
+   "alinhar": "pico",
+   "rel_db": -6,
+   "nota": "o cartão do mapa de Gràcia entra"
+  },
+  {
+   "som": "PDX_impacto",
+   "em": "f14:455-0.03",
+   "rel_db": -4,
+   "nota": "o total (€455) aparece em tela cheia (REFERENCIA_EDICAO_FORMATOS, 4.1: impacto em número, −4 dB)"
+  }
+ ]
+}
