@@ -33,8 +33,8 @@ Hotel = 47% do total (213 ÷ 454,95): "quase metade foi só pra dormir". Com o t
 
 | # | Pergunta | Suposição usada | Se for diferente |
 |---|---|---|---|
-| 1 | Os € 426 do hotel são do casal? | Sim, casal (÷ 2) | Se forem por pessoa, o total vai a € 667,95 |
-| 2 | O Camp Nou (€ 31) foi por pessoa? | Sim. A fala do vlog (01:02) não diz | Se foi o casal, total € 439,45 |
+| 1 | ~~Os € 426 do hotel são do casal?~~ | **Confirmado** (Diego, 03/12/2026): € 426 o casal, € 213 por pessoa | — |
+| 2 | ~~O Camp Nou (€ 31) foi por pessoa?~~ | **Confirmado** (Diego, 03/12/2026): € 31 por pessoa | — |
 | 3 | As 10 contas de comida e os cafés (€ 7,30 + € 6,00) são do casal? | Sim, do casal (÷ 2) | Se os cafés foram por pessoa, comida € 98,10 e total € 461,60 |
 | 4 | ~~O montadito saiu a € 1?~~ | **Confirmado** (Diego, 03/12/2026): € 1 cada montadito, conta de € 6,50 | — |
 | 5 | Só na Opção B: os 3 ingressos foram comprados antes, pelo site oficial? | Camp Nou sim (fala 01:02); Park Güell com hora marcada; Sagrada "abre as vendas um mês antes" | Trocar o "motivo 3" |
