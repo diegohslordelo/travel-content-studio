@@ -1,0 +1,2 @@
+# Vídeos desta revisão vão para o git sem LFS (cota do LFS esgotada); o master fica abaixo de 100 MB (scripts/reel.py, TAMANHO_MAX_MB)
+*.mp4 -filter binary
