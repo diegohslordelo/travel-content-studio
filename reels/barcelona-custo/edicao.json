@@ -12,7 +12,17 @@
   "passa_alta_hz": 70,
   "afftdn": "afftdn=nr=8:nf=-58:tn=1",
   "fade_in_ms": 10,
-  "fade_out_ms": 30
+  "fade_out_ms": 30,
+  "aperto": {
+   "ativo": true,
+   "nota": "REV4 (Diego, 04/12/2026): sem espaço entre as falas, sem cortar palavra. Cada trecho é aparado na energia da voz e as respirações entre palavras saem; o corte nunca sai do trecho acima (scripts/aperto.py). ativo = false refaz a voz da REV3.",
+   "limiar_db": 12,
+   "borda_min_s": 0.1,
+   "pausa_min_s": 0.15,
+   "margem_fim_s": 0.04,
+   "margem_inicio_s": 0.03,
+   "busca_s": 0.06
+  }
  },
  "cauda_s": 1.6,
  "falas": [

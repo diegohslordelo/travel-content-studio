@@ -1,6 +1,9 @@
-"""Decupagem da voz: corta cada bloco nos trechos de edicao.json (número inteiro de quadros a 30 qps), aplica passa-alta e
-redução leve de ruído, iguala o nível entre blocos pelo RMS da fala e junta tudo, sem silêncio digital (o espaço entre
-blocos é o tom do quarto que sobra nas pontas de cada trecho).
+"""Decupagem da voz: corta cada bloco nos trechos de edicao.json, aplica passa-alta e redução leve de ruído, iguala o nível
+entre blocos pelo RMS da fala e junta tudo, sem silêncio digital (o espaço entre blocos é o tom do quarto que sobra nas
+pontas de cada trecho).
+Desde a REV4 (edicao.json → audio.aperto.ativo), cada trecho é aparado na energia da voz antes de entrar, e as respirações
+entre palavras saem (scripts/aperto.py): sobra só o necessário para não cortar palavra. Sem o aperto, como até a REV3, o
+trecho entra inteiro, num número inteiro de quadros a 30 qps.
 A voz só é acelerada na variante que pede (edicao.json, variantes.<v>.alvo_s; pedido do Diego, 04/12/2026): a voz inteira,
 por igual, sem mudar o tom (rubberband), até a duração total pedida; a cauda do CTA não muda.
 Uso (de dentro de reels/barcelona-custo/): VARIANTE=original python3 scripts/preparar.py
@@ -31,19 +34,34 @@ def rms_db(x):
 
 
 fi, fo = int(A["fade_in_ms"] / 1000 * SR), int(A["fade_out_ms"] / 1000 * SR)
-pedacos, trechos, t = [], [], 0.0
+AP = A.get("aperto") if A.get("aperto", {}).get("ativo") else None
+if AP:
+    from aperto import apertar
+    arq = os.path.join("_tmp", "cortes.json")
+    if not os.path.exists(arq):
+        sys.exit("falta _tmp/cortes.json (palavras no tempo da gravação): rode scripts/cortes.py antes")
+    PAL = json.load(open(arq))
+pedacos, trechos, t, antes = [], [], 0.0, 0.0
 for fa in d["falas"]:
     x = le(fa["fonte"])
     nivel = rms_db(np.concatenate([x[int(a * SR):int(b * SR)] for a, b in fa["trechos"]]))
     for k, (a, b) in enumerate(fa["trechos"]):
-        nq = round((b - a) * FPS)
-        n = int(round(nq / FPS * SR))
-        seg = x[int(round(a * SR)):int(round(a * SR)) + n].copy()
-        seg[:fi] *= np.linspace(0, 1, fi); seg[-fo:] *= np.linspace(1, 0, fo)
-        pedacos.append((seg, nivel))
-        trechos.append({"fala": fa["id"], "trecho": f"{fa['id']}.{k}", "fonte": fa["fonte"], "in": a, "out": round(a + nq / FPS, 4),
-                        "inicio": round(t, 4), "quadros": nq, "dur_s": round(nq / FPS, 4)})
-        t += nq / FPS
+        antes += b - a
+        if not AP:  # até a REV3: o trecho inteiro, num número inteiro de quadros
+            nq = round((b - a) * FPS)
+            partes = [(a, a + nq / FPS)]
+        else:  # REV4: aparado na energia da voz (scripts/aperto.py), no ponto exato, sem arredondar para o quadro
+            partes, info = apertar(x, (a, b), PAL[fa["id"]]["palavras"], AP)
+        for j, (p, q) in enumerate(partes):
+            n = int(round((q - p) * SR))
+            seg = x[int(round(p * SR)):int(round(p * SR)) + n].copy()
+            seg[:fi] *= np.linspace(0, 1, fi); seg[-fo:] *= np.linspace(1, 0, fo)
+            pedacos.append((seg, nivel))
+            nome = f"{fa['id']}.{k}" + (f".{j}" if len(partes) > 1 else "")
+            trechos.append({"fala": fa["id"], "trecho": nome, "fonte": fa["fonte"], "in": round(p, 4), "out": round(q, 4),
+                            "inicio": round(t, 4), "dur_s": round(n / SR, 4),
+                            **({"trecho_edicao": [a, b]} if AP else {})})
+            t += n / SR
 alvo = float(np.mean([nv for _, nv in pedacos]))
 voz = np.concatenate([s * 10 ** ((alvo - nv) / 20) for s, nv in pedacos])
 vel = 1.0
@@ -64,6 +82,8 @@ if d["alvo_s"]:
 voz = np.concatenate([voz, np.zeros(int(d["cauda_s"] * SR))])
 sf.write(os.path.join(V.PUB, "voz.wav"), voz.astype(np.float32), SR, subtype="FLOAT")
 json.dump(trechos, open(os.path.join(V.TMP, "trechos.json"), "w"), indent=1)
+if AP:
+    print(f"[{V.VAR}] aperto: voz {antes:.3f} s → {t:.3f} s ({t - antes:+.3f} s)")
 print(f"[{V.VAR}] voz {t:.3f} s + cauda {d['cauda_s']} s = {len(voz) / SR:.3f} s em {len(trechos)} trechos (nível alvo {alvo:.1f} dB RMS)"
       + (f" · velocidade {vel:.4f}×" if vel != 1 else ""))
 for fa in d["falas"]:

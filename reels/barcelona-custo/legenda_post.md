@@ -1,6 +1,6 @@
-# Legenda do post · Quanto custa Barcelona (REV3, 04/12/2026)
+# Legenda do post · Quanto custa Barcelona (REV4, 04/12/2026)
 
-Vale para a versão **com cortes** e para a **completa** (a REV3 só trocou imagens; fala, números e CTA são os mesmos).
+Vale para a versão **com cortes** e para a **completa** (a REV3 trocou imagens e a REV4 só tirou o espaço entre as falas; fala, números e CTA são os mesmos).
 
 **Regras:** primeira linha reforça o gancho; palavras-chave do tema para a busca; **um CTA**, com o mesmo verbo da placa do vídeo (`SALVA ESSE VÍDEO → PRÓXIMA VIAGEM`, DS V2, 2.7); valores do registro real (`ROTEIRO.md`, seção 1), no formato do DS (€ com vírgula). A legenda pode ter o valor exato que a fala arredonda (€ 454,95 → "455"). Referência de conteúdo, 3.4.
 
@@ -70,8 +70,8 @@ Salva esse vídeo para a sua próxima viagem.
 
 | Item | O que fazer |
 |---|---|
-| Versão | Escolher **uma** (as duas são com placar): `rev3/reel_barcelona-custo_rev3_cortes_com-placar.mp4` (62,57 s, recomendada) ou `..._original_com-placar.mp4` (79,40 s, completa). Postar a mesma nas três plataformas |
+| Versão | Escolher **uma** (as duas são com placar): `rev4/reel_barcelona-custo_rev4_cortes_com-placar.mp4` (61,40 s, recomendada) ou `..._original_com-placar.mp4` (78,00 s, completa). Postar a mesma nas três plataformas |
 | Áudio | O vídeo leva só a voz e os efeitos. Música no app, baixa (os efeitos foram mixados para ficar acima dela, `docs/REFERENCIA_EDICAO_FORMATOS.md`, 4.1) |
-| Capa | `rev3/capa_barcelona-custo_rev3.jpg` (o gancho completo sobre a Casa Batlló; o grid corta em 3:4 e o texto fica dentro) |
+| Capa | `rev4/capa_barcelona-custo_rev4.jpg` (o gancho completo sobre a Casa Batlló; o grid corta em 3:4 e o texto fica dentro) |
 | Primeira hora | Responder todo comentário. Pergunta boa para puxar conversa: "qual desses gastos você cortaria?" |
 | Antes de postar | Confirmar a pendência dos cafés (`rev1/QA_REV1.md`, "Pendências"): se os € 13,30 de café foram por pessoa, a alimentação vai a € 98,10 e o total a € 461,60, e a legenda e o vídeo mudam |

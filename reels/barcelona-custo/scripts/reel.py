@@ -29,7 +29,7 @@ import soundfile as sf
 
 AQUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(AQUI)
-REV = os.environ.get("REV", "rev3")
+REV = os.environ.get("REV", "rev4")
 NOME = "barcelona-custo"
 COMPOSICAO = "ReelBarcelona"
 VERSOES = os.environ.get("VERSOES", "com,sem").split(",")
