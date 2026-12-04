@@ -1,7 +1,7 @@
 {
  "reel": "barcelona-custo",
  "titulo": "Quanto custa 3 dias em Barcelona (custos reais por pessoa)",
- "formato": "Narrado (Trello, formato 04): a voz do Diego gravada no quarto (03/12/2026, 16 blocos, 'Praça Ernesto Lebram [N].m4a') sobre imagens da viagem (09 a 11/03/2026). Todos os 16 blocos entram, na ordem do Drive (pedido do Diego, 03/12/2026: 'não quero que você remova nenhuma fala minha').",
+ "formato": "Narrado (Trello, formato 04): a voz do Diego gravada no quarto (03/12/2026, 16 blocos, 'Praça Ernesto Lebram [N].m4a') sobre imagens da viagem (09 a 11/03/2026). Os 16 blocos entraram na REV1, na ordem do Drive (pedido do Diego, 03/12/2026: 'não quero que você remova nenhuma fala minha'). Na REV2 a f03 sai (repetia a f04, pedido do Diego de 04/12/2026).",
  "fps": 30,
  "nota": "texto_gravado = a fala (Whisper large-v3 e large-v3-turbo conferidos). Variantes {a|b} decididas por scripts/cortes.py pelo alinhamento forçado (wav2vec2 PT). Trechos: entrada 0,08 s antes da 1ª palavra e saída 0,15 s depois da última; pausa interna > 0,35 s cortada. A voz nunca é acelerada.",
  "fontes_drive": {
@@ -54,22 +54,6 @@
     "Güell": "guel",
     "Camp": "camp"
    }
-  },
-  {
-   "id": "f03",
-   "bloco": "03",
-   "fonte": "voz_03",
-   "arquivo_drive": "Praça Ernesto Lebram 3.m4a",
-   "id_drive": "1Y9ajs_SKdbYLeI0RsbY49TZ59KupxWvO",
-   "trechos": [
-    [
-     1.6,
-     4.95
-    ]
-   ],
-   "texto_gravado": "Tudo isso sem deixar de conhecer o melhor da culinária de Barcelona.",
-   "texto": "Tudo isso sem deixar de conhecer o melhor da culinária de Barcelona.",
-   "leituras": {}
   },
   {
    "id": "f04",
@@ -290,5 +274,51 @@
    "texto": "Se você gostou, já salva esse vídeo para sua próxima viagem.",
    "leituras": {}
   }
- ]
+ ],
+ "falas_fora": [
+  {
+   "id": "f03",
+   "bloco": "03",
+   "fonte": "voz_03",
+   "arquivo_drive": "Praça Ernesto Lebram 3.m4a",
+   "id_drive": "1Y9ajs_SKdbYLeI0RsbY49TZ59KupxWvO",
+   "trechos": [
+    [
+     1.6,
+     4.95
+    ]
+   ],
+   "texto_gravado": "Tudo isso sem deixar de conhecer o melhor da culinária de Barcelona.",
+   "texto": "Tudo isso sem deixar de conhecer o melhor da culinária de Barcelona.",
+   "leituras": {},
+   "motivo": "Diego, 04/12/2026: 'Sem querer você repetiu… Deixe só uma dessas frases, deixa a culinária catalã só.' Sai de todas as variantes da REV2; fica a f04."
+  }
+ ],
+ "variantes": {
+  "nota": "REV2 (Diego, 04/12/2026): 'tente deixar o vídeo por 60 segundos aí, acelerando ou tirando algumas partes que não são tão úteis… me manda 3 versões, a original, a acelerada e uma com cortes.' Regras do overlay em scripts/variante.py.",
+  "original": {},
+  "acelerada": {
+   "alvo_s": 60.0,
+   "base": "original",
+   "nota": "a original inteira com a voz acelerada por igual, sem mudar o tom (rubberband), até 60 s com a cauda do CTA; exceção pedida pelo Diego à regra 'a voz nunca é acelerada' (CLAUDE.md, 12)"
+  },
+  "cortes": {
+   "nota": "sem acelerar: saem falas inteiras e o fim da f09, só onde a voz tem pausa (fim de gravação ou fim de frase). Os cortes no meio da frase ('que é um bairro mais residencial,', 'De transporte na cidade,', 'Para economizar aqui,', 'Se você gostou,', 'isso dá… por dia') ficaram de fora: o Diego fala sem pausa ali (energia medida em _tmp/cortes.json e no bruto) e o pulo não dá para validar sem escuta",
+   "falas": {
+    "f05": null,
+    "f13": null,
+    "f15": null,
+    "f09": {
+     "trechos": [
+      [
+       0.38,
+       5.1
+      ]
+     ],
+     "texto": "O bairro que ficamos era um pouco mais afastado dos pontos turísticos, por isso que para gente foi necessário.",
+     "corte": "sai 'E olha que ainda assim andamos quase 20 km no primeiro dia.' (pausa de 5,08 a 5,12 s no bruto)"
+    }
+   }
+  }
+ }
 }

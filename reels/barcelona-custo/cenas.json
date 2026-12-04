@@ -144,25 +144,8 @@
    "nota": "'até o Camp Nou': as Bolas de Ouro no museu do Barça (1:26,3; antes disso uma mão vermelha passa na frente da lente e a câmera anda); a placa '📍 Camp Nou' do vlog (1:13–1:16,75) fica de fora"
   },
   {
-   "id": "boqueria",
-   "ini": "f03:o-0.06",
-   "video": {
-    "fonte": "master",
-    "in": 1162.6,
-    "foco": [
-     0.5,
-     0.5
-    ]
-   },
-   "kb": [
-    1.0,
-    1.03
-   ],
-   "nota": "'o melhor da culinária de Barcelona': a entrada do Mercat de la Boqueria, a câmera sobe até o vitral (19:22)"
-  },
-  {
    "id": "pa_amb_tomaquet",
-   "ini": "f04:deixar-0.06",
+   "ini": "f04:comer-0.06",
    "video": {
     "fonte": "master",
     "in": 1961.5,
@@ -175,7 +158,8 @@
     1.0,
     1.04
    ],
-   "nota": "'culinária catalã': pa amb tomàquet no Tapa Tapa (32:41)"
+   "nota": "'culinária catalã': pa amb tomàquet no Tapa Tapa (32:41)",
+   "nota_rev2": "REV2: a f03 saiu (pedido do Diego, 04/12/2026) e a boqueria com ela; o pão com tomate entra em 'comer o melhor da culinária catalã', e o Camp Nou cobre 'o Camp Nou. Tudo isso sem deixar de'"
   },
   {
    "id": "montjuic",
@@ -637,5 +621,28 @@
    "nota": "o total (€455) aparece em tela cheia (REFERENCIA_EDICAO_FORMATOS, 4.1: impacto em número, −4 dB)"
   }
  ],
- "sem_keen": "Diego, 03/12/2026: 'se você tiver colocado o efeito Kim, não coloque, tire ele.' Este Reel não tem o keen no fim do gancho (exceção à regra de 01/11/2026, CLAUDE.md 12)"
+ "sem_keen": "Diego, 03/12/2026: 'se você tiver colocado o efeito Kim, não coloque, tire ele.' Este Reel não tem o keen no fim do gancho (exceção à regra de 01/11/2026, CLAUDE.md 12)",
+ "variantes": {
+  "nota": "REV2 (Diego, 04/12/2026): três versões. Regras do overlay em scripts/variante.py.",
+  "original": {},
+  "acelerada": {
+   "nota": "as mesmas cenas da original; os tempos vêm das palavras da original divididos pela velocidade"
+  },
+  "cortes": {
+   "nota": "saem as cenas das falas cortadas (f05, f13, f15) e a do fim da f09 ('E olha que… 20 km'); as outras ficam como na original",
+   "remover_cenas": [
+    "montjuic",
+    "marina_andando",
+    "churros",
+    "pizza_noite",
+    "sagrada_vitral",
+    "arco_triunfo"
+   ],
+   "placar": {
+    "ligar": "f06:pelo-0.05",
+    "desligar": "f16:Se-0.06",
+    "nota": "a f05 ('A gente anotou tudo…') e a f15 saíram: o placar liga no 'Começando pelo…' e o total fica até o CTA"
+   }
+  }
+ }
 }

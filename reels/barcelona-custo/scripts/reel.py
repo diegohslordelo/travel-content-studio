@@ -2,23 +2,26 @@
 """Reel "Quanto custa Barcelona" · Narrado (docs/FORMATOS_TRELLO.md, formato 04; edição: docs/REFERENCIA_EDICAO_FORMATOS.md).
 Duas versões (pedido do Diego, 03/12/2026): COM placar de dinheiro (só o gasto, sem tempo) e SEM placar. DS V2 no CTA
 e, por pedido explícito do Diego, no placar da versão com placar.
+REV2 (pedido do Diego, 04/12/2026): três variantes de edição, escolhidas pela variável VARIANTE (scripts/variante.py):
+original (sem a f03, repetida), acelerada (a original com a voz acelerada por igual até 60 s) e cortes (sem acelerar, sem os
+trechos menos úteis). Cada variante tem pastas próprias (public/<variante>/, _tmp/<variante>/), para uma não apagar a outra.
 
-Rode de dentro de reels/barcelona-custo/:
+Rode de dentro de reels/barcelona-custo/, com VARIANTE=original|acelerada|cortes (a acelerada depois da original):
     python3 scripts/transcrever.py   # Whisper large-v3 e large-v3-turbo das 16 gravações
     python3 scripts/cortes.py        # texto e trechos de cada gravação (alinhamento forçado no bruto) → edicao.json
-    python3 scripts/preparar.py      # voz decupada → public/voz.wav, _tmp/trechos.json
-    python3 scripts/alinhar.py       # alinhamento forçado palavra a palavra → _tmp/palavras.json
+    python3 scripts/preparar.py      # voz decupada → public/<variante>/voz.wav, _tmp/<variante>/trechos.json
+    python3 scripts/alinhar.py       # alinhamento forçado palavra a palavra → _tmp/<variante>/palavras.json
     python3 scripts/mapas.py         # dados dos mapas (Natural Earth e OpenStreetMap) → dados/mapa_*.json
-    python3 scripts/reel.py props    # cenas.json + palavras → _tmp/props.json (cenas, legendas, gancho, mapas, valores, CTA)
-    python3 scripts/reel.py broll    # trechos do vlog recortados em 9:16 e estabilizados (mudos, HLG → SDR) → public/broll/
-    python3 scripts/reel.py sons     # faixa de efeitos (PDX_*; sem o keen, pedido do Diego) → public/sfx.wav
+    python3 scripts/reel.py props    # cenas.json + palavras → _tmp/<variante>/props.json (cenas, legendas, gancho, mapas, valores, CTA)
+    python3 scripts/reel.py broll    # trechos do vlog recortados em 9:16 e estabilizados (mudos, HLG → SDR) → public/<variante>/broll/
+    python3 scripts/reel.py sons     # faixa de efeitos (PDX_*; sem o keen, pedido do Diego) → public/<variante>/sfx.wav
     python3 scripts/reel.py render   # Remotion, composição "ReelBarcelona", as duas versões
-    python3 scripts/reel.py master   # H.264 ≤ 92 MB, −14 LUFS integrados, pico ≤ −1 dBTP → revN/reel_barcelona-custo_revN_{com,sem}-placar.mp4 (+ prévias)
-    python3 scripts/reel.py capa     # capa 1080 × 1920 (quadro do gancho completo)
+    python3 scripts/reel.py master   # H.264 ≤ 92 MB, −14 LUFS integrados, pico ≤ −1 dBTP → revN/reel_barcelona-custo_revN_<variante>_{com,sem}-placar.mp4 (+ prévias)
+    python3 scripts/reel.py capa     # capa 1080 × 1920 (quadro do gancho completo; só na variante original)
     python3 scripts/reel.py quadros  # folhas de QA (um quadro por cena e um por segundo, das duas versões)
-    python3 scripts/reel.py conferir # medições do QA → _tmp/conferir_{com,sem}.json
+    python3 scripts/reel.py conferir # medições do QA → _tmp/<variante>/conferir_{com,sem}.json
     python3 scripts/reel.py tudo     # props, broll, sons, props, render, master, capa, quadros, conferir
-A revisão de saída é a da variável REV (padrão rev1). VERSOES=com ou VERSOES=sem limita render/master/quadros/conferir a uma versão.
+A revisão de saída é a da variável REV (padrão rev2; a REV1 se refaz pelo commit dela). VERSOES=com ou VERSOES=sem limita render/master/quadros/conferir a uma versão.
 """
 import json, os, re, shutil, subprocess, sys
 import numpy as np
@@ -26,13 +29,18 @@ import soundfile as sf
 
 AQUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(AQUI)
-REV = os.environ.get("REV", "rev1")
+REV = os.environ.get("REV", "rev2")
 NOME = "barcelona-custo"
 COMPOSICAO = "ReelBarcelona"
 VERSOES = os.environ.get("VERSOES", "com,sem").split(",")
 MASTER = "fonte/master/master_bcn.mov"
 REMOTION = os.path.normpath(os.path.join(AQUI, "..", "..", "design-system", "remotion"))
-PUBLIC = os.path.join(AQUI, "public")
+sys.path.insert(0, os.path.join(AQUI, "scripts"))
+import variante as V  # noqa: E402
+
+VAR = V.VAR
+TMP = V.TMP  # _tmp/<variante>
+PUBLIC = os.path.join(AQUI, V.PUB)  # public/<variante>: é a pasta pública do Remotion (voz.wav, sfx.wav, broll/)
 SONS_DIR = os.path.normpath(os.path.join(AQUI, "..", "..", "design-system", "sons", "externos"))
 FPS = 30
 SR = 48000
@@ -192,8 +200,8 @@ def medir_lufs(arq):
 
 
 def contexto():
-    pal = ler("_tmp/palavras.json")
-    return pal, Ancoras(pal), sf.info("public/voz.wav").duration
+    pal = ler(f"{TMP}/palavras.json")
+    return pal, Ancoras(pal), sf.info(os.path.join(PUBLIC, "voz.wav")).duration
 
 
 def largura_anton(txt, tam):
@@ -206,8 +214,9 @@ def largura_anton(txt, tam):
 
 def props():
     pal, A, total = contexto()
-    c = ler("cenas.json")
+    c = V.cenas()
     quadros = int(round(total * FPS))
+    c["cenas"] = sorted(c["cenas"], key=lambda s: A(s["ini"]))  # a variante pode trocar a ordem (cortes: metrô antes do ônibus)
     inis = [A(s["ini"]) for s in c["cenas"]]
     cenas = []
     for k, s in enumerate(c["cenas"]):
@@ -250,13 +259,13 @@ def props():
                   "fim": round(A(c["placar"]["desligar"]), 3)},
         "comPlacar": True,
         "cta": {"ini": round(cta_ini, 3), "rotulo": c["cta"]["rotulo"], "destino": c["cta"]["destino"], "tamanho": c["cta"].get("tamanho", "G"), "entrada": round((A(c["cta"]["entrada"]) - cta_ini) * 1000)},
-        "mix": {"voz_lufs": round(medir_lufs("public/voz.wav"), 2), "clack_db_rel": -6},
+        "mix": {"voz_lufs": round(medir_lufs(os.path.join(PUBLIC, "voz.wav")), 2), "clack_db_rel": -6},
         "sfx": os.path.exists(os.path.join(PUBLIC, "sfx.wav")),
     }
-    json.dump(p, open("_tmp/props.json", "w"), ensure_ascii=False)
+    json.dump(p, open(f"{TMP}/props.json", "w"), ensure_ascii=False)
     for ver in ["com", "sem"]:
-        json.dump({**p, "comPlacar": ver == "com"}, open(f"_tmp/props_{ver}.json", "w"), ensure_ascii=False)
-    print(f"props: {len(cenas)} cenas, {quadros} quadros ({total:.2f} s), {len(p['legendas'])} grupos de legenda, voz {p['mix']['voz_lufs']:.1f} LUFS")
+        json.dump({**p, "comPlacar": ver == "com"}, open(f"{TMP}/props_{ver}.json", "w"), ensure_ascii=False)
+    print(f"[{VAR}] props: {len(cenas)} cenas, {quadros} quadros ({total:.2f} s), {len(p['legendas'])} grupos de legenda, voz {p['mix']['voz_lufs']:.1f} LUFS")
     print("  gancho: " + " | ".join(f"{l['texto']} {l['tam']} px ({l['largura']} px) em {l['em']:.2f}" for l in linhas) + f" · fim {fim_gancho:.2f}")
     for e in cenas:
         d = (e["fim_q"] - e["ini_q"]) / FPS
@@ -350,10 +359,10 @@ def broll():
     9:16 no foco da cena. Estabilização: a janela 9:16 acompanha o tremor (a trajetória menos a sua média de 1,2 s), dentro
     da margem do quadro 4K; o movimento intencional (panorâmica) fica. Nunca estica o take: se o trecho não cabe no plano,
     para com erro."""
-    p = ler("_tmp/props.json")
-    c = {s["id"]: s for s in ler("cenas.json")["cenas"]}
+    p = ler(f"{TMP}/props.json")
+    c = {s["id"]: s for s in V.cenas()["cenas"]}
     os.makedirs(os.path.join(PUBLIC, "broll"), exist_ok=True)
-    os.makedirs("_tmp/broll", exist_ok=True)
+    os.makedirs(f"{TMP}/broll", exist_ok=True)
     so = set(sys.argv[2:])  # reel.py broll <cena> ... refaz só essas cenas (dá para rodar listas diferentes em paralelo)
     for e in p["cenas"]:
         if so and e["id"] not in so:
@@ -374,6 +383,21 @@ def broll():
                 sys.exit(f"{e['id']}: a entrada {t0:.2f} s começa antes do corte do vlog em {antes[-1]:.2f} s")
         if t0 < 0 or t0 + nq / FPS > dur - 0.02:
             sys.exit(f"{e['id']}: o trecho ({t0:.2f} + {nq / FPS:.2f} s) não cabe no plano {v['fonte']} ({dur:.2f} s): troque a entrada ou a imagem")
+        dest = os.path.join(PUBLIC, "broll", e["id"] + ".mp4")
+        ja = None if so else broll_guardado(e["id"], v, t0, nq)
+        if ja:
+            r, arq_ja = ja
+            if os.path.abspath(arq_ja) != os.path.abspath(dest):
+                if os.path.exists(dest):
+                    os.remove(dest)
+                try:
+                    os.link(arq_ja, dest)
+                except OSError:
+                    shutil.copy2(arq_ja, dest)
+            r = {**r, "quadros_usados": nq, "arquivo": os.path.relpath(dest, AQUI), "reaproveitado_de": os.path.relpath(arq_ja, AQUI)}
+            json.dump(r, open(f"{TMP}/broll/{e['id']}.json", "w"))
+            print(f"  {e['id']:20} reaproveitado de {r['reaproveitado_de']} ({r.get('quadros', '?')} quadros ≥ {nq})")
+            continue
         z = v.get("zoom", 1.10 if w > h else 1.0)
         if w / h > 9 / 16:
             ch = h / z; cw = ch * 9 / 16
@@ -393,14 +417,42 @@ def broll():
             rx, ry = np.zeros_like(rx), np.zeros_like(ry)
         xs = np.clip(bx + rx, 0, w - cw); ys = np.clip(by + ry, 0, h - ch)
         resto = float(np.sqrt(np.mean((rx - (xs - bx)) ** 2 + (ry - (ys - by)) ** 2)))
-        recorta(arq, t0, dur_dec, w, h, fps_src, xs, ys, cw, ch, nq, os.path.join(PUBLIC, "broll", e["id"] + ".mp4"))
+        recorta(arq, t0, dur_dec, w, h, fps_src, xs, ys, cw, ch, nq, dest)
         tremor = float(np.sqrt(np.mean(rx ** 2 + ry ** 2)))
         r = {"cena": e["id"], "fonte": v["fonte"], "in": round(t0, 3), "out": round(t0 + nq / FPS, 3), "plano_s": round(dur, 2),
-             "recorte": [cw, ch], "tremor_px_fonte": round(tremor, 2), "tremor_restante_px_fonte": round(resto, 2)}
-        json.dump(r, open(f"_tmp/broll/{e['id']}.json", "w"))
+             "recorte": [cw, ch], "tremor_px_fonte": round(tremor, 2), "tremor_restante_px_fonte": round(resto, 2),
+             "quadros": nq, "foco": v.get("foco", [0.5, 0.5]), "zoom": v.get("zoom"), "estabilizar": v.get("estabilizar", True),
+             "arquivo": os.path.relpath(dest, AQUI)}
+        json.dump(r, open(f"{TMP}/broll/{e['id']}.json", "w"))
         print(f"  {e['id']:20} {v['fonte']} {t0:.2f}–{t0 + nq / FPS:.2f} de {dur:.2f} s · recorte {cw}×{ch} · tremor {tremor:.1f} px → resta {resto:.1f} px")
-    feitos = [ler(f"_tmp/broll/{e['id']}.json") for e in p["cenas"] if os.path.exists(f"_tmp/broll/{e['id']}.json")]
-    json.dump(feitos, open("_tmp/broll.json", "w"), indent=1)
+    feitos = [ler(f"{TMP}/broll/{e['id']}.json") for e in p["cenas"] if os.path.exists(f"{TMP}/broll/{e['id']}.json")]
+    json.dump(feitos, open(f"{TMP}/broll.json", "w"), indent=1)
+
+
+def broll_guardado(cena, v, t0, nq):
+    """Um recorte já pronto da mesma cena (outra variante da REV2 ou a REV1: public/broll/) com a mesma fonte, entrada, foco,
+    zoom e estabilização e pelo menos nq quadros. O Remotion só mostra os nq primeiros quadros, então um recorte mais longo
+    serve sem refazer (a acelerada usa os da original). Os recortes da REV1 não guardavam foco e zoom: valem os do cenas.json,
+    que não mudaram desde o render dela."""
+    import glob
+    cands = sorted(glob.glob(f"_tmp/*/broll/{cena}.json")) + [f"_tmp/broll/{cena}.json"]
+    for j in cands:
+        if not os.path.exists(j):
+            continue
+        r = ler(j)
+        if "reaproveitado_de" in r:
+            continue
+        arq = r.get("arquivo") or os.path.join("public", "broll", cena + ".mp4")
+        if not os.path.exists(arq):
+            continue
+        q = r.get("quadros", round((r["out"] - r["in"]) * FPS))
+        mesmo = (r["fonte"] == v["fonte"] and abs(r["in"] - t0) < 0.002 and q >= nq
+                 and r.get("foco", v.get("foco", [0.5, 0.5])) == v.get("foco", [0.5, 0.5])
+                 and r.get("zoom", v.get("zoom")) == v.get("zoom")
+                 and r.get("estabilizar", v.get("estabilizar", True)) == v.get("estabilizar", True))
+        if mesmo:
+            return r, arq
+    return None
 
 
 # ---------------------------------------------------------------- sons
@@ -408,11 +460,11 @@ def sons():
     import pyloudnorm as pyln
     from scipy.signal import resample_poly
     pal, A, total = contexto()
-    c = ler("cenas.json")
+    c = V.cenas()
     n = int(total * SR)
     pista = np.zeros(n + SR)
     med = pyln.Meter(SR)
-    voz_lufs = medir_lufs("public/voz.wav")
+    voz_lufs = medir_lufs(os.path.join(PUBLIC, "voz.wav"))
     feitos = []
     for ev in c["sons"]:
         y, sr = sf.read(os.path.join(SONS_DIR, ev["som"] + ".wav"))
@@ -435,7 +487,7 @@ def sons():
         feitos.append({"som": ev["som"], "inicio_s": round(t, 3), "rel_db": ev["rel_db"], "nota": ev.get("nota", "")})
     pista = pista[:n + int(0.05 * SR)]
     sf.write(os.path.join(PUBLIC, "sfx.wav"), np.stack([pista, pista], axis=1).astype(np.float32) * 0.7071, SR, subtype="FLOAT")
-    json.dump(feitos, open("_tmp/sons.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(feitos, open(f"{TMP}/sons.json", "w"), ensure_ascii=False, indent=1)
     for x in feitos:
         print(f"  {x['inicio_s']:6.2f} s  {x['som']:14} {x['rel_db']:+d} dB  {x['nota']}")
 
@@ -443,8 +495,8 @@ def sons():
 # ---------------------------------------------------------------- render, master, capa, quadros
 def render():
     for ver in VERSOES:
-        cmd = ["npx", "remotion", "render", "src/index.ts", COMPOSICAO, os.path.join(AQUI, "_tmp", f"reel_sem_master_{ver}.mov"),
-               f"--props={os.path.join(AQUI, '_tmp', f'props_{ver}.json')}", f"--public-dir={PUBLIC}", "--concurrency=4",
+        cmd = ["npx", "remotion", "render", "src/index.ts", COMPOSICAO, os.path.join(AQUI, TMP, f"reel_sem_master_{ver}.mov"),
+               f"--props={os.path.join(AQUI, TMP, f'props_{ver}.json')}", f"--public-dir={PUBLIC}", "--concurrency=4",
                "--codec=h264", "--crf=14", "--audio-codec=pcm-16", "--log=warn"]
         if CHROME:
             cmd.append(f"--browser-executable={CHROME}")
@@ -453,7 +505,7 @@ def render():
 
 
 def saida(ver):
-    return f"{REV}/reel_{NOME}_{REV}_{ver}-placar.mp4"
+    return f"{REV}/reel_{NOME}_{REV}_{VAR}_{ver}-placar.mp4"
 
 
 def medir(arq):
@@ -470,8 +522,8 @@ def video_final(ent, ver):
     """H.264 em 2 passagens com taxa calculada para o arquivo final caber em TAMANHO_MAX_MB (≈ 8,6 Mbps em 82,7 s; o Instagram recomprime)."""
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", ent], capture_output=True, text=True).stdout)
     kbps = int(TAMANHO_MAX_MB * 8e3 / dur - 320 - 150)  # − áudio AAC 320k − folga do contêiner
-    out = f"_tmp/video_{ver}.mp4"
-    log = f"_tmp/x264_{ver}"
+    out = f"{TMP}/video_{ver}.mp4"
+    log = f"{TMP}/x264_{ver}"
     base = ["ffmpeg", "-v", "error", "-y", "-i", ent, "-an", "-c:v", "libx264", "-preset", "slow", "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps * 1.6)}k",
             "-bufsize", f"{kbps * 3}k", "-pix_fmt", "yuv420p", "-profile:v", "high", "-passlogfile", log]
     sh(base + ["-pass", "1", "-f", "mp4", os.devnull])
@@ -483,7 +535,7 @@ def video_final(ent, ver):
 def master():
     os.makedirs(REV, exist_ok=True)
     for ver in VERSOES:
-        ent = f"_tmp/reel_sem_master_{ver}.mov"
+        ent = f"{TMP}/reel_sem_master_{ver}.mov"
         sai = saida(ver)
         vid = video_final(ent, ver)
         i0, _ = medir(ent)
@@ -505,29 +557,32 @@ def master():
 
 
 def capa():
-    p = ler("_tmp/props.json")
+    if VAR != "original":
+        print(f"  [{VAR}] capa: só na variante original (o gancho é o mesmo nas três)")
+        return
+    p = ler(f"{TMP}/props.json")
     q = int(p["gancho"]["fim"] * FPS) - 10  # as três linhas do gancho já na tela
     cmd = ["npx", "remotion", "still", "src/index.ts", COMPOSICAO, os.path.join(AQUI, REV, f"capa_{NOME}_{REV}.jpg"), f"--frame={q}",
-           f"--props={os.path.join(AQUI, '_tmp', 'props_sem.json')}", f"--public-dir={PUBLIC}", "--image-format=jpeg", "--jpeg-quality=92", "--log=warn"]
+           f"--props={os.path.join(AQUI, TMP, 'props_sem.json')}", f"--public-dir={PUBLIC}", "--image-format=jpeg", "--jpeg-quality=92", "--log=warn"]
     if CHROME:
         cmd.append(f"--browser-executable={CHROME}")
     sh(cmd, cwd=REMOTION)
 
 
 def quadros():
-    p = ler("_tmp/props.json")
+    p = ler(f"{TMP}/props.json")
     d = f"{REV}/qa_frames"
     os.makedirs(d, exist_ok=True)
     for ver in VERSOES:
         vid = saida(ver)
-        tmp = "_tmp/qa"; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
+        tmp = f"{TMP}/qa"; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
         for i, c in enumerate(p["cenas"]):
             meio = (c["ini_q"] + c["fim_q"]) / 2 / FPS
             sh(["ffmpeg", "-v", "error", "-y", "-ss", f"{meio:.3f}", "-i", vid, "-frames:v", "1", "-vf",
                 f"scale=360:640,drawtext=text='{i + 1} {c['id']} {c['ini_q'] / FPS:.1f}s':x=8:y=8:fontsize=18:fontcolor=yellow:box=1:boxcolor=black@0.6", f"{tmp}/c{i:02d}.png"])
-        sh(["ffmpeg", "-v", "error", "-y", "-i", f"{tmp}/c%02d.png", "-vf", "tile=10x3:padding=4", "-frames:v", "1", f"{d}/cenas_{ver}-placar.jpg"])
+        sh(["ffmpeg", "-v", "error", "-y", "-i", f"{tmp}/c%02d.png", "-vf", "tile=10x3:padding=4", "-frames:v", "1", f"{d}/cenas_{VAR}_{ver}-placar.jpg"])
         sh(["ffmpeg", "-v", "error", "-y", "-i", vid, "-vf", "fps=1,scale=216:384,drawtext=text='%{pts\\:hms}':x=6:y=6:fontsize=14:fontcolor=yellow:box=1:boxcolor=black@0.6,tile=12x7:padding=3",
-            "-frames:v", "1", f"{d}/um_por_segundo_{ver}-placar.jpg"])
+            "-frames:v", "1", f"{d}/um_por_segundo_{VAR}_{ver}-placar.jpg"])
 
 
 def conferir():
@@ -538,7 +593,7 @@ def conferir():
 def conferir_um(ver):
     """Medições do QA: formato, loudness, duração de cada cena, largura das legendas, cortes no quadro certo."""
     from fontTools.ttLib import TTFont
-    p = ler("_tmp/props.json")
+    p = ler(f"{TMP}/props.json")
     vid = saida(ver)
     pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_name,width,height,r_frame_rate,sample_rate",
                                     "-of", "json", vid], capture_output=True, text=True).stdout)
@@ -560,7 +615,7 @@ def conferir_um(ver):
         desvios.append({"cena": c["id"], "inicio": round(t, 3), "corte_detectado": perto, "desvio_s": round(abs(perto - t), 3) if perto is not None else None})
     out = {"arquivo": vid, "ffprobe": pr, "lufs": i, "pico_dbtp": tp, "cenas": durs, "legendas": leg, "maior_legenda_px": max(x[1] for x in leg),
            "cortes": desvios}
-    json.dump(out, open(f"_tmp/conferir_{ver}.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(out, open(f"{TMP}/conferir_{ver}.json", "w"), ensure_ascii=False, indent=1)
     print(f"  {vid}: {float(pr['format']['duration']):.2f} s · {i:.1f} LUFS · pico {tp:.1f} dBTP")
     print(f"  cenas: menor {min(d for _, d in durs):.2f} s, maior {max(d for _, d in durs):.2f} s, média {np.mean([d for _, d in durs]):.2f} s")
     print(f"  legendas: {len(leg)} grupos, a maior {out['maior_legenda_px']} px")
