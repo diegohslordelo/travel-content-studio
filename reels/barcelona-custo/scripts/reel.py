@@ -21,7 +21,7 @@ Rode de dentro de reels/barcelona-custo/, com VARIANTE=original|acelerada|cortes
     python3 scripts/reel.py quadros  # folhas de QA (um quadro por cena e um por segundo, das duas versões)
     python3 scripts/reel.py conferir # medições do QA → _tmp/<variante>/conferir_{com,sem}.json
     python3 scripts/reel.py tudo     # props, broll, sons, props, render, master, capa, quadros, conferir
-A revisão de saída é a da variável REV (padrão rev2; a REV1 se refaz pelo commit dela). VERSOES=com ou VERSOES=sem limita render/master/quadros/conferir a uma versão.
+A revisão de saída é a da variável REV (padrão rev3; a REV1 e a REV2 se refazem pelos commits delas, d70011c e 3f13302). Desde a REV3, a cena pode vir de um clipe bruto do Drive (video.fonte = "IMG_xxxx", lido de fonte/clipes/IMG_xxxx.MOV). VERSOES=com ou VERSOES=sem limita render/master/quadros/conferir a uma versão.
 """
 import json, os, re, shutil, subprocess, sys
 import numpy as np
@@ -29,7 +29,7 @@ import soundfile as sf
 
 AQUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(AQUI)
-REV = os.environ.get("REV", "rev2")
+REV = os.environ.get("REV", "rev3")
 NOME = "barcelona-custo"
 COMPOSICAO = "ReelBarcelona"
 VERSOES = os.environ.get("VERSOES", "com,sem").split(",")
@@ -394,9 +394,11 @@ def broll():
                     os.link(arq_ja, dest)
                 except OSError:
                     shutil.copy2(arq_ja, dest)
-            r = {**r, "quadros_usados": nq, "arquivo": os.path.relpath(dest, AQUI), "reaproveitado_de": os.path.relpath(arq_ja, AQUI)}
+            r = {**r, "quadros_usados": nq, "arquivo": os.path.relpath(dest, AQUI)}
+            if os.path.abspath(arq_ja) != os.path.abspath(dest):
+                r["reaproveitado_de"] = os.path.relpath(arq_ja, AQUI)
             json.dump(r, open(f"{TMP}/broll/{e['id']}.json", "w"))
-            print(f"  {e['id']:20} reaproveitado de {r['reaproveitado_de']} ({r.get('quadros', '?')} quadros ≥ {nq})")
+            print(f"  {e['id']:20} reaproveitado de {os.path.relpath(arq_ja, AQUI)} ({r.get('quadros', '?')} quadros ≥ {nq})")
             continue
         z = v.get("zoom", 1.10 if w > h else 1.0)
         if w / h > 9 / 16:
@@ -417,6 +419,8 @@ def broll():
             rx, ry = np.zeros_like(rx), np.zeros_like(ry)
         xs = np.clip(bx + rx, 0, w - cw); ys = np.clip(by + ry, 0, h - ch)
         resto = float(np.sqrt(np.mean((rx - (xs - bx)) ** 2 + (ry - (ys - by)) ** 2)))
+        if os.path.exists(dest):  # pode ser um link físico para o recorte de outra variante ou revisão: gravar por cima mudaria o dela
+            os.remove(dest)
         recorta(arq, t0, dur_dec, w, h, fps_src, xs, ys, cw, ch, nq, dest)
         tremor = float(np.sqrt(np.mean(rx ** 2 + ry ** 2)))
         r = {"cena": e["id"], "fonte": v["fonte"], "in": round(t0, 3), "out": round(t0 + nq / FPS, 3), "plano_s": round(dur, 2),
@@ -429,19 +433,36 @@ def broll():
     json.dump(feitos, open(f"{TMP}/broll.json", "w"), indent=1)
 
 
+_REV1 = None
+
+
+def cenas_rev1():
+    """O 'video' de cada cena no cenas.json do commit da REV1 (d70011c)."""
+    global _REV1
+    if _REV1 is None:
+        r = subprocess.run(["git", "show", "d70011c:reels/barcelona-custo/cenas.json"], capture_output=True, text=True)
+        _REV1 = {s["id"]: s["video"] for s in json.loads(r.stdout)["cenas"]} if r.returncode == 0 else {}
+    return _REV1
+
+
 def broll_guardado(cena, v, t0, nq):
     """Um recorte já pronto da mesma cena (outra variante da REV2 ou a REV1: public/broll/) com a mesma fonte, entrada, foco,
     zoom e estabilização e pelo menos nq quadros. O Remotion só mostra os nq primeiros quadros, então um recorte mais longo
-    serve sem refazer (a acelerada usa os da original). Os recortes da REV1 não guardavam foco e zoom: valem os do cenas.json,
-    que não mudaram desde o render dela."""
+    serve sem refazer (a acelerada usa os da original). Os recortes da REV1 não guardavam foco e zoom: valem os do cenas.json
+    do commit dela (d70011c), porque a REV3 mudou o foco de algumas cenas."""
     import glob
     cands = sorted(glob.glob(f"_tmp/*/broll/{cena}.json")) + [f"_tmp/broll/{cena}.json"]
     for j in cands:
         if not os.path.exists(j):
             continue
         r = ler(j)
-        if "reaproveitado_de" in r:
-            continue
+        if "reaproveitado_de" in r and r["reaproveitado_de"] != r.get("arquivo"):
+            continue  # cópia de outro recorte: vale a fonte dela (um recorte que reaproveitou a si mesmo continua valendo)
+        if "foco" not in r:  # recorte da REV1: foco e zoom são os do cenas.json do commit dela (a REV3 mudou alguns)
+            v1 = cenas_rev1().get(cena)
+            if v1 is None:
+                continue
+            r = {**r, "foco": v1.get("foco", [0.5, 0.5]), "zoom": v1.get("zoom"), "estabilizar": v1.get("estabilizar", True)}
         arq = r.get("arquivo") or os.path.join("public", "broll", cena + ".mp4")
         if not os.path.exists(arq):
             continue

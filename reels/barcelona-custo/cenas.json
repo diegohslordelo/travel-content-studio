@@ -1,5 +1,5 @@
 {
- "nota": "Cenas ancoradas nas palavras ('fala:palavra', '#n' = n-ésima ocorrência na fala, ± segundos). Cada cena vai até o início da seguinte. Todas as imagens saem do vlog de Barcelona (master do Drive, 4K HLG 24 qps; 'in' = segundo do master, dentro de um único plano conferido pelos cortes de cena do vlog do YouTube). 'foco' = centro x/y do recorte 9:16 (0–1); zoom 1,10 dá margem para a estabilização. Toda imagem fica no mínimo 2 s na tela, exceto nas duas listas rápidas da fala ('Sagrada Família, o Parque Güell e até o Camp Nou' e 'Camp Nou 31 euros, Sagrada Família 25 e Parque Güell 18'), em que cada lugar aparece na palavra dele (1,5 a 1,6 s). Não existe no vlog imagem do trem nem do quarto do hotel: o trem vira o mapa da Espanha e o hotel aparece no mapa de Barcelona (pedido do Diego, 03/12/2026). Fundo dos mapas: imagem de Barcelona (pedido do Diego). Edição natural, corte seco na palavra, sem música (CLAUDE.md, 12).",
+ "nota": "Cenas ancoradas nas palavras ('fala:palavra', '#n' = n-ésima ocorrência na fala, ± segundos). Cada cena vai até o início da seguinte. As imagens saem do vlog de Barcelona (master do Drive, 4K HLG 24 qps; 'in' = segundo do master, dentro de um único plano conferido pelos cortes de cena do vlog do YouTube) ou, desde a REV3, dos clipes brutos do Drive (fonte 'IMG_xxxx', em fonte/clipes/, fora do git; 'in' = segundo do clipe), escolhidos pelas folhas de contato para mostrar o lugar inteiro (pedido do Diego, 04/12/2026: planos mais abertos e estáveis). 'foco' = centro x/y do recorte 9:16 (0–1); zoom 1,10 dá margem para a estabilização. Toda imagem fica no mínimo 2 s na tela, exceto nas duas listas rápidas da fala ('Sagrada Família, o Parque Güell e até o Camp Nou' e 'Camp Nou 31 euros, Sagrada Família 25 e Parque Güell 18'), em que cada lugar aparece na palavra dele (1,5 a 1,6 s). Não existe no vlog imagem do trem nem do quarto do hotel: o trem vira o mapa da Espanha e o hotel aparece no mapa de Barcelona (pedido do Diego, 03/12/2026). Fundo dos mapas: imagem de Barcelona (pedido do Diego). Edição natural, corte seco na palavra, sem música (CLAUDE.md, 12).",
  "gancho": {
   "topo": 300,
   "fim": "f02:Sabe-0.08",
@@ -45,18 +45,19 @@
    "id": "gancho_batllo",
    "ini": "f01:conhecer-0.10",
    "video": {
-    "fonte": "master",
-    "in": 1290.35,
+    "fonte": "IMG_1093",
+    "in": 0.3,
     "foco": [
      0.5,
      0.5
-    ]
+    ],
+    "zoom": 1.0
    },
    "kb": [
     1.0,
     1.04
    ],
-   "nota": "'os principais pontos turísticos': fachada da Casa Batlló (21:30)"
+   "nota": "'os principais pontos turísticos': a fachada inteira da Casa Batlló, plano vertical (clipe IMG_1093, 10/03, 18:40). REV3: troca o recorte dos balcões (perto demais) pelo prédio inteiro; tremor medido 4 px da fonte."
   },
   {
    "id": "multidao_catalunya",
@@ -130,35 +131,37 @@
    "id": "campnou_bolas",
    "ini": "f02:o#2-0.02",
    "video": {
-    "fonte": "master",
-    "in": 86.3,
+    "fonte": "IMG_0503",
+    "in": 0.25,
     "foco": [
-     0.45,
+     0.32,
      0.5
-    ]
+    ],
+    "zoom": 1.05
    },
    "kb": [
     1.0,
     1.03
    ],
-   "nota": "'até o Camp Nou': as Bolas de Ouro no museu do Barça (1:26,3; antes disso uma mão vermelha passa na frente da lente e a câmera anda); a placa '📍 Camp Nou' do vlog (1:13–1:16,75) fica de fora"
+   "nota": "'até o Camp Nou': o estádio em obras com o ônibus do Barça na frente (clipe IMG_0503, 09/03, 09:55). REV3: troca as Bolas de Ouro (detalhe de vitrine) pelo estádio por fora."
   },
   {
    "id": "pa_amb_tomaquet",
    "ini": "f04:comer-0.06",
    "video": {
     "fonte": "master",
-    "in": 1961.5,
+    "in": 1968.65,
     "foco": [
-     0.5,
+     0.45,
      0.5
-    ]
+    ],
+    "zoom": 1.05
    },
    "kb": [
     1.0,
     1.04
    ],
-   "nota": "'culinária catalã': pa amb tomàquet no Tapa Tapa (32:41)",
+   "nota": "'culinária catalã': o salão do Tapa Tapa, com as placas do bar e o balcão (32:48,65; plano do vlog de 1967,25 a 1970,92). REV3: troca o close do pa amb tomàquet pelo restaurante aberto.",
    "nota_rev2": "REV2: a f03 saiu (pedido do Diego, 04/12/2026) e a boqueria com ela; o pão com tomate entra em 'comer o melhor da culinária catalã', e o Camp Nou cobre 'o Camp Nou. Tudo isso sem deixar de'"
   },
   {
@@ -217,18 +220,19 @@
    "id": "vicens",
    "ini": "f07:que-0.06",
    "video": {
-    "fonte": "master",
-    "in": 698.3,
+    "fonte": "IMG_0865",
+    "in": 2.0,
     "foco": [
      0.5,
      0.5
-    ]
+    ],
+    "zoom": 1.06
    },
    "kb": [
     1.0,
     1.03
    ],
-   "nota": "'bairro mais residencial… 426 euros': a fachada da Casa Vicens (11:38)"
+   "nota": "'bairro mais residencial… 426 euros': rua residencial de Gràcia, plano vertical andando (clipe IMG_0865, 10/03, 10:30, logo depois da Casa Vicens). REV3: troca o close da fachada da Casa Vicens pela rua do bairro, que é o que a fala descreve."
   },
   {
    "id": "onibus_catalunya",
@@ -237,7 +241,7 @@
     "fonte": "master",
     "in": 1243.9,
     "foco": [
-     0.3,
+     0.16,
      0.5
     ]
    },
@@ -245,7 +249,7 @@
     1.0,
     1.03
    ],
-   "nota": "'De transporte na cidade': ônibus da TMB na Plaça de Catalunya, com a Marina (20:43)"
+   "nota": "'De transporte na cidade': ônibus da TMB na Plaça de Catalunya (20:43,9). REV3: o recorte vai para o ônibus (foco 0,16), que antes ficava cortado na borda."
   },
   {
    "id": "metro_palau_reial",
@@ -303,18 +307,19 @@
    "id": "campnou_sala",
    "ini": "f10:De-0.06",
    "video": {
-    "fonte": "master",
-    "in": 91.8,
+    "fonte": "IMG_0518",
+    "in": 4.4,
     "foco": [
-     0.5,
+     0.42,
      0.5
-    ]
+    ],
+    "zoom": 1.1
    },
    "kb": [
     1.0,
     1.03
    ],
-   "nota": "'Camp Nou 31 euros': o Diego na sala de troféus do museu (1:31)"
+   "nota": "'Camp Nou 31 euros': a vitrine de troféus do museu do Barça, com as camisas (clipe IMG_0518, 09/03, 10:14). REV3: troca o Diego de costas na sala pela vitrine aberta."
   },
   {
    "id": "sagrada_baixo",
@@ -338,85 +343,90 @@
    "ini": "f10:Parque-0.06",
    "video": {
     "fonte": "master",
-    "in": 1858.65,
+    "in": 1860.85,
     "foco": [
      0.5,
      0.5
-    ]
+    ],
+    "zoom": 1.08
    },
    "kb": [
     1.0,
     1.03
    ],
-   "nota": "'Parque Güell 18': o banco de trencadís (30:58)"
+   "nota": "'Parque Güell 18': o banco de trencadís visto de baixo, sobre as colunas da Sala Hipostila (31:00,85; plano do vlog de 1860,67 a 1864,25). REV3: troca o close do mosaico pelo banco inteiro com as colunas."
   },
   {
    "id": "bravas",
    "ini": "f11:a-0.04",
    "video": {
-    "fonte": "master",
-    "in": 636.4,
+    "fonte": "IMG_0816-1",
+    "in": 8.3,
     "foco": [
      0.5,
      0.5
-    ]
+    ],
+    "zoom": 1.1
    },
    "kb": [
     1.0,
     1.03
    ],
-   "nota": "'De alimentação': patatas bravas no L'Anxoveta, em Gràcia (10:36)"
+   "nota": "'De alimentação… 91 euros por pessoa': a mesa do primeiro jantar, com a Marina, as patatas bravas e a cerveja, e o salão atrás (clipe IMG_0816-1, 09/03, 20:52; câmera parada no trecho 8,3–10,6 s). REV3: troca o close das bravas pela mesa aberta."
   },
   {
    "id": "tapas_momo",
    "ini": "f11:pessoa,+0.04",
    "video": {
-    "fonte": "master",
-    "in": 992.7,
+    "fonte": "IMG_0999",
+    "in": 6.8,
     "foco": [
-     0.5,
+     0.45,
      0.5
-    ]
+    ],
+    "zoom": 1.05
    },
    "kb": [
     1.0,
     1.03
    ],
-   "nota": "'30 euros por dia': o prato de tapas do Momo (16:32)"
+   "nota": "'30 euros por dia': a Marina com a paella na mesa do Momo, o salão atrás (clipe IMG_0999, 10/03, 14:30; celular apoiado na mesa). REV3: troca o prato de tapas tremido pela mesa aberta e estável."
   },
   {
    "id": "mercadona",
    "ini": "f12:Para-0.06",
    "video": {
-    "fonte": "master",
-    "in": 579.3,
+    "fonte": "IMG_0798",
+    "in": 16.6,
     "foco": [
-     0.5,
+     0.42,
      0.5
-    ]
+    ],
+    "zoom": 1.1
    },
    "kb": [
     1.0,
     1.03
    ],
-   "nota": "'fez mercado': a fachada do Mercadona, a Marina acena no fim (9:39)"
+   "nota": "'fez mercado para tomar café da manhã': a Marina pegando os croissants na padaria do Mercadona, com o corredor e os carrinhos atrás (clipe IMG_0798, 09/03, 18:10). REV3: troca a fachada tremida pela compra do café da manhã."
   },
   {
    "id": "churros",
    "ini": "f13:Durante-0.06",
    "video": {
     "fonte": "master",
-    "in": 1693.3,
+    "in": 1690.6,
     "foco": [
-     0.5,
+     0.45,
      0.5
-    ]
+    ],
+    "zoom": 1.0
    },
    "kb": [
     1.0,
     1.03
    ],
-   "nota": "'comida de rua': a vitrine de churros da Xurreria Trébol (28:13)"
+   "nota": "'comida de rua': a barraca da Xurreria Trébol com o vendedor e os churros no balcão (28:10,6; plano do vlog de 1690,54 a 1693,12). REV3: troca o close da vitrine pela barraca; só a versão completa tem esta cena."
   },
   {
    "id": "pizza_noite",
