@@ -1,13 +1,13 @@
 # QA · REV1 · Reel do hambúrguer (Hundred Burgers, Madrid)
 
 **Formato:** Narrado (Trello, formato 04). Voz do Diego gravada no quarto (06/12/2026) sobre imagens da visita (20/03/2026).
-**Gancho:** "Provei o melhor hambúrguer do mundo em Madrid e esse é o meu veredito", em letras garrafais, linha a linha, com VEREDITO. em âmbar.
+**Gancho:** "Provei o melhor hambúrguer do mundo em Madrid e esse é o meu veredito", em letras garrafais, linha a linha, com VEREDITO. em âmbar, sobre o Singular (IMG_3977; pedido do Diego, 07/12/2026).
 **Duas versões** (pedido do Diego, 07/12/2026):
 
 | Versão | Arquivo | O que muda |
 |---|---|---|
 | A | `reel_hamburguer-madrid_rev1_A.mp4` (+ `_previa`, capa, `qa_frames_A/`) | Tudo recortado em 9:16 do vídeo horizontal |
-| B | `reel_hamburguer-madrid_rev1_B.mp4` (+ `_previa`, capa, `qa_frames_B/`) | Os 9 planos só de comida entram inteiros, na horizontal "em pé" (girados 90° no sentido horário: quem vira o celular para a esquerda vê a imagem certa); o resto igual à A |
+| B | `reel_hamburguer-madrid_rev1_B.mp4` (+ `_previa`, capa, `qa_frames_B/`) | Os 8 planos só de comida entram inteiros, na horizontal "em pé" (girados 90° no sentido horário: quem vira o celular para a esquerda vê a imagem certa); o resto igual à A |
 
 Nas duas: 47,43 s · 1080 × 1920 · 30 qps · −14,0 LUFS · pico −1,4 dBTP · voz e efeitos, sem música (o Diego põe a música no app).
 
@@ -31,7 +31,7 @@ Nas duas: 47,43 s · 1080 × 1920 · 30 qps · −14,0 LUFS · pico −1,4 dBTP 
 - **Cortes na palavra:** 21 de 22 cortes caem no quadro da cena (±0,05 s). O único fora é Madrid → Salvador, onde entra o chicote (troca de lugar) com o `PDX_swish`.
 - **Sem tratamento de cor:** só a conversão técnica HLG → SDR (Reinhard, npl 203), o recorte, a estabilização e a aproximação lenta (CLAUDE.md, 12).
 - **Estabilização:** o tremor que sobra é 0 px na maioria dos planos. Duas exceções:
-  - Na B, o plano "em pé" da notícia (IMG_3975) ainda balança ≈ 21 px da fonte (≈ 11 px na tela), já com margem de 1,08. O cartão da notícia cobre a maior parte do quadro.
+  - Na B, o plano "em pé" do Singular chegando (IMG_3975, "eu pedi o Singular") ainda balança ≈ 21 px da fonte (≈ 11 px na tela), já com margem de 1,08.
   - Na B, o close da carne ("60 dias") ficou com 3,9 px.
 - **Planos trocados no QA:**
   - "nós chegamos às 7h40 sem reserva": o trecho da selfie da Marina sozinha tremia 224 px. Entrou outro trecho do mesmo vídeo (IMG_3959, 12,0 s), com os dois de guarda-chuva e tremor de 46 px, todo compensado.
@@ -39,7 +39,8 @@ Nas duas: 47,43 s · 1080 × 1920 · 30 qps · −14,0 LUFS · pico −1,4 dBTP 
   - "As pessoas chegam com o horário marcado": o lado das mesas do salão lotado, sem dois desconhecidos em destaque.
   - "Na minha opinião": rosto do Diego centralizado.
   - "o hambúrguer é muito bom": o Diego mordendo.
-- **CTA:** a placa do DS fica na posição fixa e cobria os olhos do Diego (IMG_3985). Entrou a Marina mordendo o hambúrguer (IMG_3983), com o rosto abaixo da placa: ilustra "se você já provou esse hambúrguer". A posição da placa não mudou.
+- **Gancho e Singular:** o gancho abre com o Singular (IMG_3977), a pedido do Diego. Para a imagem não se repetir, "eu pedi o Singular" usa o Singular chegando à mesa (IMG_3975, 0,3 s). A notícia passou a ter ao fundo a Marina na mesa com o hambúrguer na mão (IMG_3982).
+- **CTA:** "Agora me diz aí" mostra o Diego olhando para a câmera (IMG_3985). Quando a placa do DS entra ("se você já provou..."), o fundo vira a praça em frente ao restaurante à noite, na chuva (IMG_3961, 19h42). Em todos os planos com rosto, a placa, na posição fixa (y ≈ 590–772), cobria os olhos; na praça ela fica sobre os prédios. A posição da placa não mudou.
 - **Batata:** o acervo tem só 7,6 s da batata (IMG_3972 e IMG_3973). Ela aparece 4 vezes, sempre em trechos ou enquadramentos diferentes.
 - **Fachada:** não existe no acervo. "que fica em Madrid" usa a praça em frente, na chuva. "em Salvador" usa uma foto da internet: Farol da Barra, Fotos Gov/Ba, CC BY 2.0, Wikimedia Commons. O crédito vai na legenda do post. A foto tem 949 px de altura e foi ampliada para 1920, então fica um pouco mais macia que o vídeo.
 - **Versão B:** a legenda, os nomes e os números ficam na vertical, mesmo sobre o plano girado. Assim quem não vira o celular continua lendo, e a legenda não muda de lugar no meio do vídeo.
