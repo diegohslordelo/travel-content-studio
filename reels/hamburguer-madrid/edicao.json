@@ -1,0 +1,38 @@
+{
+ "reel": "hamburguer-madrid",
+ "titulo": "Provei o melhor hambúrguer do mundo em Madrid e esse é o meu veredito",
+ "formato": "Narrado (Trello, formato 04): voz do Diego gravada no quarto (06/12/2026) sobre imagens da viagem (Madrid, 20/03/2026, Hundred Burgers)",
+ "fps": 30,
+ "fontes_drive": {
+  "pasta_voz": "Youtube/Madrid/Hundred (1zLQvY1qP_cQm0Q83YTawdmZJB-RECm4U): 'Rua das Avencas.m4a' a 'Rua das Avencas 11.m4a', baixados como fonte/voz/voz01..11.m4a (IDs em fonte/ids_voz.tsv)",
+  "pasta_clipes": "Youtube/Madrid (11dlBPVbjT7waO7pdGip7jQNzyCpT2MJ-): IDs em fonte/ids_clipes.tsv"
+ },
+ "audio": {
+  "limpeza": "scripts/limpar_voz.py 30 2 0.5: desreverberação WPE (30 taps, atraso 2, STFT 1024/256, 3 iterações) + redução de ruído estacionária a 50% (noisereduce). Medido: cauda do eco 30-150 ms depois da fala de 17,8 para 20,9 dB abaixo da voz; queda em 100 ms de 14,0 para 16,9 dB; piso de -57,5 para -62,1 dBFS; espectro da fala com variação de no máximo 2,8 dB por banda (sai o grave embolado do eco). Mais forte que isso (atraso 1) começa a mexer no timbre: ficou de fora para não robotizar.",
+  "decupagem": "scripts/decupar.py: corta todo silêncio dentro e entre takes; folga de 35 ms antes e 45 ms depois da voz; cruzamento de 8 ms. Nunca acelera."
+ },
+ "falas": [
+  {"id": "f01", "take": "voz01", "texto": "Provei o melhor hambúrguer do mundo em Madrid e esse é o meu veredito."},
+  {"id": "f02", "take": "voz02", "texto": "A hamburgueria The Hundred, que fica em Madrid, tem um hambúrguer que foi eleito o melhor do mundo por 3 anos consecutivos.",
+   "pron": {"The": "de", "Hundred,": "rander", "3": "três"},
+   "nota": "O Whisper escreve 'The 100' e o wav2vec2 ouve 'dehander': é 'The Hundred'."},
+  {"id": "f03", "take": "voz03", "texto": "Primeiro ponto para você já chegar sabendo é a entrada. As pessoas chegam com o horário marcado, mas nós chegamos às 19:40 sem reserva e conseguimos o horário para as 21h.",
+   "pron": {"19:40": "sete e quarenta", "21h.": "nove horas"},
+   "nota": "Conferir no ouvido: o Whisper ouve 'As pessoas chegam com o horário marcado'; o wav2vec2 ouve 'as pessoas tinham um horário marcado'. Ficou o do Whisper."},
+  {"id": "f04", "take": "voz04", "texto": "Depois sentamos já pedindo essa batata frita aí com pulled pork, que só ela já pagava a ida do restaurante.",
+   "pron": {"pulled": "pul", "pork,": "pórc"}},
+  {"id": "f05", "take": "voz05", "texto": "E aí veio o carro-chefe: eu pedi o Singular, eleito o melhor do mundo, e Marina pediu Johnny Drama.",
+   "pron": {"carro-chefe:": "cargochefe", "Singular,": "singular", "Johnny": "djoni", "Drama.": "drama"},
+   "nota": "Os dois modelos ouvem 'cargo-chefe'; a legenda escreve a expressão certa, 'carro-chefe'. Conferir no ouvido."},
+  {"id": "f06", "take": "voz06", "texto": "A carne é maturada por uns 60 dias, a famosa dry aged.",
+   "pron": {"60": "sessenta", "dry": "drai", "aged.": "eidjd"}},
+  {"id": "f07", "take": "voz07", "texto": "E de fato o hambúrguer é muito bom, só que, como tudo na vida, a expectativa pesa."},
+  {"id": "f08", "take": "voz08", "texto": "Por ser o melhor burger do mundo, a gente esperava mais. E pro nosso gosto, em Salvador a gente já comeu melhores.",
+   "pron": {"burger": "burguer"}},
+  {"id": "f09", "take": "voz09", "texto": "Na minha opinião, a batata surpreendeu mais do que o hambúrguer, e ela é pedido obrigatório lá."},
+  {"id": "f10", "take": "voz10", "texto": "No final, nós gastamos 36,50 na batata, nos dois hambúrgueres e em duas cocas.",
+   "pron": {"36,50": "trinta e seis e cinquenta"},
+   "nota": "O Whisper e o wav2vec2 escrevem 'restamos'; pelo sentido é 'gastamos'. Conferir no ouvido."},
+  {"id": "f11", "take": "voz11", "texto": "Agora me diz aí: se você já provou esse hambúrguer, o que você achou?"}
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "nota": "Cenas ancoradas nas palavras ('fala:palavra', '#n' = n-ésima ocorrência, ± segundos). Cada cena vai até o início da seguinte. 'video': plano do acervo (fonte com extensão, entrada em s, foco x/y do recorte 9:16 de 0 a 1, zoom). 'orient': 'auto' = como o arquivo diz; 'bruto' = ignora a rotação gravada no arquivo (o iPhone marcou retrato, mas o celular estava deitado: lido assim fica em pé); 'bruto180' = idem, girado 180°. 'comida': plano só da comida, sem pessoas. Versão A (pedido do Diego, 07/12/2026): tudo recortado em 9:16 do vídeo horizontal. Versão B: os planos de comida entram inteiros, na horizontal 'em pé' (girados 90° no sentido horário: quem assiste vira o celular para a esquerda e vê a imagem certa), o resto recortado em 9:16. Imagens sem tratamento de cor: só a conversão técnica HLG → SDR, o enquadramento e a estabilização (CLAUDE.md, 12).",
+ "gancho": {
+  "topo": 250,
+  "fim": "f02:A-0.06",
+  "linhas": [
+   {"texto": "PROVEI O MELHOR", "tam": 128, "em": "0"},
+   {"texto": "HAMBÚRGUER", "tam": 168, "em": "f01:hambúrguer-0.04"},
+   {"texto": "DO MUNDO", "tam": 168, "em": "f01:do-0.04"},
+   {"texto": "EM MADRID", "tam": 128, "em": "f01:em-0.04"},
+   {"texto": "E ESSE É O MEU", "tam": 128, "em": "f01:e-0.04"},
+   {"texto": "VEREDITO.", "tam": 200, "em": "f01:veredito.-0.04", "cor": "ambar"}
+  ],
+  "nota": "Como o gancho da Grand-Place e o da Disney: letras garrafais em Anton, x 72, cada linha entra quando é dita; a palavra do veredito em âmbar (pedido do Diego: 'com uma palavra, com o amarelado')."
+ },
+ "cenas": [
+  {"id": "gancho_johnny", "ini": "0", "comida": true, "video": {"fonte": "IMG_3978.MOV", "in": 0.2, "orient": "auto", "foco": [0.53, 0.5]}, "kb": [1.0, 1.05], "nota": "o hambúrguer mais vistoso da mesa (o Johnny Drama, com o cheddar escorrendo), para o gancho"},
+  {"id": "salao_hundred", "ini": "f02:A-0.06", "video": {"fonte": "IMG_3958.MOV", "in": 1.2, "orient": "auto", "foco": [0.42, 0.5]}, "kb": [1.0, 1.04], "nota": "'A hamburgueria The Hundred': o salão do restaurante (a câmera passa da porta para o salão). Não há imagem da fachada no acervo"},
+  {"id": "praca_madrid", "ini": "f02:que-0.06", "video": {"fonte": "IMG_3960.MOV", "in": 1.0, "orient": "auto", "foco": [0.45, 0.5]}, "kb": [1.0, 1.04], "nota": "'que fica em Madrid': a praça Pedro Zerolo, em frente ao restaurante, na chuva"},
+  {"id": "noticia_singular", "ini": "f02:tem-0.06", "comida": true, "video": {"fonte": "IMG_3975.MOV", "in": 0.3, "orient": "auto", "foco": [0.45, 0.5], "zoom_em_pe": 1.08}, "kb": [1.0, 1.03], "nota": "'tem um hambúrguer que foi eleito...': o Singular chegando; a notícia entra por cima na palavra 'eleito'"},
+  {"id": "chegada_praca", "ini": "f03:Primeiro-0.06", "video": {"fonte": "961C4420.mp4", "in": 0.5, "orient": "auto", "foco": [0.5, 0.5]}, "kb": [1.0, 1.04], "nota": "'chegar sabendo... a entrada': gente chegando na praça à noite (vídeo vertical)"},
+  {"id": "salao_cheio", "ini": "f03:As-0.06", "video": {"fonte": "IMG_3958.MOV", "in": 3.9, "orient": "auto", "foco": [0.22, 0.5]}, "kb": [1.0, 1.04], "nota": "'As pessoas chegam com o horário marcado': o salão lotado, no lado das mesas (sem destacar desconhecidos)"},
+  {"id": "porta_chuva", "ini": "f03:mas-0.06", "video": {"fonte": "IMG_3959.MOV", "in": 12.0, "orient": "bruto", "foco": [0.55, 0.5]}, "kb": [1.0, 1.04], "nota": "'nós chegamos às 7h40 sem reserva' (na tela: 19:40, pedido do Diego, 07/12/2026): os dois chegando de guarda-chuva (19h41); trecho com menos tremor do plano"},
+  {"id": "mesa_9h", "ini": "f03:e-0.06", "video": {"fonte": "IMG_3971.MOV", "in": 12.0, "orient": "bruto180", "foco": [0.25, 0.5]}, "kb": [1.0, 1.04], "nota": "'conseguimos o horário para as 9h' (na tela: 21h): os dois já dentro (21h06)"},
+  {"id": "batata_chega", "ini": "f04:Depois-0.06", "comida": true, "video": {"fonte": "IMG_3972.MOV", "in": 0.2, "orient": "bruto", "foco": [0.5, 0.5]}, "kb": [1.0, 1.05], "nota": "'essa batata frita aí com pulled pork': a batata vista de cima"},
+  {"id": "batata_mao", "ini": "f04:que-0.06", "comida": true, "video": {"fonte": "IMG_3973.MOV", "in": 2.3, "orient": "bruto", "foco": [0.5, 0.5]}, "kb": [1.0, 1.04], "nota": "'só ela já pagava a ida do restaurante': a mão pegando a batata"},
+  {"id": "singular", "ini": "f05:E-0.06", "comida": true, "video": {"fonte": "IMG_3977.MOV", "in": 0.3, "orient": "auto", "foco": [0.41, 0.5]}, "kb": [1.0, 1.05], "nota": "'veio o carro-chefe: eu pedi o Singular': o Singular (cheddar e bacon, o premiado); o nome entra na palavra"},
+  {"id": "johnny_drama", "ini": "f05:e#2-0.06", "comida": true, "video": {"fonte": "IMG_3978.MOV", "in": 3.0, "orient": "auto", "foco": [0.53, 0.5]}, "kb": [1.0, 1.03], "nota": "'e Marina pediu Johnny Drama': o Johnny Drama (alface iceberg, picles, cheddar); o nome entra na palavra"},
+  {"id": "carne_60_dias", "ini": "f06:A-0.06", "comida": true, "video": {"fonte": "IMG_3975.MOV", "in": 3.2, "orient": "auto", "foco": [0.47, 0.55], "zoom_em_pe": 1.08}, "kb": [1.0, 1.06], "nota": "'A carne é maturada por uns 60 dias, a famosa dry aged': a câmera chega perto da carne do Singular; '60 DIAS' e 'DRY AGED' entram nas palavras"},
+  {"id": "diego_morde", "ini": "f07:E-0.06", "video": {"fonte": "IMG_3985.MOV", "in": 2.3, "orient": "auto", "foco": [0.38, 0.5]}, "kb": [1.0, 1.04], "nota": "'o hambúrguer é muito bom': o Diego mordendo"},
+  {"id": "diego_pensa", "ini": "f07:só-0.06", "video": {"fonte": "IMG_3984.MOV", "in": 9.0, "orient": "auto", "foco": [0.55, 0.5]}, "kb": [1.0, 1.04], "nota": "'como tudo na vida, a expectativa pesa': o Diego olhando para o hambúrguer"},
+  {"id": "marina_prova", "ini": "f08:Por-0.06", "video": {"fonte": "IMG_3983.MOV", "in": 9.0, "orient": "auto", "foco": [0.38, 0.5]}, "kb": [1.0, 1.04], "nota": "'a gente esperava mais': a Marina mastigando, pensativa"},
+  {"id": "salvador", "ini": "f08:em-0.06", "entrada": "chicote", "imagem": {"arquivo": "salvador.jpg", "de": [0.30, 0.5], "para": [0.42, 0.5]}, "nota": "'em Salvador': o Farol da Barra (Fotos Gov/Ba, Flickr, CC BY 2.0, Wikimedia Commons 'Salvador BA (cropped) 2.jpg'); crédito na legenda do post (FORMATOS_REELS.md, 6). Panorâmica lenta da esquerda para a direita. Chicote: troca de lugar (Madrid → Salvador)"},
+  {"id": "diego_opiniao", "ini": "f09:Na-0.06", "video": {"fonte": "IMG_3984.MOV", "in": 1.5, "orient": "auto", "foco": [0.70, 0.5]}, "kb": [1.0, 1.04], "nota": "'Na minha opinião': o Diego olhando para a câmera"},
+  {"id": "batata_surpreendeu", "ini": "f09:a-0.06", "comida": true, "video": {"fonte": "IMG_3973.MOV", "in": 0.2, "orient": "bruto", "foco": [0.5, 0.5]}, "kb": [1.0, 1.05], "nota": "'a batata surpreendeu mais do que o hambúrguer': a batata"},
+  {"id": "batata_obrigatoria", "ini": "f09:e-0.06", "comida": true, "video": {"fonte": "IMG_3972.MOV", "in": 1.8, "orient": "bruto", "foco": [0.5, 0.5]}, "kb": [1.04, 1.10], "nota": "'pedido obrigatório lá': volta à batata (o acervo só tem 7,6 s dela; este trecho é outro pedaço do plano da cena 'batata_chega', mais perto); 'PEDIDO OBRIGATÓRIO' entra na palavra"},
+  {"id": "mesa_final", "ini": "f10:No-0.06", "video": {"fonte": "IMG_3981.MOV", "in": 5.0, "orient": "auto", "foco": [0.35, 0.5]}, "kb": [1.0, 1.03], "nota": "'No final, nós gastamos': a Marina na mesa com o hambúrguer"},
+  {"id": "conta", "ini": "f10:36,50-0.04", "grafismo": "conta", "nota": "animação da conta em fundo escuro (FORMATOS_REELS.md, 5: número em tela cheia no instante da palavra): € 36,50 conta até o valor, ≈ R$ 221,64 entra logo depois (pedido do Diego: 'coloque o preço em euro e em real'; câmbio de referência do BCE de 20/03/2026, € 1 = R$ 6,0724, sem IOF), e os itens entram quando são ditos"},
+  {"id": "cta_prova", "ini": "f11:Agora-0.06", "video": {"fonte": "IMG_3983.MOV", "in": 0.6, "orient": "auto", "foco": [0.62, 0.5]}, "kb": [1.0, 1.04], "nota": "'se você já provou esse hambúrguer, o que você achou?': a Marina mordendo o hambúrguer. Antes era o Diego olhando para a câmera (IMG_3985), mas a placa do DS, na posição fixa (y ≈ 590–772), cobria os olhos dele; aqui o rosto fica abaixo da placa. Placa do DS: único elemento do DS no Reel"}
+ ],
+ "transicoes": {"chicote": 0.24},
+ "rotulos": [
+  {"texto": "19:40", "em": "f03:19:40-0.03", "ate": "f03:e-0.06", "tam": 220, "y": 360},
+  {"texto": "21H", "em": "f03:21h.-0.03", "ate": "f04:Depois-0.06", "tam": 260, "y": 340},
+  {"texto": "SINGULAR", "em": "f05:Singular,-0.03", "ate": "f05:e#2-0.06", "tam": 190, "y": 340},
+  {"texto": "JOHNNY DRAMA", "em": "f05:Johnny-0.03", "ate": "f06:A-0.06", "tam": 140, "y": 360},
+  {"texto": "60 DIAS", "em": "f06:60-0.03", "ate": "f07:E-0.06", "tam": 220, "y": 300},
+  {"texto": "DRY AGED", "em": "f06:dry-0.03", "ate": "f07:E-0.06", "tam": 150, "y": 540},
+  {"texto": "PEDIDO", "em": "f09:pedido-0.03", "ate": "f10:No-0.06", "tam": 170, "y": 320},
+  {"texto": "OBRIGATÓRIO", "em": "f09:obrigatório-0.03", "ate": "f10:No-0.06", "tam": 150, "y": 510}
+ ],
+ "noticia": {
+  "em": "f02:eleito-0.10",
+  "ate": "f03:Primeiro-0.06",
+  "veiculo": "Madrid Secreto",
+  "data": "30/04/2026",
+  "titulo": "Una hamburguesería española que está en Madrid hace historia: elegida la mejor del mundo por tercer año consecutivo",
+  "destaque": "elegida la mejor del mundo por tercer año consecutivo",
+  "marcar_em": "f02:3-0.05",
+  "fonte": "https://madridsecreto.co/hamburgueseria-espanola-esta-en-madrid-hace-historia-elegida-mejor-mundo-tercer-ano-consecutivo/ (og:title, publicado em 30/04/2026). O ranking é o The World's Best Burgers (Burgerdudes), 1º lugar em 2024, 2025 e 2026",
+  "nota": "Pedido do Diego: 'coloque uma notícia para evidenciar isso na tela'. Cartão com o título real entre aspas, o veículo e a data, sem imitar a identidade visual do site; o trecho do título que prova o que ele diz fica marcado em âmbar quando ele fala '3 anos consecutivos'."
+ },
+ "conta": {
+  "euro": "€ 36,50",
+  "real": "≈ R$ 221,64",
+  "real_em": "+0.45",
+  "itens": [
+   {"texto": "BATATA", "em": "f10:batata,-0.03"},
+   {"texto": "2 HAMBÚRGUERES", "em": "f10:dois-0.03"},
+   {"texto": "2 COCAS", "em": "f10:duas-0.03"}
+  ]
+ },
+ "cta": {"ini": "f11:Agora-0.06", "entrada": "f11:se-0.10", "rotulo": "COMENTA AQUI", "destino": "@PRIMEIRODIAEM"},
+ "sons": [
+  {"som": "keen", "em": "f02:A-0.06", "alinhar": "pico", "rel_db": -6, "nota": "fim do gancho (regra do Diego de 01/11/2026): pico no corte"},
+  {"som": "PDX_obturador", "em": "f02:eleito-0.10", "rel_db": -8, "nota": "a notícia entra (print, captura)"},
+  {"som": "PDX_swish", "em": "f08:em-0.18", "alinhar": "pico", "rel_db": -6, "nota": "chicote Madrid → Salvador"},
+  {"som": "PDX_impacto", "em": "f10:36,50-0.04", "rel_db": -4, "nota": "a conta em tela cheia"}
+ ]
+}
