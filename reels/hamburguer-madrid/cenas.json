@@ -110,7 +110,8 @@
     "foco": [
      0.5,
      0.5
-    ]
+    ],
+    "zoom": 1.14
    },
    "kb": [
     1.0,
@@ -291,13 +292,13 @@
      0.38,
      0.5
     ],
-    "zoom": 1.0
+    "zoom": 1.08
    },
    "kb": [
     1.0,
     1.0
    ],
-   "nota": "'E de fato o hambúrguer é muito bom': o Diego mordendo (Diego, 07/12/2026: quer uma imagem dele comendo). Quadro inteiro na altura, sem aproximação"
+   "nota": "'E de fato o hambúrguer é muito bom': o Diego mordendo (Diego, 07/12/2026: quer uma imagem dele comendo). Quadro quase inteiro na altura (margem de 1,08 só para estabilizar), sem aproximação"
   },
   {
    "id": "expectativa",

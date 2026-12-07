@@ -34,7 +34,7 @@ O Diego regravou dois takes em 07/12/2026, com a mesma frase. Os arquivos estão
 
 O Diego pediu uma imagem dele comendo, escolhida melhor que na REV1. Na REV1 havia rostos demais; na montagem seguinte, nenhum.
 
-- **"E de fato o hambúrguer é muito bom":** o Diego mordendo (IMG_3985, 2,3 s), com o quadro inteiro na altura e sem aproximação.
+- **"E de fato o hambúrguer é muito bom":** o Diego mordendo (IMG_3985, 2,3 s), quase com o quadro inteiro na altura e sem aproximação. A margem de 1,08 serve só para estabilizar: com o quadro inteiro sobravam 35 px de tremor, e agora não sobra nada.
 - **"a gente esperava mais":** a Marina provando, sem aproximação (como antes).
 - **Fora isso:** nenhum rosto em close.
 
@@ -46,7 +46,12 @@ O Diego pediu "uma foto da hamburgueria como imagem de fundo, com opacidade" na 
 - **Solução:** entrou o salão da Hundred gravado por eles: um quadro do IMG_3958 aos 4,9 s, no lado das mesas e das luminárias, com 35% de opacidade sobre o fundo escuro do formato. Não há crédito a dar, porque a imagem é do acervo.
 - **Exceção registrada:** é a única imagem com opacidade (escurecida) no Reel, por pedido do Diego, e só nas animações. A regra "imagens sem tratamento" (CLAUDE.md, 12) continua valendo para as cenas.
 
-### 5. Som
+### 5. Estabilização
+
+- A chegada na praça (961C4420, vídeo vertical) ganhou margem de 1,14. O tremor que sobra caiu de 40 px para 11 px da fonte.
+- O tremor que sobra é 0 px nos outros planos, exceto o close da carne (14 px) e a Marina (7 px).
+
+## 6. Som
 
 Igual à última montagem da REV1: sem `keen` (pedido do Diego); `PDX_obturador` na notícia, `PDX_swish` no chicote para Salvador, `PDX_impacto` quando o valor para em € 36,50 e o `clack` do DS na placa do CTA.
 
