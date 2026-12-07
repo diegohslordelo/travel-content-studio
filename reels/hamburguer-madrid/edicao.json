@@ -12,7 +12,7 @@
   "decupagem": "scripts/decupar.py: corta todo silêncio dentro e entre takes; folga de 35 ms antes e 45 ms depois da voz; cruzamento de 8 ms. Nunca acelera."
  },
  "falas": [
-  {"id": "f01", "take": "voz01", "texto": "Provei o melhor hambúrguer do mundo em Madrid e esse é o meu veredito."},
+  {"id": "f01", "take": "voz12", "nota": "regravado em 07/12/2026 (Drive: Praça Ernesto Lebram.m4a), substitui o voz01", "texto": "Provei o melhor hambúrguer do mundo em Madrid e esse é o meu veredito."},
   {"id": "f02", "take": "voz02", "texto": "A hamburgueria The Hundred, que fica em Madrid, tem um hambúrguer que foi eleito o melhor do mundo por 3 anos consecutivos.",
    "pron": {"The": "de", "Hundred,": "rander", "3": "três"},
    "nota": "O Whisper escreve 'The 100' e o wav2vec2 ouve 'dehander': é 'The Hundred'."},
@@ -21,9 +21,9 @@
    "nota": "Conferir no ouvido: o Whisper ouve 'As pessoas chegam com o horário marcado'; o wav2vec2 ouve 'as pessoas tinham um horário marcado'. Ficou o do Whisper."},
   {"id": "f04", "take": "voz04", "texto": "Depois sentamos já pedindo essa batata frita aí com pulled pork, que só ela já pagava a ida do restaurante.",
    "pron": {"pulled": "pul", "pork,": "pórc"}},
-  {"id": "f05", "take": "voz05", "texto": "E aí veio o carro-chefe: eu pedi o Singular, eleito o melhor do mundo, e Marina pediu Johnny Drama.",
-   "pron": {"carro-chefe:": "cargochefe", "Singular,": "singular", "Johnny": "djoni", "Drama.": "drama"},
-   "nota": "Os dois modelos ouvem 'cargo-chefe'; a legenda escreve a expressão certa, 'carro-chefe'. Conferir no ouvido."},
+  {"id": "f05", "take": "voz13", "texto": "E aí veio o carro-chefe: eu pedi o Singular, que foi eleito o melhor do mundo, e Marina pediu o Johnny Drama.",
+   "pron": {"carro-chefe:": "carro chefe", "Singular,": "singular", "Johnny": "djoni", "Drama.": "drama"},
+   "nota": "Regravado em 07/12/2026 (Drive: Praça Ernesto Lebram 2.m4a), substitui o voz05; o texto mudou um pouco ('que foi eleito', 'o Johnny Drama'). O Whisper ouviu 'carro-chefe'."},
   {"id": "f06", "take": "voz06", "texto": "A carne é maturada por uns 60 dias, a famosa dry aged.",
    "pron": {"60": "sessenta", "dry": "drai", "aged.": "eidjd"}},
   {"id": "f07", "take": "voz07", "texto": "E de fato o hambúrguer é muito bom, só que, como tudo na vida, a expectativa pesa."},

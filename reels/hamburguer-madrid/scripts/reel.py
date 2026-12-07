@@ -12,6 +12,7 @@ Rode de dentro de reels/hamburguer-madrid/:
     python3 scripts/alinhar.py               # alinhamento forçado palavra a palavra por take
     python3 scripts/decupar.py               # voz decupada → public/voz.wav, _tmp/palavras.json (tempo do Reel)
     VERSAO=A python3 scripts/reel.py tudo    # props, broll, sons, render, master, capa, quadros, conferir
+    REV=rev2 VERSAO=M python3 scripts/reel.py tudo   # REV2: versão mesclada (batata e Johnny Drama "em pé", o resto vertical)
     VERSAO=B python3 scripts/reel.py tudo
 A revisão de saída é a da variável REV (padrão rev1).
 """
@@ -24,9 +25,9 @@ os.chdir(AQUI)
 REV = os.environ.get("REV", "rev1")
 NOME = "hamburguer-madrid"
 VERSAO = os.environ.get("VERSAO", "A").upper()
-assert VERSAO in ("A", "B"), "VERSAO tem de ser A ou B"
+assert VERSAO in ("A", "B", "M"), "VERSAO tem de ser A, B ou M (mesclada, REV2)"
 PROPS = f"_tmp/props_{VERSAO}.json"
-SAIDA = f"{REV}/reel_{NOME}_{REV}_{VERSAO}"
+SAIDA = f"{REV}/reel_{NOME}_{REV}" if VERSAO == "M" else f"{REV}/reel_{NOME}_{REV}_{VERSAO}"
 REMOTION = os.path.normpath(os.path.join(AQUI, "..", "..", "design-system", "remotion"))
 PUBLIC = os.path.join(AQUI, "public")
 SONS_DIR = os.path.normpath(os.path.join(AQUI, "..", "..", "design-system", "sons", "externos"))
@@ -237,10 +238,16 @@ def props():
     real_em = A(cc["real_em"]) if ":" in cc["real_em"] else ini_conta + float(cc["real_em"])
     conta = {"ini": round(ini_conta, 3), "valor_em": round(valor_em, 3), "euro": num(cc["euro"]), "real": num(cc["real"]), "real_em": round(real_em, 3),
              "itens": [{"texto": it["texto"], "em": round(A(it["em"]), 3)} for it in cc["itens"]]}
+    fa = c.get("fundo_animacoes")
+    fundo_anim = None
+    if fa:
+        quadro({"id": "fundo_animacoes", "quadro": fa["quadro"]}, os.path.join(PUBLIC, "fundo_animacoes.png"))
+        fw, fh = Image.open(os.path.join(PUBLIC, "fundo_animacoes.png")).size
+        fundo_anim = {"src": "fundo_animacoes.png", "w": fw, "h": fh, "foco": fa["foco"], "opacidade": fa["opacidade"]}
     hz = c.get("horario")
     horario = {"de": hz["de"], "para": hz["para"], "troca": round(A(hz["troca"]), 3)} if hz else None
     p = {
-        "versao": VERSAO, "fps": FPS, "horario": horario, "largura": 1080, "altura": 1920, "quadros": quadros, "cenas": cenas, "transDur": c["transicoes"],
+        "versao": VERSAO, "fps": FPS, "horario": horario, "fundoAnim": fundo_anim, "largura": 1080, "altura": 1920, "quadros": quadros, "cenas": cenas, "transDur": c["transicoes"],
         "gancho": {"topo": g["topo"], "fim": round(fim_gancho, 3),
                    "linhas": [{"texto": l["texto"], "tam": l["tam"], "em": round(A(l["em"]), 3), "cor": AMBAR if l.get("cor") == "ambar" else None} for l in g["linhas"]]},
         "legendas": legendas(pal, fim_gancho), "legendaY": 1320, "rotulos": rot, "noticia": noticia, "conta": conta,
@@ -268,7 +275,7 @@ def quadro(s, saida):
 
 def girar(s):
     """Versão B: plano só de comida entra inteiro, na horizontal "em pé" (girado 90° no sentido horário)."""
-    return VERSAO == "B" and bool(s.get("comida"))
+    return (VERSAO == "B" and bool(s.get("comida"))) or (VERSAO == "M" and bool(s.get("em_pe")))
 
 
 def arquivo_broll(s):
@@ -499,7 +506,7 @@ def master():
 def capa():
     p = ler(PROPS)
     q = int(p["gancho"]["fim"] * FPS) - 3  # todas as linhas do gancho já na tela
-    cmd = ["npx", "remotion", "still", "src/index.ts", "ReelHamburguer", os.path.join(AQUI, REV, f"capa_{NOME}_{REV}_{VERSAO}.jpg"), f"--frame={q}",
+    cmd = ["npx", "remotion", "still", "src/index.ts", "ReelHamburguer", os.path.join(AQUI, REV, (f"capa_{NOME}_{REV}.jpg" if VERSAO == "M" else f"capa_{NOME}_{REV}_{VERSAO}.jpg")), f"--frame={q}",
            f"--props={os.path.join(AQUI, PROPS)}", f"--public-dir={PUBLIC}", "--image-format=jpeg", "--jpeg-quality=92", "--log=warn"]
     if CHROME:
         cmd.append(f"--browser-executable={CHROME}")
@@ -509,7 +516,7 @@ def capa():
 def quadros():
     p = ler(PROPS)
     vid = f"{SAIDA}.mp4"
-    d = f"{REV}/qa_frames_{VERSAO}"
+    d = f"{REV}/qa_frames" if VERSAO == "M" else f"{REV}/qa_frames_{VERSAO}"
     os.makedirs(d, exist_ok=True)
     tmp = f"_tmp/qa_{VERSAO}"; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
     for i, c in enumerate(p["cenas"]):

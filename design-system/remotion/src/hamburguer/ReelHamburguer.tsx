@@ -29,6 +29,7 @@ type Cena = {
 };
 type Rotulo = { texto: string; tam: number; y: number; cor?: string | null; em: number; ate: number };
 type Noticia = { em: number; ate: number; veiculo: string; data: string; titulo: string; destaque: string; marcar: number };
+type FundoAnim = { src: string; w: number; h: number; foco: [number, number]; opacidade: number };
 type Horario = { de: string; para: string; troca: number };
 type Conta = { ini: number; valor_em: number; euro: number; real: number; real_em: number; itens: { texto: string; em: number }[] };
 export type PropsHamburguer = {
@@ -46,6 +47,7 @@ export type PropsHamburguer = {
   noticia: Noticia | null;
   conta: Conta | null;
   horario: Horario | null;
+  fundoAnim: FundoAnim | null;
   cta: { ini: number; rotulo: string; destino: string; entrada: number };
   mix: { voz_lufs: number; clack_db_rel: number };
   sfx: boolean;
@@ -66,6 +68,7 @@ export const propsVaziasHamburguer: PropsHamburguer = {
   noticia: null,
   conta: null,
   horario: null,
+  fundoAnim: null,
   cta: { ini: 0, rotulo: "", destino: "", entrada: 200 },
   mix: { voz_lufs: -14, clack_db_rel: -6 },
   sfx: false,
@@ -88,6 +91,26 @@ const movimento = (p: number, entrando: boolean, w: number) => {
   return { x: entrando ? (1 - k) * w : -k * w, desfoque };
 };
 
+/** Fundo das animações: o fundo escuro do formato com a foto do salão da Hundred por cima, em opacidade (pedido do Diego, 07/12/2026). */
+const Fundo: React.FC<{ p: PropsHamburguer; children?: React.ReactNode }> = ({ p, children }) => {
+  const f = p.fundoAnim;
+  let img = null;
+  if (f) {
+    const esc = Math.max(p.largura / f.w, p.altura / f.h);
+    const W = f.w * esc;
+    const H = f.h * esc;
+    const x = Math.min(0, Math.max(p.largura - W, p.largura / 2 - f.foco[0] * W));
+    const y = Math.min(0, Math.max(p.altura - H, p.altura / 2 - f.foco[1] * H));
+    img = <Img src={staticFile(f.src)} style={{ position: "absolute", left: x, top: y, width: W, height: H, opacity: f.opacidade }} />;
+  }
+  return (
+    <AbsoluteFill style={{ background: COR.fundo }}>
+      {img}
+      {children}
+    </AbsoluteFill>
+  );
+};
+
 const fmt = (v: number) => v.toFixed(2).replace(".", ",");
 
 /** A conta em tela cheia (FORMATOS_REELS.md, 5: número grande no instante da palavra): € conta até o valor, o real entra logo depois, os itens quando são ditos. */
@@ -99,7 +122,7 @@ const ContaTela: React.FC<{ p: PropsHamburguer; t: number }> = ({ p, t }) => {
   const v = c.euro * ease((tAbs - (c.valor_em - sobe)) / sobe);
   const eR = ease((tAbs - c.real_em) / 0.18);
   return (
-    <AbsoluteFill style={{ background: COR.fundo, alignItems: "center" }}>
+    <Fundo p={p}>
       <div style={{ position: "absolute", top: 400, left: 0, right: 0, textAlign: "center", font: `400 300px ${TITULO}`, lineHeight: 1, color: COR.ambar, scale: String(0.9 + 0.1 * ease(t / 0.2)) }}>
         € {fmt(v)}
       </div>
@@ -123,7 +146,7 @@ const ContaTela: React.FC<{ p: PropsHamburguer; t: number }> = ({ p, t }) => {
           </div>
         );
       })}
-    </AbsoluteFill>
+    </Fundo>
   );
 };
 
@@ -135,7 +158,7 @@ const HorarioTela: React.FC<{ p: PropsHamburguer; c: Cena; t: number }> = ({ p, 
   const risco = ease((tAbs - h.troca) / 0.16);
   const e21 = ease((tAbs - h.troca - 0.08) / 0.2);
   return (
-    <AbsoluteFill style={{ background: COR.fundo }}>
+    <Fundo p={p}>
       <div style={{ position: "absolute", left: 0, right: 0, top: 700 - 300 * k, textAlign: "center" }}>
         <span style={{ position: "relative", display: "inline-block", font: `400 ${300 - 150 * k}px ${TITULO}`, lineHeight: 1, color: COR.traco, opacity: 1 - 0.45 * k }}>
           {h.de}
@@ -145,7 +168,7 @@ const HorarioTela: React.FC<{ p: PropsHamburguer; c: Cena; t: number }> = ({ p, 
       <div style={{ position: "absolute", left: 0, right: 0, top: 640, textAlign: "center", font: `400 380px ${TITULO}`, lineHeight: 1, color: COR.ambar, opacity: e21, scale: String(1.15 - 0.15 * e21) }}>
         {h.para}
       </div>
-    </AbsoluteFill>
+    </Fundo>
   );
 };
 
@@ -153,7 +176,7 @@ const CenaConteudo: React.FC<{ p: PropsHamburguer; c: Cena; t: number; dur: numb
   const z = lerp(t, 0, dur, c.kb[0], c.kb[1], clamp01);
   if (c.tipo === "conta") return <ContaTela p={p} t={t} />;
   if (c.tipo === "horario") return <HorarioTela p={p} c={c} t={t} />;
-  if (c.tipo === "fundo") return <AbsoluteFill style={{ background: COR.fundo }} />;
+  if (c.tipo === "fundo") return <Fundo p={p} />;
   if (c.tipo === "imagem" && c.pan) {
     const W = (c.pan.w * p.altura) / c.pan.h;
     const fx = lerp(t, 0, dur, c.pan.de[0], c.pan.para[0], clamp01);

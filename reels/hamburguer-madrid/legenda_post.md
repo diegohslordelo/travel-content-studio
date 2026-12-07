@@ -1,6 +1,6 @@
 # Legenda do post · Reel do hambúrguer (Hundred Burgers, Madrid)
 
-Vale para as duas versões (A e B). Copie o bloco abaixo.
+Vale para a REV2 (versão mesclada) e para as versões A e B da REV1. Copie o bloco abaixo.
 
 ```
 Provei o “melhor hambúrguer do mundo” em Madrid. Valeu? 🍔

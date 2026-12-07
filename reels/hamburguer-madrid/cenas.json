@@ -177,7 +177,8 @@
     1.0,
     1.05
    ],
-   "nota": "'essa batata frita aí com pulled pork': a batata vista de cima"
+   "nota": "'essa batata frita aí com pulled pork': a batata vista de cima",
+   "em_pe": true
   },
   {
    "id": "batata_mao",
@@ -196,7 +197,8 @@
     1.0,
     1.04
    ],
-   "nota": "'só ela já pagava a ida do restaurante': a mão pegando a batata"
+   "nota": "'só ela já pagava a ida do restaurante': a mão pegando a batata",
+   "em_pe": true
   },
   {
    "id": "singular",
@@ -235,7 +237,8 @@
     1.0,
     1.03
    ],
-   "nota": "'e Marina pediu Johnny Drama': o Johnny Drama (alface iceberg, picles, cheddar); o nome entra na palavra"
+   "nota": "'e Marina pediu o Johnny Drama': na REV2 entra inteiro, na horizontal 'em pé' (Diego, 07/12/2026: o recorte vertical ficava perto demais e não dá para afastar mais que o quadro inteiro na altura); o nome entra na palavra",
+   "em_pe": true
   },
   {
    "id": "carne_60_dias",
@@ -278,25 +281,23 @@
    "nota": "'por uns 60 dias, a famosa dry aged': câmara de maturação (foto da internet, ilustrativa, não é a da Hundred: Filipe Fortes, Flickr, CC BY-SA 2.0, Wikimedia Commons 'Dry-aging beef.jpg'); crédito na legenda do post. '60 DIAS' e 'DRY AGED' entram nas palavras"
   },
   {
-   "id": "muito_bom",
+   "id": "diego_morde",
    "ini": "f07:E-0.06",
-   "comida": true,
    "video": {
-    "fonte": "IMG_3978.MOV",
-    "in": 2.6,
+    "fonte": "IMG_3985.MOV",
+    "in": 2.3,
     "orient": "auto",
     "foco": [
-     0.5,
-     0.62
+     0.38,
+     0.5
     ],
-    "zoom": 1.35,
-    "zoom_em_pe": 1.25
+    "zoom": 1.0
    },
    "kb": [
     1.0,
-    1.04
+    1.0
    ],
-   "nota": "'E de fato o hambúrguer é muito bom': o cheddar escorrendo do Johnny Drama, de perto. Antes era o Diego mordendo (saiu)"
+   "nota": "'E de fato o hambúrguer é muito bom': o Diego mordendo (Diego, 07/12/2026: quer uma imagem dele comendo). Quadro inteiro na altura, sem aproximação"
   },
   {
    "id": "expectativa",
@@ -375,7 +376,8 @@
     1.0,
     1.05
    ],
-   "nota": "'Na minha opinião, a batata surpreendeu mais do que o hambúrguer': a batata (antes, 'Na minha opinião' era o rosto do Diego; saiu)"
+   "nota": "'Na minha opinião, a batata surpreendeu mais do que o hambúrguer': a batata (antes, 'Na minha opinião' era o rosto do Diego; saiu)",
+   "em_pe": true
   },
   {
    "id": "batata_obrigatoria",
@@ -391,10 +393,11 @@
     ]
    },
    "kb": [
-    1.04,
-    1.1
+    1.0,
+    1.05
    ],
-   "nota": "'pedido obrigatório lá': volta à batata (o acervo só tem 7,6 s dela; este trecho é outro pedaço do plano da cena 'batata_chega', mais perto); 'PEDIDO OBRIGATÓRIO' entra na palavra"
+   "nota": "'pedido obrigatório lá': volta à batata (o acervo só tem 7,6 s dela; este trecho é outro pedaço do plano da cena 'batata_chega', mais perto); 'PEDIDO OBRIGATÓRIO' entra na palavra",
+   "em_pe": true
   },
   {
    "id": "conta",
@@ -545,5 +548,19 @@
   "para": "21H",
   "troca": "f03:21h.-0.03"
  },
- "nota_som": "Sem o keen no fim do gancho neste Reel (Diego, 07/12/2026: 'n precisa do keen'). Exceção deste Reel; a regra geral (CLAUDE.md, 12) não muda."
+ "nota_som": "Sem o keen no fim do gancho neste Reel (Diego, 07/12/2026: 'n precisa do keen'). Exceção deste Reel; a regra geral (CLAUDE.md, 12) não muda.",
+ "nota_formatos": "REV2 (versão mesclada, Diego, 07/12/2026): 'em_pe': true = o plano entra inteiro, na horizontal 'em pé' (girado 90° no sentido horário); vale para a batata e o Johnny Drama. O Singular e o resto ficam recortados na vertical do vídeo horizontal.",
+ "fundo_animacoes": {
+  "quadro": {
+   "fonte": "IMG_3958.MOV",
+   "t": 4.9,
+   "orient": "auto"
+  },
+  "foco": [
+   0.22,
+   0.5
+  ],
+  "opacidade": 0.35,
+  "nota": "Fundo das animações (notícia, horário, conta): o salão da Hundred, quadro do IMG_3958 gravado por eles, com 35% de opacidade sobre o fundo escuro do formato (pedido do Diego, 07/12/2026). Não há foto livre da Hundred na internet (as de imprensa são © Hundred Burgers)."
+ }
 }
