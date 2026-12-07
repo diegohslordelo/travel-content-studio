@@ -205,11 +205,17 @@ def props():
         elif "imagem" in s:
             im = s["imagem"]
             os.makedirs(PUBLIC, exist_ok=True)
-            shutil.copy(f"fonte/internet/{im['arquivo']}", os.path.join(PUBLIC, im["arquivo"]))
-            w, h = Image.open(f"fonte/internet/{im['arquivo']}").size
-            e.update(tipo="imagem", src=im["arquivo"], pan={"de": im["de"], "para": im["para"], "w": w, "h": h}, kb=s.get("kb", [1.0, 1.0]))
+            if "quadro" in s:
+                # quadro parado de um plano do acervo (conversão técnica HLG → SDR, sem ajuste de cor)
+                nome = f"quadro_{s['id']}.png"
+                quadro(s, os.path.join(PUBLIC, nome))
+            else:
+                nome = im["arquivo"]
+                shutil.copy(f"fonte/internet/{nome}", os.path.join(PUBLIC, nome))
+            w, h = Image.open(os.path.join(PUBLIC, nome)).size
+            e.update(tipo="imagem", src=nome, pan={"de": im["de"], "para": im["para"], "w": w, "h": h}, kb=s.get("kb", [1.0, 1.0]))
         else:
-            e.update(tipo="conta", kb=[1.0, 1.0])
+            e.update(tipo=s["grafismo"], kb=[1.0, 1.0])
         pre = c["transicoes"][s["entrada"]] if "entrada" in s else 0.0
         e["pre_q"] = round(pre * FPS)
         if "entrada" in s:
@@ -227,10 +233,14 @@ def props():
     sc = next(s for s in c["cenas"] if s.get("grafismo") == "conta")
     ini_conta = A(sc["ini"])
     num = lambda x: float(re.sub(r"[^\d,]", "", x).replace(",", "."))
-    conta = {"ini": round(ini_conta, 3), "euro": num(cc["euro"]), "real": num(cc["real"]), "real_em": round(ini_conta + float(cc["real_em"]), 3),
+    valor_em = A(cc["valor_em"]) if "valor_em" in cc else ini_conta
+    real_em = A(cc["real_em"]) if ":" in cc["real_em"] else ini_conta + float(cc["real_em"])
+    conta = {"ini": round(ini_conta, 3), "valor_em": round(valor_em, 3), "euro": num(cc["euro"]), "real": num(cc["real"]), "real_em": round(real_em, 3),
              "itens": [{"texto": it["texto"], "em": round(A(it["em"]), 3)} for it in cc["itens"]]}
+    hz = c.get("horario")
+    horario = {"de": hz["de"], "para": hz["para"], "troca": round(A(hz["troca"]), 3)} if hz else None
     p = {
-        "versao": VERSAO, "fps": FPS, "largura": 1080, "altura": 1920, "quadros": quadros, "cenas": cenas, "transDur": c["transicoes"],
+        "versao": VERSAO, "fps": FPS, "horario": horario, "largura": 1080, "altura": 1920, "quadros": quadros, "cenas": cenas, "transDur": c["transicoes"],
         "gancho": {"topo": g["topo"], "fim": round(fim_gancho, 3),
                    "linhas": [{"texto": l["texto"], "tam": l["tam"], "em": round(A(l["em"]), 3), "cor": AMBAR if l.get("cor") == "ambar" else None} for l in g["linhas"]]},
         "legendas": legendas(pal, fim_gancho), "legendaY": 1320, "rotulos": rot, "noticia": noticia, "conta": conta,
@@ -249,6 +259,13 @@ def props():
 
 
 # ---------------------------------------------------------------- broll estabilizado
+def quadro(s, saida):
+    """Um quadro do plano (s['quadro'] = fonte, t, orient), orientado e convertido para SDR, em PNG."""
+    q = s["quadro"]
+    arq, pre, vf, w, h, fps_src, dur, hlg = geometria({"id": s["id"], "video": {"fonte": q["fonte"], "orient": q.get("orient", "auto")}})
+    sh(["ffmpeg", "-v", "error", "-y", *pre, "-ss", f"{q['t']:.3f}", "-i", arq, "-frames:v", "1", "-vf", ",".join(vf + ([TM] if hlg else []) + ["format=rgb24"]), saida])
+
+
 def girar(s):
     """Versão B: plano só de comida entra inteiro, na horizontal "em pé" (girado 90° no sentido horário)."""
     return VERSAO == "B" and bool(s.get("comida"))

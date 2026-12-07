@@ -15,7 +15,7 @@ Gosto é pessoal: é muito bom, mas a expectativa pesa. E você, já provou? Con
 
 *Câmbio de referência do Banco Central Europeu em 20/03/2026 (€ 1 = R$ 6,0724), sem IOF.
 O título de melhor do mundo é do ranking The World's Best Burgers (1º lugar em 2024, 2025 e 2026). Notícia: Madrid Secreto, 30/04/2026.
-Foto de Salvador: Fotos Gov/Ba, CC BY 2.0, via Wikimedia Commons.
+Fotos: Salvador, Fotos Gov/Ba (CC BY 2.0); câmara de maturação, Filipe Fortes (CC BY-SA 2.0, ilustrativa); via Wikimedia Commons.
 
 #madrid #hamburguer #melhorhamburguerdomundo #hundredburgers #madridcomida #ondecomeremmadrid #viagemeuropa #primeirodia
 ```

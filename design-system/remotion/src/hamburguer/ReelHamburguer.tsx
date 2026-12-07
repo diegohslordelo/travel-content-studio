@@ -21,7 +21,7 @@ type Cena = {
   ini_q: number;
   fim_q: number;
   pre_q: number; // quadros antes do corte (a transição de entrada começa antes)
-  tipo: "video" | "imagem" | "conta";
+  tipo: "video" | "imagem" | "conta" | "fundo" | "horario";
   src?: string;
   kb: [number, number];
   entrada?: Transicao;
@@ -29,7 +29,8 @@ type Cena = {
 };
 type Rotulo = { texto: string; tam: number; y: number; cor?: string | null; em: number; ate: number };
 type Noticia = { em: number; ate: number; veiculo: string; data: string; titulo: string; destaque: string; marcar: number };
-type Conta = { ini: number; euro: number; real: number; real_em: number; itens: { texto: string; em: number }[] };
+type Horario = { de: string; para: string; troca: number };
+type Conta = { ini: number; valor_em: number; euro: number; real: number; real_em: number; itens: { texto: string; em: number }[] };
 export type PropsHamburguer = {
   versao: string;
   fps: number;
@@ -44,6 +45,7 @@ export type PropsHamburguer = {
   rotulos: Rotulo[];
   noticia: Noticia | null;
   conta: Conta | null;
+  horario: Horario | null;
   cta: { ini: number; rotulo: string; destino: string; entrada: number };
   mix: { voz_lufs: number; clack_db_rel: number };
   sfx: boolean;
@@ -63,6 +65,7 @@ export const propsVaziasHamburguer: PropsHamburguer = {
   rotulos: [],
   noticia: null,
   conta: null,
+  horario: null,
   cta: { ini: 0, rotulo: "", destino: "", entrada: 200 },
   mix: { voz_lufs: -14, clack_db_rel: -6 },
   sfx: false,
@@ -91,7 +94,9 @@ const fmt = (v: number) => v.toFixed(2).replace(".", ",");
 const ContaTela: React.FC<{ p: PropsHamburguer; t: number }> = ({ p, t }) => {
   const c = p.conta!;
   const tAbs = c.ini + t;
-  const v = c.euro * ease(t / 0.5);
+  // o valor sobe desde o início da cena e para no valor exato quando ele é dito
+  const sobe = Math.max(0.5, c.valor_em - c.ini);
+  const v = c.euro * ease((tAbs - (c.valor_em - sobe)) / sobe);
   const eR = ease((tAbs - c.real_em) / 0.18);
   return (
     <AbsoluteFill style={{ background: COR.fundo, alignItems: "center" }}>
@@ -122,9 +127,33 @@ const ContaTela: React.FC<{ p: PropsHamburguer; t: number }> = ({ p, t }) => {
   );
 };
 
+/** Horário em tela cheia (FORMATOS_REELS.md, 5): o horário em que chegamos fica na tela; na palavra "21h" ele sobe riscado e o novo entra em âmbar. */
+const HorarioTela: React.FC<{ p: PropsHamburguer; c: Cena; t: number }> = ({ p, c, t }) => {
+  const h = p.horario!;
+  const tAbs = c.ini_q / p.fps + t;
+  const k = ease((tAbs - h.troca) / 0.28); // 0 → 1 na troca
+  const risco = ease((tAbs - h.troca) / 0.16);
+  const e21 = ease((tAbs - h.troca - 0.08) / 0.2);
+  return (
+    <AbsoluteFill style={{ background: COR.fundo }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 700 - 300 * k, textAlign: "center" }}>
+        <span style={{ position: "relative", display: "inline-block", font: `400 ${300 - 150 * k}px ${TITULO}`, lineHeight: 1, color: COR.traco, opacity: 1 - 0.45 * k }}>
+          {h.de}
+          <span style={{ position: "absolute", left: "-4%", top: "52%", height: 12, width: `${108 * risco}%`, background: COR.ambar, borderRadius: 6 }} />
+        </span>
+      </div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 640, textAlign: "center", font: `400 380px ${TITULO}`, lineHeight: 1, color: COR.ambar, opacity: e21, scale: String(1.15 - 0.15 * e21) }}>
+        {h.para}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const CenaConteudo: React.FC<{ p: PropsHamburguer; c: Cena; t: number; dur: number }> = ({ p, c, t, dur }) => {
   const z = lerp(t, 0, dur, c.kb[0], c.kb[1], clamp01);
   if (c.tipo === "conta") return <ContaTela p={p} t={t} />;
+  if (c.tipo === "horario") return <HorarioTela p={p} c={c} t={t} />;
+  if (c.tipo === "fundo") return <AbsoluteFill style={{ background: COR.fundo }} />;
   if (c.tipo === "imagem" && c.pan) {
     const W = (c.pan.w * p.altura) / c.pan.h;
     const fx = lerp(t, 0, dur, c.pan.de[0], c.pan.para[0], clamp01);
@@ -213,7 +242,7 @@ const NoticiaCartao: React.FC<{ p: PropsHamburguer; tS: number }> = ({ p, tS }) 
           left: 0,
           right: 0,
           marginInline: "auto",
-          top: 380,
+          top: 560,
           width: 808,
           boxSizing: "border-box",
           padding: "40px 46px 46px",
