@@ -167,7 +167,7 @@
    "comida": true,
    "video": {
     "fonte": "IMG_3972.MOV",
-    "in": 0.2,
+    "in": 0.1,
     "orient": "bruto",
     "foco": [
      0.5,
