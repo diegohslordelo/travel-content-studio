@@ -1,0 +1,194 @@
+{
+ "cor": "HEVC 10 bits, HLG (arib-std-b67), BT.2020, igual aos brutos",
+ "som": "nenhum (faixa muda)",
+ "versoes": {
+  "A": {
+   "arquivo": "reel_roma-gratis_rev1_A.mp4",
+   "duracao_s": 28.5,
+   "cortes": [
+    {
+     "id": "gancho_coliseu",
+     "fonte": "IMG_5252.MOV",
+     "entrada_s": 0.0,
+     "de": 0.0,
+     "ate": 3.0,
+     "texto": "Ir pra Roma é muito caro"
+    },
+    {
+     "id": "coliseu",
+     "fonte": "IMG_5255.MOV",
+     "entrada_s": 14.5,
+     "de": 3.0,
+     "ate": 5.5,
+     "texto": "Coliseu (por fora) | 0 euros"
+    },
+    {
+     "id": "trevi",
+     "fonte": "IMG_5067.MOV",
+     "entrada_s": 4.5,
+     "de": 5.5,
+     "ate": 8.0,
+     "texto": "Fontana di Trevi (da praça) | 0 euros"
+    },
+    {
+     "id": "pantheon",
+     "fonte": "IMG_5115.MOV",
+     "entrada_s": 1.0,
+     "de": 8.0,
+     "ate": 10.5,
+     "texto": "Pantheon (por fora) | 0 euros"
+    },
+    {
+     "id": "navona",
+     "fonte": "IMG_5133.MOV",
+     "entrada_s": 4.6,
+     "de": 10.5,
+     "ate": 13.0,
+     "texto": "Piazza Navona | 0 euros"
+    },
+    {
+     "id": "santangelo",
+     "fonte": "IMG_5439.MOV",
+     "entrada_s": 4.2,
+     "de": 13.0,
+     "ate": 15.5,
+     "texto": "Castelo de Sant'Angelo (por fora) | 0 euros"
+    },
+    {
+     "id": "spedro",
+     "fonte": "IMG_5387.MOV",
+     "entrada_s": 3.3,
+     "de": 15.5,
+     "ate": 18.0,
+     "texto": "Praça de São Pedro | 0 euros"
+    },
+    {
+     "id": "basilica",
+     "fonte": "IMG_5407.MOV",
+     "entrada_s": 41.5,
+     "de": 18.0,
+     "ate": 20.5,
+     "texto": "Basílica de São Pedro (por dentro) | 0 euros"
+    },
+    {
+     "id": "popolo",
+     "fonte": "IMG_5196.MOV",
+     "entrada_s": 0.3,
+     "de": 20.5,
+     "ate": 23.0,
+     "texto": "Piazza del Popolo | 0 euros"
+    },
+    {
+     "id": "pincio",
+     "fonte": "IMG_5205.MOV",
+     "entrada_s": 9.3,
+     "de": 23.0,
+     "ate": 25.5,
+     "texto": "Terraço do Pincio | 0 euros"
+    },
+    {
+     "id": "gianicolo",
+     "fonte": "IMG_5519.MOV",
+     "entrada_s": 4.5,
+     "de": 25.5,
+     "ate": 28.5,
+     "texto": ""
+    }
+   ]
+  },
+  "B": {
+   "arquivo": "reel_roma-gratis_rev1_B.mp4",
+   "duracao_s": 28.5,
+   "cortes": [
+    {
+     "id": "gancho_ponte",
+     "fonte": "IMG_5446.MOV",
+     "entrada_s": 19.0,
+     "de": 0.0,
+     "ate": 3.0,
+     "texto": "Ir pra Roma é muito caro"
+    },
+    {
+     "id": "coliseu",
+     "fonte": "IMG_5255.MOV",
+     "entrada_s": 14.5,
+     "de": 3.0,
+     "ate": 5.5,
+     "texto": "Coliseu (por fora) | 0 euros"
+    },
+    {
+     "id": "trevi",
+     "fonte": "IMG_5067.MOV",
+     "entrada_s": 4.5,
+     "de": 5.5,
+     "ate": 8.0,
+     "texto": "Fontana di Trevi (da praça) | 0 euros"
+    },
+    {
+     "id": "pantheon",
+     "fonte": "IMG_5115.MOV",
+     "entrada_s": 1.0,
+     "de": 8.0,
+     "ate": 10.5,
+     "texto": "Pantheon (por fora) | 0 euros"
+    },
+    {
+     "id": "navona",
+     "fonte": "IMG_5133.MOV",
+     "entrada_s": 4.6,
+     "de": 10.5,
+     "ate": 13.0,
+     "texto": "Piazza Navona | 0 euros"
+    },
+    {
+     "id": "santangelo",
+     "fonte": "IMG_5439.MOV",
+     "entrada_s": 4.2,
+     "de": 13.0,
+     "ate": 15.5,
+     "texto": "Castelo de Sant'Angelo (por fora) | 0 euros"
+    },
+    {
+     "id": "spedro",
+     "fonte": "IMG_5387.MOV",
+     "entrada_s": 3.3,
+     "de": 15.5,
+     "ate": 18.0,
+     "texto": "Praça de São Pedro | 0 euros"
+    },
+    {
+     "id": "basilica",
+     "fonte": "IMG_5407.MOV",
+     "entrada_s": 41.5,
+     "de": 18.0,
+     "ate": 20.5,
+     "texto": "Basílica de São Pedro (por dentro) | 0 euros"
+    },
+    {
+     "id": "popolo",
+     "fonte": "IMG_5196.MOV",
+     "entrada_s": 0.3,
+     "de": 20.5,
+     "ate": 23.0,
+     "texto": "Piazza del Popolo | 0 euros"
+    },
+    {
+     "id": "pincio",
+     "fonte": "IMG_5205.MOV",
+     "entrada_s": 9.3,
+     "de": 23.0,
+     "ate": 25.5,
+     "texto": "Terraço do Pincio | 0 euros"
+    },
+    {
+     "id": "gianicolo",
+     "fonte": "IMG_5519.MOV",
+     "entrada_s": 4.5,
+     "de": 25.5,
+     "ate": 28.5,
+     "texto": ""
+    }
+   ]
+  }
+ }
+}
