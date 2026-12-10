@@ -382,16 +382,16 @@ const Legenda: React.FC<{ p: PropsAntesMadrid; tS: number }> = ({ p, tS }) => {
         lineHeight: 1.1,
         // sem degradê e sem caixa: só a sombra nas letras (Diego, 19/11/2026)
         textShadow: SOMBRA_LEGENDA,
-        scale: String(0.94 + 0.06 * e),
+        // parada: o grupo só aparece (opacidade) e a palavra só muda de cor. Na REV1 a palavra dita subia 3 px e o
+        // grupo crescia de 94% a 100%; nas falas rápidas (as comidas) a legenda parecia tremer (Diego, REV2).
         opacity: e,
         whiteSpace: "nowrap",
       }}
     >
       {g.p.map((w, i) => {
         const k = ease((tS - w.i + 0.02) / 0.08);
-        const atual = tS >= w.i && tS < w.f;
         return (
-          <span key={i} style={{ color: k >= 1 ? COR.ambar : k <= 0 ? COR.branco : mistura(k), display: "inline-block", translate: `0 ${atual ? -3 : 0}px` }}>
+          <span key={i} style={{ color: k >= 1 ? COR.ambar : k <= 0 ? COR.branco : mistura(k) }}>
             {(i ? " " : "") + w.t}
           </span>
         );

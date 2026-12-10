@@ -964,13 +964,6 @@
  },
  "sons": [
   {
-   "som": "keen",
-   "em": "f01:São-0.06",
-   "alinhar": "pico",
-   "rel_db": -6,
-   "nota": "fim do gancho: o pico (0,96 s do arquivo) no corte (CLAUDE.md, 12)"
-  },
-  {
    "som": "PDX_swish",
    "em": "f02:A-0.06",
    "alinhar": "pico",
@@ -1017,5 +1010,5 @@
    "nota": "sobe até o corte da virada ('Mas tem um detalhe')"
   }
  ],
- "nota_som": "Volumes de trabalho de docs/REFERENCIA_EDICAO_FORMATOS.md, 4.1 (transição −6 dB, impacto −4 dB, página −8 dB da voz), a calibrar na escuta. No máximo um efeito a cada 1,5 s. Sem música (o Diego põe no app)."
+ "nota_som": "Volumes de trabalho de docs/REFERENCIA_EDICAO_FORMATOS.md, 4.1 (transição −6 dB, impacto −4 dB, página −8 dB da voz), a calibrar na escuta. No máximo um efeito a cada 1,5 s. Sem música (o Diego põe no app). Sem o keen no fim do gancho: pedido do Diego para este Reel (10/12/2026, REV2, 'remova o keen'); a regra geral (CLAUDE.md, 12) não muda."
 }

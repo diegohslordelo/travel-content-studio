@@ -8,7 +8,7 @@ Rode de dentro de reels/antes-de-madrid/:
     python3 scripts/alinhar.py               # alinhamento forçado palavra a palavra por take
     python3 scripts/decupar.py               # voz decupada só entre os takes → public/voz.wav, _tmp/palavras.json
     python3 scripts/reel.py tudo             # props, broll, sons, render, master, capa, quadros, conferir
-A revisão de saída é a da variável REV (padrão rev1).
+A revisão de saída é a da variável REV (padrão rev2).
 """
 import json, os, re, shutil, subprocess, sys, unicodedata
 import numpy as np
@@ -16,7 +16,7 @@ import soundfile as sf
 
 AQUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(AQUI)
-REV = os.environ.get("REV", "rev1")
+REV = os.environ.get("REV", "rev2")
 NOME = "antes-de-madrid"
 COMPOSICAO = "ReelAntesMadrid"
 PROPS = "_tmp/props.json"
@@ -464,7 +464,10 @@ def sons():
 # ---------------------------------------------------------------- render, master, capa, quadros
 def render():
     cmd = ["npx", "remotion", "render", "src/index.ts", COMPOSICAO, os.path.join(AQUI, "_tmp", "reel_sem_master.mov"),
-           f"--props={os.path.join(AQUI, PROPS)}", f"--public-dir={PUBLIC}", "--concurrency=4",
+           f"--props={os.path.join(AQUI, PROPS)}", f"--public-dir={PUBLIC}",
+           # uma aba só: com 4 abas em paralelo, algumas montavam a linha com a métrica de outra fonte e os rótulos pulavam
+           # até 43 px entre um quadro e outro (QA da REV2). Com uma aba, a posição é a mesma em todo quadro.
+           "--concurrency=1",
            "--codec=h264", "--crf=14", "--audio-codec=pcm-16", "--log=warn"]
     if CHROME:
         cmd.append(f"--browser-executable={CHROME}")
