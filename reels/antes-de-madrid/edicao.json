@@ -1,0 +1,109 @@
+{
+ "reel": "antes-de-madrid",
+ "titulo": "Esse é o vídeo que eu queria ter visto antes de viajar para Madrid",
+ "formato": "Narrado (Trello, formato 04): voz do Diego gravada no quarto sobre imagens da viagem (Madrid, 19 a 22/03/2026), fotos da internet com licença livre e animações do formato. DS V2 só no CTA.",
+ "fps": 24,
+ "fontes_drive": {
+  "pasta_voz": "Youtube/Madrid/Antes de madrid (1S1VWPRAcDcF6jjPBXeVNj5QZD4hAHgT4): 'Praça Ernesto Lebram.m4a' a 'Praça Ernesto Lebram 12.m4a', baixados como fonte/voz/voz01..12.m4a (IDs em fonte/ids_voz.tsv). A ordem dos arquivos é a ordem oficial da narração (Diego, 10/12/2026).",
+  "pasta_clipes": "Youtube/Madrid (11dlBPVbjT7waO7pdGip7jQNzyCpT2MJ-): IDs em fonte/ids_clipes.tsv"
+ },
+ "transcricao": "faster-whisper large-v3 (_tmp/whisper.json), conferido com a decodificação do wav2vec2 PT sem texto de referência e, nos trechos em que os dois discordam, com a pontuação do alinhamento forçado de cada frase candidata (maior log-probabilidade). Continua sendo transcrição automática: a validação auditiva é do Diego.",
+ "audio": {
+  "limpeza": "scripts/limpar_voz.py 30 2 0.5: desreverberação WPE (30 taps, atraso 2) + redução de ruído estacionária a 50%, os mesmos parâmetros do Reel do hambúrguer (gravado no mesmo quarto).",
+  "decupagem": "scripts/decupar.py: só entre os takes (pedido do Diego, 10/12/2026: 'decupe somente entre uma e outra'); 35 ms antes da 1ª palavra, a cauda da última segue a energia (máx. 150 ms); cruzamento de 8 ms; níveis igualados. Dentro de cada take nada é cortado. Nunca acelera."
+ },
+ "falas": [
+  {
+   "id": "f01",
+   "take": "voz01",
+   "texto": "Esse é o vídeo que eu queria ter visto antes de viajar para Madrid. São três dicas que vão fazer você economizar dinheiro e aproveitar muito mais a sua viagem.",
+   "pron": {
+    "Madrid.": "madri"
+   }
+  },
+  {
+   "id": "f02",
+   "take": "voz02",
+   "texto": "A primeira é sobre o Palácio Real, e é uma das que eu mais queria ter descoberto antes. O ingresso normal custa 18 euros, só que de segunda a quinta, para cidadãos latino-americanos com passaporte, a entrada é gratuita.",
+   "pron": {
+    "18": "dezoito"
+   },
+   "nota": "O Whisper ouve 'em uma das'; o wav2vec2, 'e aindas'. A pontuação do alinhamento prefere 'e é uma das' (−1718,6 contra −1728,1 de 'em uma das' e −1730,0 de 'e é a dica'). Conferir no ouvido."
+  },
+  {
+   "id": "f03",
+   "take": "voz03",
+   "texto": "De outubro a março é de 4 às 6 da tarde, e de abril a setembro é de 5 às 7.",
+   "pron": {
+    "4": "quatro",
+    "6": "seis",
+    "5": "cinco",
+    "7.": "sete"
+   },
+   "nota": "O Whisper perdeu o 'às 6' ('é de 4 da tarde'); o wav2vec2 ouve 'de quatro às seis da tarde' e a pontuação confirma (−117,6 contra −136,1). Bate com o horário oficial: 16h–18h de outubro a março, 17h–19h de abril a setembro (Patrimonio Nacional)."
+  },
+  {
+   "id": "f04",
+   "take": "voz04",
+   "texto": "A segunda é sobre o almoço, e você vai procurar o famoso menu del día.",
+   "pron": {
+    "del": "del",
+    "día.": "dia"
+   }
+  },
+  {
+   "id": "f05",
+   "take": "voz05",
+   "texto": "De segunda a sexta você encontra refeições com entrada, prato principal, bebida, sobremesa, e os preços costumam ficar entre 12 e 15 euros.",
+   "pron": {
+    "12": "doze",
+    "15": "quinze"
+   }
+  },
+  {
+   "id": "f06",
+   "take": "voz06",
+   "texto": "Ah, uma dica extra: chegue antes das duas e meia.",
+   "nota": "O Whisper escreve 'Ah, e uma dica extra'; o wav2vec2 não ouve o 'e' e a pontuação empata (−53,4 sem o 'e', −54,8 com). Ficou sem."
+  },
+  {
+   "id": "f07",
+   "take": "voz07",
+   "texto": "E a terceira é o Tigre.",
+   "nota": "O bar se chama El Tigre (Calle de las Infantas, 30); ele diz 'o Tigre'. A legenda mostra a fala; o nome do bar entra como rótulo."
+  },
+  {
+   "id": "f08",
+   "take": "voz08",
+   "texto": "É um bar em Madrid que você pede uma bebida e recebe um pratão de tapas para acompanhar, sem pagar nada por elas.",
+   "pron": {
+    "Madrid": "madri"
+   },
+   "nota": "O Whisper escreve 'e sem pagar'; o wav2vec2 não ouve o 'e' (−113,0 sem, −123,5 com)."
+  },
+  {
+   "id": "f09",
+   "take": "voz09",
+   "texto": "Pode vir croquete, papas bravas, tortilha, frango, e a quantidade é boa. Você já se alimenta e ainda mata do roteiro a tradição espanhola.",
+   "nota": "'mata do roteiro': o Whisper e o wav2vec2 ouvem 'mata'; 'marca' pontua bem pior (−82,2 contra −57,8). Conferir no ouvido."
+  },
+  {
+   "id": "f10",
+   "take": "voz10",
+   "texto": "Mas tem um detalhe: duas dessas oportunidades dependem do dia da semana. E daí dá pra tirar quando eu fui. Pois é, final de semana.",
+   "nota": "O 'né?' do Whisper (60 ms) não aparece no wav2vec2 e piora a pontuação: ficou de fora. Fala dele, mantida. A conferir com o Diego: pelo acervo, Madrid foi de quinta (19/03/2026) a domingo, e a passagem pelo Palácio Real (IMG_3727) foi na quinta, 19/03, às 17h11, dentro do dia e da faixa da gratuidade (16h–18h), mas talvez depois do último acesso (60 a 75 min antes do fechamento, conforme a página do Patrimonio Nacional)."
+  },
+  {
+   "id": "f11",
+   "take": "voz11",
+   "texto": "E é por isso que eu perdi as oportunidades que você não vai perder, porque você já viu esse vídeo aqui antes de ir pra lá."
+  },
+  {
+   "id": "f12",
+   "take": "voz12",
+   "texto": "Então salva esse vídeo, porque descobrir essas coisas depois que você já gastou o dinheiro é muito pior. E manda para quem vai viajar com você.",
+   "nota": "O wav2vec2 ouve 'gastou o dinheiro' e 'manda para' (−24,3 contra −41,2 de 'gastou dinheiro ... pra')."
+  }
+ ],
+ "fps_nota": "24 qps: todo o acervo usado é 24 qps (iPhone). A 30 qps, um quadro em cada 5 se repetiria e as panorâmicas trepidariam. Decisão técnica deste Reel; o FPS de produção continua em aberto (CLAUDE.md, 14, Pendência 5)."
+}

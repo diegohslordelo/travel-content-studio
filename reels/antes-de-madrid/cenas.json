@@ -1,0 +1,1021 @@
+{
+ "nota": "Cenas ancoradas nas palavras ('fala:palavra', '#n' = n-ésima ocorrência, ± segundos). Cada cena vai até o início da seguinte. 'video': plano do acervo (fonte, entrada em s, foco x/y do recorte 9:16 de 0 a 1, zoom); 'orient': 'auto' = como o arquivo diz, 'bruto' = ignora a rotação gravada (o iPhone marcou retrato com o celular deitado). 'imagem': foto da internet (fonte/internet, créditos em fonte/internet/CREDITOS.md e na legenda do post) ou quadro parado do acervo, com panorâmica de 'de' a 'para'. 'grafismo': animação do formato (numeros, cardapio, resumo) sobre o fundo escuro com uma foto em 35% ('fundo'). Imagens sem tratamento de cor: só a conversão técnica HLG → SDR, o enquadramento e a estabilização (CLAUDE.md, 12). Pedido do Diego (10/12/2026): tudo o que ele fala aparece na tela; acervo primeiro, internet e animações para o que não foi gravado; gancho num plano do 1º dia (19/03, céu azul). Diego (10/12/2026, depois da 1ª montagem): priorizar os takes gravados por ele; o El Tigre e as tapas vêm do acervo (20h38–20h47 da 1ª noite). Da internet ficam só o que o acervo não tem: a Sala do Trono (eles não entraram), o passaporte, a lousa do menu del día e a tortilla.",
+ "gancho": {
+  "topo": 250,
+  "fim": "f01:São-0.06",
+  "linhas": [
+   {
+    "texto": "ESSE É O VÍDEO",
+    "tam": 128,
+    "em": "0"
+   },
+   {
+    "texto": "QUE EU QUERIA",
+    "tam": 128,
+    "em": "f01:que-0.04"
+   },
+   {
+    "texto": "TER VISTO",
+    "tam": 128,
+    "em": "f01:ter-0.04"
+   },
+   {
+    "texto": "ANTES",
+    "tam": 228,
+    "em": "f01:antes-0.04",
+    "cor": "ambar"
+   },
+   {
+    "texto": "DE VIAJAR PARA",
+    "tam": 128,
+    "em": "f01:de-0.04"
+   },
+   {
+    "texto": "MADRID.",
+    "tam": 228,
+    "em": "f01:Madrid.-0.04"
+   }
+  ],
+  "nota": "Como o gancho da Grand-Place: a frase inteira do gancho em letras garrafais (Anton, x 72), cada linha entra quando é dita; 'ANTES' (a promessa do vídeo) em âmbar. Larguras medidas na Anton: a maior linha ('DE VIAJAR PARA', 128 px) tem 756 px, dentro dos 872 px da zona segura."
+ },
+ "cenas": [
+  {
+   "id": "gancho_plaza_mayor",
+   "ini": "0",
+   "video": {
+    "fonte": "IMG_3646.MOV",
+    "in": 4.2,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "nota": "Gancho: a Plaza Mayor no 1º dia (19/03/2026, 16h11), céu azul (pedido do Diego), com a Casa de la Panadería e o poste ao centro"
+  },
+  {
+   "id": "tres_dicas",
+   "ini": "f01:São-0.06",
+   "video": {
+    "fonte": "IMG_3650.MOV",
+    "in": 0.0,
+    "orient": "auto",
+    "foco": [
+     0.58,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'São três dicas que vão fazer você economizar dinheiro': a estátua de Felipe III na Plaza Mayor (dia 1); '3 DICAS' e 'ECONOMIZAR' entram nas palavras"
+  },
+  {
+   "id": "aproveitar",
+   "ini": "f01:e-0.06",
+   "video": {
+    "fonte": "IMG_3781.MOV",
+    "in": 0.5,
+    "orient": "auto",
+    "foco": [
+     0.3,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'e aproveitar muito mais a sua viagem': o Templo de Debod ao entardecer (dia 1, 19h39)"
+  },
+  {
+   "id": "dica1_palacio",
+   "ini": "f02:A-0.06",
+   "entrada": "chicote",
+   "video": {
+    "fonte": "IMG_3721.MOV",
+    "in": 5.0,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.62
+    ],
+    "zoom": 1.35
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'A primeira é sobre o Palácio Real': a fachada do palácio de perto (dia 1, 17h05), aproximada no recorte para o palácio ocupar a tela. Chicote: troca de lugar (dica nova)"
+  },
+  {
+   "id": "palacio_largo",
+   "ini": "f02:e-0.06",
+   "video": {
+    "fonte": "IMG_3720.MOV",
+    "in": 0.6,
+    "orient": "auto",
+    "foco": [
+     0.62,
+     0.68
+    ],
+    "zoom": 1.5
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'e é uma das que eu mais queria ter descoberto antes': o palácio inteiro, de longe (dia 1)"
+  },
+  {
+   "id": "sala_do_trono",
+   "ini": "f02:O#2-0.06",
+   "imagem": {
+    "arquivo": "salon_trono.jpg",
+    "de": [
+     0.44,
+     0.5
+    ],
+    "para": [
+     0.56,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'O ingresso normal custa 18 euros, só que de segunda a quinta': o que o ingresso mostra por dentro, a Sala do Trono (José Luis Filpo Cabana, CC BY 3.0, Wikimedia Commons). Eles não entraram (IMG_3727: 'não compramos a visitação'), então o interior vem da internet. '€ 18' na palavra; a faixa da semana acende de segunda a quinta"
+  },
+  {
+   "id": "passaporte",
+   "ini": "f02:para-0.06",
+   "imagem": {
+    "arquivo": "passaporte.jpg",
+    "de": [
+     0.5,
+     0.5
+    ],
+    "para": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.06
+   ],
+   "nota": "'para cidadãos latino-americanos com passaporte': passaporte brasileiro (Brunolima17, CC BY-SA 4.0, Wikimedia Commons), aproximação lenta"
+  },
+  {
+   "id": "gratis",
+   "ini": "f02:a#3-0.06",
+   "grafismo": "numeros",
+   "fundo": {
+    "quadro": {
+     "fonte": "IMG_3721.MOV",
+     "t": 6.5,
+     "orient": "auto"
+    },
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "opacidade": 0.35
+   },
+   "numeros": [
+    {
+     "texto": "€ 18",
+     "em": "f02:a#3-0.06",
+     "tam": 300,
+     "y": 470,
+     "cor": "branco",
+     "risca_em": "f02:gratuita.-0.03"
+    },
+    {
+     "texto": "GRÁTIS",
+     "em": "f02:gratuita.-0.03",
+     "tam": 300,
+     "y": 830,
+     "cor": "ambar"
+    }
+   ],
+   "nota": "'a entrada é gratuita': o € 18 volta à tela e é riscado na palavra 'gratuita', quando o GRÁTIS entra em âmbar (FORMATOS_REELS.md, 5: número em tela cheia na palavra)"
+  },
+  {
+   "id": "horario_out_mar",
+   "ini": "f03:De-0.06",
+   "video": {
+    "fonte": "IMG_3722.MOV",
+    "in": 0.5,
+    "orient": "auto",
+    "foco": [
+     0.45,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'De outubro a março é de 4 às 6 da tarde': a Plaza de la Armería, em frente ao palácio (dia 1); 'ENTRADA GRÁTIS', 'OUT A MAR' e '16H – 18H' nas palavras"
+  },
+  {
+   "id": "horario_abr_set",
+   "ini": "f03:e-0.06",
+   "video": {
+    "fonte": "IMG_3728.MOV",
+    "in": 0.4,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'e de abril a setembro é de 5 às 7': a esplanada do palácio com gente passando (dia 1); 'ABR A SET' e '17H – 19H' nas palavras"
+  },
+  {
+   "id": "dica2_almoco",
+   "ini": "f04:A-0.06",
+   "entrada": "chicote",
+   "video": {
+    "fonte": "IMG_3645.MOV",
+    "in": 0.3,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'A segunda é sobre o almoço, e você vai procurar': as mesas com guarda-sol dos restaurantes da Plaza Mayor (dia 1). Chicote: dica nova"
+  },
+  {
+   "id": "menu_del_dia",
+   "ini": "f04:o#2-0.06",
+   "imagem": {
+    "arquivo": "menu_del_dia.jpg",
+    "de": [
+     0.42,
+     0.5
+    ],
+    "para": [
+     0.52,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "nota": "'o famoso menu del día. De segunda a sexta': uma lousa real de menu del día (bar Aupa, Vitoria-Gasteiz, 2022; Centenoyespelta, CC BY-SA 4.0, Wikimedia Commons). Ilustrativa: não é de Madrid. A faixa da semana acende de segunda a sexta"
+  },
+  {
+   "id": "o_que_vem",
+   "ini": "f05:você-0.06",
+   "grafismo": "cardapio",
+   "fundo": {
+    "arquivo": "menu_del_dia.jpg",
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "opacidade": 0.35
+   },
+   "cardapio": {
+    "titulo": "MENÚ DEL DÍA",
+    "itens": [
+     {
+      "texto": "ENTRADA",
+      "em": "f05:entrada,-0.04"
+     },
+     {
+      "texto": "PRATO PRINCIPAL",
+      "em": "f05:prato-0.04"
+     },
+     {
+      "texto": "BEBIDA",
+      "em": "f05:bebida,-0.04"
+     },
+     {
+      "texto": "SOBREMESA",
+      "em": "f05:sobremesa,-0.04"
+     }
+    ]
+   },
+   "nota": "'você encontra refeições com entrada, prato principal, bebida, sobremesa': o cardápio se monta item a item, na palavra (3,7 s, mas com um item novo a cada 0,5–0,9 s)"
+  },
+  {
+   "id": "preco_menu",
+   "ini": "f05:e-0.06",
+   "grafismo": "numeros",
+   "fundo": {
+    "quadro": {
+     "fonte": "IMG_3645.MOV",
+     "t": 1.0,
+     "orient": "auto"
+    },
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "opacidade": 0.35
+   },
+   "numeros": [
+    {
+     "texto": "PREÇO MÉDIO",
+     "em": "f05:preços-0.04",
+     "tam": 64,
+     "y": 420,
+     "cor": "traco",
+     "fonte": "texto"
+    },
+    {
+     "texto": "€ 12",
+     "em": "f05:12-0.03",
+     "tam": 300,
+     "y": 540,
+     "cor": "branco"
+    },
+    {
+     "texto": "A € 15",
+     "em": "f05:15-0.03",
+     "tam": 300,
+     "y": 860,
+     "cor": "ambar"
+    }
+   ],
+   "nota": "'e os preços costumam ficar entre 12 e 15 euros': os dois valores entram nas palavras (guias de 2026; a lousa da cena anterior mostra € 12,50)"
+  },
+  {
+   "id": "dica_extra",
+   "ini": "f06:Ah,-0.06",
+   "grafismo": "numeros",
+   "fundo": {
+    "quadro": {
+     "fonte": "IMG_3644.MOV",
+     "t": 2.0,
+     "orient": "auto"
+    },
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "opacidade": 0.35
+   },
+   "numeros": [
+    {
+     "texto": "DICA EXTRA",
+     "em": "f06:dica-0.04",
+     "tam": 150,
+     "y": 400,
+     "cor": "ambar"
+    },
+    {
+     "texto": "ANTES DAS",
+     "em": "f06:antes-0.04",
+     "tam": 140,
+     "y": 640,
+     "cor": "traco"
+    },
+    {
+     "texto": "14:30",
+     "em": "f06:duas-0.03",
+     "tam": 340,
+     "y": 800,
+     "cor": "branco"
+    }
+   ],
+   "nota": "'Ah, uma dica extra: chegue antes das duas e meia': 'duas e meia' do almoço = 14:30; fundo: as mesas da Plaza Mayor (quadro do IMG_3644)"
+  },
+  {
+   "id": "dica3_el_tigre",
+   "ini": "f07:E-0.06",
+   "entrada": "chicote",
+   "video": {
+    "fonte": "IMG_3785.MOV",
+    "in": 0.4,
+    "orient": "auto",
+    "foco": [
+     0.6,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'E a terceira é o Tigre. É um bar em Madrid': o El Tigre por dentro, lotado, com a cabeça de javali na parede (acervo, 1ª noite, 19/03/2026, 20h38; no IMG_3807, às 22h49, o Diego conta que gravou o El Tigre). Chicote: dica nova"
+  },
+  {
+   "id": "bebida",
+   "ini": "f08:que-0.06",
+   "video": {
+    "fonte": "IMG_3789.MOV",
+    "in": 0.5,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'que você pede uma bebida': as cervejas e o tinto na mesa do El Tigre (acervo, 20h42)"
+  },
+  {
+   "id": "pratao",
+   "ini": "f08:pratão-0.06",
+   "video": {
+    "fonte": "IMG_3791.MOV",
+    "in": 0.3,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'e recebe um pratão de tapas para acompanhar': a mesa com os pratos que chegaram com as bebidas (acervo, 20h45)"
+  },
+  {
+   "id": "tapas_gratis",
+   "ini": "f08:sem-0.06",
+   "grafismo": "numeros",
+   "fundo": {
+    "quadro": {
+     "fonte": "IMG_3791.MOV",
+     "t": 1.0,
+     "orient": "auto"
+    },
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "opacidade": 0.35
+   },
+   "numeros": [
+    {
+     "texto": "TAPAS",
+     "em": "f08:sem-0.06",
+     "tam": 170,
+     "y": 500,
+     "cor": "traco"
+    },
+    {
+     "texto": "€ 0",
+     "em": "f08:nada-0.03",
+     "tam": 380,
+     "y": 720,
+     "cor": "ambar"
+    }
+   ],
+   "nota": "'sem pagar nada por elas': € 0 em âmbar na palavra 'nada'"
+  },
+  {
+   "id": "croquete",
+   "ini": "f09:Pode-0.06",
+   "video": {
+    "fonte": "IMG_3792.MOV",
+    "in": 1.0,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "nota": "'Pode vir croquete': as croquetas do El Tigre (acervo, 20h47)"
+  },
+  {
+   "id": "bravas",
+   "ini": "f09:papas-0.06",
+   "video": {
+    "fonte": "IMG_3796.MOV",
+    "in": 0.3,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "nota": "'papas bravas': as bravas do El Tigre (acervo, 20h47)"
+  },
+  {
+   "id": "tortilha",
+   "ini": "f09:tortilha,-0.06",
+   "imagem": {
+    "arquivo": "tortilla.jpg",
+    "de": [
+     0.5,
+     0.55
+    ],
+    "para": [
+     0.5,
+     0.55
+    ]
+   },
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "nota": "'tortilha': tortilla de patatas (HuevosRotos1991, CC0, Wikimedia Commons). Única comida citada que não está no acervo"
+  },
+  {
+   "id": "frango",
+   "ini": "f09:frango,-0.06",
+   "video": {
+    "fonte": "IMG_3793.MOV",
+    "in": 0.2,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "nota": "'frango, e a quantidade é boa': o prato de frango do El Tigre (acervo, 20h47)"
+  },
+  {
+   "id": "se_alimenta",
+   "ini": "f09:Você-0.06",
+   "video": {
+    "fonte": "IMG_3794.MOV",
+    "in": 0.3,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "nota": "'Você já se alimenta': o jamón com pão que também veio (acervo, El Tigre, 20h47)"
+  },
+  {
+   "id": "tradicao",
+   "ini": "f09:e#2-0.06",
+   "video": {
+    "fonte": "IMG_3787.MOV",
+    "in": 0.2,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'e ainda mata do roteiro a tradição espanhola': o El Tigre cheio de gente (acervo, 20h38)"
+  },
+  {
+   "id": "resumo",
+   "ini": "f10:Mas-0.06",
+   "grafismo": "resumo",
+   "fundo": {
+    "quadro": {
+     "fonte": "IMG_3651.MOV",
+     "t": 1.0,
+     "orient": "auto"
+    },
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "opacidade": 0.35
+   },
+   "resumo": {
+    "itens": [
+     {
+      "texto": "PALÁCIO REAL",
+      "tag": "SEG–QUI"
+     },
+     {
+      "texto": "MENU DEL DÍA",
+      "tag": "SEG–SEX"
+     },
+     {
+      "texto": "EL TIGRE",
+      "tag": null
+     }
+    ],
+    "destaca_em": "f10:duas-0.03",
+    "destaques": [
+     0,
+     1
+    ]
+   },
+   "nota": "'Mas tem um detalhe: duas dessas oportunidades dependem do dia da semana': as 3 dicas na tela; na palavra 'duas', as duas que dependem do dia acendem com os dias e a do El Tigre apaga. O riser sobe até o corte (virada)"
+  },
+  {
+   "id": "quando_eu_fui",
+   "ini": "f10:E-0.06",
+   "video": {
+    "fonte": "IMG_4170.MOV",
+    "in": 0.6,
+    "orient": "auto",
+    "foco": [
+     0.45,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'E daí dá pra tirar quando eu fui': a Marina andando na calçada cheia da Gran Vía no sábado (21/03/2026). Substitui a selfie do Diego falando (IMG_4166), que mostraria a boca mexendo sem som"
+  },
+  {
+   "id": "fim_de_semana",
+   "ini": "f10:Pois-0.06",
+   "video": {
+    "fonte": "IMG_4173.MOV",
+    "in": 0.0,
+    "orient": "auto",
+    "foco": [
+     0.4,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'Pois é, final de semana': a calçada lotada da Gran Vía no sábado (21/03/2026, 17h45); a faixa da semana acende sábado e domingo. Só o começo do plano e o lado esquerdo do quadro: a partir de ~1,3 s a cabeça da Marina entra desfocada na frente da lente"
+  },
+  {
+   "id": "eu_perdi",
+   "ini": "f11:E-0.06",
+   "video": {
+    "fonte": "IMG_3722.MOV",
+    "in": 3.0,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.58
+    ],
+    "zoom": 1.3
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'E é por isso que eu perdi as oportunidades que você não vai perder': o Palácio Real visto da Plaza de la Armería, do lado de fora, onde eles ficaram (dia 1)"
+  },
+  {
+   "id": "antes_de_ir",
+   "ini": "f11:porque-0.06",
+   "video": {
+    "fonte": "IMG_3647.MOV",
+    "in": 1.0,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'porque você já viu esse vídeo aqui antes de ir pra lá': a Plaza Mayor com gente passeando (dia 1), voltando ao lugar do gancho"
+  },
+  {
+   "id": "cta_sol",
+   "ini": "f12:Então-0.06",
+   "video": {
+    "fonte": "IMG_3634.MOV",
+    "in": 0.5,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'Então salva esse vídeo, porque descobrir essas coisas': a Puerta del Sol cheia de gente sob o céu azul (dia 1), plano calmo para a placa do DS entrar no 'salva'. O IMG_3630 (letreiro do Tio Pepe) ficou de fora: panorâmica rápida demais atrás da placa"
+  },
+  {
+   "id": "cta_correos",
+   "ini": "f12:depois-0.06",
+   "video": {
+    "fonte": "IMG_3632.MOV",
+    "in": 0.5,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'depois que você já gastou o dinheiro é muito pior': a Real Casa de Correos, na Puerta del Sol (dia 1)"
+  },
+  {
+   "id": "cta_juntos",
+   "ini": "f12:E-0.06",
+   "video": {
+    "fonte": "IMG_3644.MOV",
+    "in": 1.8,
+    "orient": "auto",
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'E manda para quem vai viajar com você': a Marina, parceira de viagem, andando entre as mesas da Plaza Mayor no dia 1 (céu azul). Substitui a selfie no portão do palácio (IMG_3727), tremida e com os dois falando sem som"
+  }
+ ],
+ "transicoes": {
+  "chicote": 0.24
+ },
+ "rotulos": [
+  {
+   "texto": "3 DICAS",
+   "em": "f01:três-0.03",
+   "ate": "f01:e-0.06",
+   "tam": 240,
+   "y": 300
+  },
+  {
+   "texto": "ECONOMIZAR",
+   "em": "f01:economizar-0.03",
+   "ate": "f01:e-0.06",
+   "tam": 160,
+   "y": 580,
+   "cor": "ambar"
+  },
+  {
+   "texto": "DICA 1",
+   "em": "f02:A-0.03",
+   "ate": "f02:e-0.06",
+   "tam": 120,
+   "y": 300,
+   "cor": "ambar"
+  },
+  {
+   "texto": "PALÁCIO REAL",
+   "em": "f02:Palácio-0.03",
+   "ate": "f02:e-0.06",
+   "tam": 150,
+   "y": 440
+  },
+  {
+   "texto": "€ 18",
+   "em": "f02:18-0.03",
+   "ate": "f02:só-0.06",
+   "tam": 300,
+   "y": 320
+  },
+  {
+   "texto": "LATINO-AMERICANOS",
+   "em": "f02:latino-americanos-0.03",
+   "ate": "f02:a#3-0.06",
+   "tam": 104,
+   "y": 580
+  },
+  {
+   "texto": "ENTRADA GRÁTIS",
+   "em": "f03:De-0.06",
+   "ate": "f04:A-0.06",
+   "tam": 120,
+   "y": 300,
+   "cor": "ambar"
+  },
+  {
+   "texto": "OUT A MAR",
+   "em": "f03:outubro-0.03",
+   "ate": "f03:e-0.06",
+   "tam": 150,
+   "y": 460
+  },
+  {
+   "texto": "16H – 18H",
+   "em": "f03:4-0.03",
+   "ate": "f03:e-0.06",
+   "tam": 220,
+   "y": 640
+  },
+  {
+   "texto": "ABR A SET",
+   "em": "f03:abril-0.03",
+   "ate": "f04:A-0.06",
+   "tam": 150,
+   "y": 460
+  },
+  {
+   "texto": "17H – 19H",
+   "em": "f03:5-0.03",
+   "ate": "f04:A-0.06",
+   "tam": 220,
+   "y": 640
+  },
+  {
+   "texto": "DICA 2",
+   "em": "f04:A-0.03",
+   "ate": "f04:o#2-0.06",
+   "tam": 120,
+   "y": 300,
+   "cor": "ambar"
+  },
+  {
+   "texto": "ALMOÇO",
+   "em": "f04:almoço,-0.03",
+   "ate": "f04:o#2-0.06",
+   "tam": 200,
+   "y": 440
+  },
+  {
+   "texto": "DICA 3",
+   "em": "f07:E-0.03",
+   "ate": "f08:que-0.06",
+   "tam": 120,
+   "y": 300,
+   "cor": "ambar"
+  },
+  {
+   "texto": "CROQUETE",
+   "em": "f09:croquete,-0.03",
+   "ate": "f09:papas-0.06",
+   "tam": 170,
+   "y": 300
+  },
+  {
+   "texto": "PAPAS BRAVAS",
+   "em": "f09:papas-0.03",
+   "ate": "f09:tortilha,-0.06",
+   "tam": 140,
+   "y": 300
+  },
+  {
+   "texto": "TORTILHA",
+   "em": "f09:tortilha,-0.03",
+   "ate": "f09:frango,-0.06",
+   "tam": 170,
+   "y": 300
+  },
+  {
+   "texto": "FRANGO",
+   "em": "f09:frango,-0.03",
+   "ate": "f09:Você-0.06",
+   "tam": 170,
+   "y": 300
+  }
+ ],
+ "semanas": [
+  {
+   "em": "f02:só-0.06",
+   "ate": "f02:para-0.06",
+   "y": 620,
+   "acende": [
+    {
+     "dia": 0,
+     "em": "f02:segunda-0.02"
+    },
+    {
+     "dia": 3,
+     "em": "f02:quinta,-0.02"
+    }
+   ],
+   "preencher": true,
+   "nota": "'de segunda a quinta': SEG acende na palavra 'segunda', TER e QUA no caminho, QUI na palavra 'quinta'"
+  },
+  {
+   "em": "f05:De-0.06",
+   "ate": "f05:você-0.06",
+   "y": 1110,
+   "acende": [
+    {
+     "dia": 0,
+     "em": "f05:segunda-0.02"
+    },
+    {
+     "dia": 4,
+     "em": "f05:sexta-0.02"
+    }
+   ],
+   "preencher": true,
+   "nota": "'De segunda a sexta': sobre a lousa do menu del día, acima da legenda"
+  },
+  {
+   "em": "f10:Pois-0.06",
+   "ate": "f11:E-0.06",
+   "y": 380,
+   "acende": [
+    {
+     "dia": 5,
+     "em": "f10:final-0.02"
+    },
+    {
+     "dia": 6,
+     "em": "f10:final+0.10"
+    }
+   ],
+   "preencher": false,
+   "nota": "'Pois é, final de semana': sábado e domingo acendem"
+  }
+ ],
+ "cta": {
+  "ini": "f12:Então-0.06",
+  "entrada": "f12:salva-0.10",
+  "rotulo": "SALVA PRA VIAGEM",
+  "destino": "@PRIMEIRODIAEM",
+  "nota": "DS V2 só no CTA (CLAUDE.md, 6): placa de direção com verbo + módulo de seta (DS V2, 2.7: 'SALVA PRA VIAGEM →'), Chegada e clack. A fala pede duas coisas ('salva' e 'manda'); a placa leva só o verbo principal (1 CTA por peça, referência de conteúdo, 3.4)."
+ },
+ "sons": [
+  {
+   "som": "keen",
+   "em": "f01:São-0.06",
+   "alinhar": "pico",
+   "rel_db": -6,
+   "nota": "fim do gancho: o pico (0,96 s do arquivo) no corte (CLAUDE.md, 12)"
+  },
+  {
+   "som": "PDX_swish",
+   "em": "f02:A-0.06",
+   "alinhar": "pico",
+   "rel_db": -6,
+   "nota": "chicote para a dica 1"
+  },
+  {
+   "som": "PDX_impacto",
+   "em": "f02:gratuita.-0.03",
+   "rel_db": -4,
+   "nota": "GRÁTIS em tela cheia"
+  },
+  {
+   "som": "PDX_swish",
+   "em": "f04:A-0.06",
+   "alinhar": "pico",
+   "rel_db": -6,
+   "nota": "chicote para a dica 2"
+  },
+  {
+   "som": "PDX_pagina",
+   "em": "f04:o#2-0.06",
+   "rel_db": -8,
+   "nota": "a lousa do menu del día entra"
+  },
+  {
+   "som": "PDX_swish",
+   "em": "f07:E-0.06",
+   "alinhar": "pico",
+   "rel_db": -6,
+   "nota": "chicote para a dica 3"
+  },
+  {
+   "som": "PDX_impacto",
+   "em": "f08:nada-0.03",
+   "rel_db": -4,
+   "nota": "€ 0 em tela cheia"
+  },
+  {
+   "som": "PDX_riser",
+   "em": "f10:Mas-0.06",
+   "alinhar": "fim",
+   "rel_db": -6,
+   "nota": "sobe até o corte da virada ('Mas tem um detalhe')"
+  }
+ ],
+ "nota_som": "Volumes de trabalho de docs/REFERENCIA_EDICAO_FORMATOS.md, 4.1 (transição −6 dB, impacto −4 dB, página −8 dB da voz), a calibrar na escuta. No máximo um efeito a cada 1,5 s. Sem música (o Diego põe no app)."
+}
