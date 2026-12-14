@@ -1,0 +1,100 @@
+{
+ "cor": "HEVC 10 bits, HLG (arib-std-b67), BT.2020, igual aos brutos",
+ "som": "nenhum (faixa muda)",
+ "versoes": {
+  "A": {
+   "arquivo": "reel_amsterdam-gratis_rev2.mp4",
+   "duracao_s": 31.5,
+   "cortes": [
+    {
+     "id": "gancho_ponte",
+     "fonte": "IMG_1722.MOV",
+     "entrada_s": 8.0,
+     "de": 0.0,
+     "ate": 3.0,
+     "texto": "Ir pra Amsterdam é muito caro"
+    },
+    {
+     "id": "canais",
+     "fonte": "IMG_1794.MOV",
+     "entrada_s": 2.0,
+     "de": 3.0,
+     "ate": 5.5,
+     "texto": "Canais de Amsterdam | 0 euros"
+    },
+    {
+     "id": "dam",
+     "fonte": "IMG_1421.MOV",
+     "entrada_s": 4.5,
+     "de": 5.5,
+     "ate": 8.0,
+     "texto": "Praça Dam | 0 euros"
+    },
+    {
+     "id": "bloemen",
+     "fonte": "IMG_1795.MOV",
+     "entrada_s": 0.5,
+     "de": 8.0,
+     "ate": 10.5,
+     "texto": "Bloemenmarkt (mercado das flores) | 0 euros"
+    },
+    {
+     "id": "munttoren",
+     "fonte": "IMG_1482.MOV",
+     "entrada_s": 0.0,
+     "de": 10.5,
+     "ate": 13.0,
+     "texto": "Munttoren | 0 euros"
+    },
+    {
+     "id": "amstel",
+     "fonte": "IMG_1403.MOV",
+     "entrada_s": 3.0,
+     "de": 13.0,
+     "ate": 15.5,
+     "texto": "Rio Amstel | 0 euros"
+    },
+    {
+     "id": "rijks",
+     "fonte": "IMG_1648.MOV",
+     "entrada_s": 1.5,
+     "de": 15.5,
+     "ate": 18.0,
+     "texto": "Rijksmuseum (por fora) | 0 euros"
+    },
+    {
+     "id": "vondelpark",
+     "fonte": "IMG_1734.MOV",
+     "entrada_s": 1.0,
+     "de": 18.0,
+     "ate": 20.5,
+     "texto": "Vondelpark | 0 euros"
+    },
+    {
+     "id": "albertcuyp",
+     "fonte": "IMG_1581.MOV",
+     "entrada_s": 0.0,
+     "de": 20.5,
+     "ate": 23.0,
+     "texto": "Mercado Albert Cuyp | 0 euros"
+    },
+    {
+     "id": "heineken",
+     "fonte": "IMG_2044.MOV",
+     "entrada_s": 2.0,
+     "de": 23.0,
+     "ate": 25.5,
+     "texto": "Heineken Experience (por fora) | 0 euros"
+    },
+    {
+     "id": "canal_final_cta",
+     "fonte": "IMG_2068.MOV",
+     "entrada_s": 0.0,
+     "de": 25.5,
+     "ate": 31.5,
+     "texto": "28,5–31,5 s: CTA"
+    }
+   ]
+  }
+ }
+}
