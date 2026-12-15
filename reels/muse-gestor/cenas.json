@@ -1,0 +1,469 @@
+{
+ "_doc": "Cortes do plano (reels/muse-gestor/PLANO_DE_CORTE.md) na ordem do vídeo, ancorados na fala gravada. ancora = 'tomada:palavra' ou 'tomada:palavra#n' (n-ésima ocorrência, sem diferenciar maiúsculas); o corte cai 'antes' s antes do início da palavra. layout: 'dividida' (produto em cima, Diego embaixo), 'cheia' (produto manda na tela) ou 'diego' (Diego em tela cheia; zoom = aproximação lenta). tela = segundo da gravação de tela (fonte/tela.mp4) em que a cena começa; janela_y = linha da tela (na largura de 1080 px) que fica no topo do quadro; zoom = [início, fim], linear, em torno de origem [x, y] do quadro. sobreposicoes (pedido do Diego, 15/12/2026): título ou logo só entram sobre o véu do DS (grafite #121317 a 63%, opacity.op-scrim), na área do produto, durante a cena indicada (ou 'dur' s do início dela); fora delas o app aparece limpo, só com a legenda. Nada sobre o Diego em tela cheia. Textos sem contorno, só a sombra de texto do DS (Legendas, 3.1). Tamanhos (DS V2): gancho em TIPO.h1 128 px e TIPO.display 168 px na linha 'PRO MUSE'; títulos e rótulos em TIPO.h2 80 px. A versão 'gancho_dividido' só muda o layout do corte 01. mascote (pedido do Diego, 15/12/2026): o Jolly, mascote do Muse, recortado da gravação de tela do app (public/img/muse_mascote.png), salta no gancho quando ele diz 'Muse' e fica até o fim da cena; x, y = centro e d = diâmetro em px.",
+ "antes": 0.06,
+ "seam_y": 1150,
+ "diego_y": 690,
+ "legenda_y": {
+  "dividida": 1186,
+  "cheia": 1320
+ },
+ "titulo_y": 284,
+ "fim_hold": 1.0,
+ "cenas": [
+  {
+   "id": "01",
+   "corte": "01",
+   "ancora": "T1:Eu",
+   "layout": "cheia",
+   "tela": 1.15,
+   "janela_y": 120,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "origem": [
+    330,
+    720
+   ]
+  },
+  {
+   "id": "02a",
+   "corte": "02",
+   "ancora": "T2:Porque",
+   "layout": "diego",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "origem": [
+    540,
+    760
+   ]
+  },
+  {
+   "id": "02b",
+   "corte": "02",
+   "ancora": "T2:do",
+   "layout": "dividida",
+   "tela": 6.0,
+   "janela_y": 120,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "origem": [
+    540,
+    700
+   ]
+  },
+  {
+   "id": "02c",
+   "corte": "02",
+   "ancora": "T2:achar",
+   "layout": "dividida",
+   "tela": 108.85,
+   "janela_y": 500,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "origem": [
+    540,
+    900
+   ]
+  },
+  {
+   "id": "03a",
+   "corte": "03",
+   "ancora": "T3:Eu",
+   "layout": "dividida",
+   "tela": 8.95,
+   "janela_y": 330,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "origem": [
+    540,
+    700
+   ]
+  },
+  {
+   "id": "03b",
+   "corte": "03",
+   "ancora": "T3:Ele",
+   "layout": "dividida",
+   "tela": 12.95,
+   "janela_y": 330,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "origem": [
+    540,
+    760
+   ]
+  },
+  {
+   "id": "04",
+   "corte": "04",
+   "ancora": "T3:e#1",
+   "layout": "cheia",
+   "tela": 18.0,
+   "janela_y": 0,
+   "zoom": [
+    1.12,
+    1.17
+   ],
+   "origem": [
+    540,
+    980
+   ]
+  },
+  {
+   "id": "05",
+   "corte": "05",
+   "ancora": "T4:E",
+   "layout": "diego",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "origem": [
+    540,
+    760
+   ]
+  },
+  {
+   "id": "06a",
+   "corte": "06",
+   "ancora": "T5:painel",
+   "layout": "cheia",
+   "tela": 49.25,
+   "janela_y": 240,
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "origem": [
+    540,
+    900
+   ]
+  },
+  {
+   "id": "06b",
+   "corte": "06",
+   "ancora": "T5:Vermelho",
+   "layout": "dividida",
+   "tela": 58.75,
+   "janela_y": 720,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "origem": [
+    300,
+    1000
+   ]
+  },
+  {
+   "id": "07",
+   "corte": "07",
+   "ancora": "T6:É",
+   "layout": "dividida",
+   "tela": 62.7,
+   "janela_y": {
+    "de": 250,
+    "para": 720,
+    "t0": 0.55,
+    "t1": 1.25
+   },
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "origem": [
+    300,
+    1000
+   ]
+  },
+  {
+   "id": "08a",
+   "corte": "08",
+   "ancora": "T7:E",
+   "layout": "diego",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "origem": [
+    540,
+    760
+   ]
+  },
+  {
+   "id": "08b",
+   "corte": "08",
+   "ancora": "T7:acessa",
+   "layout": "dividida",
+   "tela": 29.6,
+   "janela_y": 700,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "origem": [
+    540,
+    760
+   ]
+  },
+  {
+   "id": "08c",
+   "corte": "08",
+   "ancora": "T7:reservas",
+   "layout": "dividida",
+   "tela": 93.3,
+   "janela_y": 330,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "origem": [
+    540,
+    760
+   ]
+  },
+  {
+   "id": "09",
+   "corte": "09",
+   "ancora": "T7:e#3",
+   "layout": "cheia",
+   "tela": 105.55,
+   "janela_y": {
+    "de": 380,
+    "para": 520,
+    "t0": 0.0,
+    "t1": 1.1
+   },
+   "zoom": [
+    1.12,
+    1.16
+   ],
+   "origem": [
+    300,
+    900
+   ]
+  },
+  {
+   "id": "10a",
+   "corte": "10",
+   "ancora": "T7:Ainda",
+   "layout": "dividida",
+   "tela": 139.95,
+   "janela_y": 715,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "origem": [
+    540,
+    830
+   ]
+  },
+  {
+   "id": "10b",
+   "corte": "10",
+   "ancora": "T7:e#4",
+   "layout": "dividida",
+   "tela": 87.9,
+   "janela_y": 330,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "origem": [
+    540,
+    760
+   ]
+  },
+  {
+   "id": "11",
+   "corte": "11",
+   "ancora": "T8:Ele",
+   "layout": "diego",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "origem": [
+    540,
+    760
+   ]
+  },
+  {
+   "id": "12",
+   "corte": "12",
+   "ancora": "T9:Comenta",
+   "layout": "cta",
+   "tela": 142.4,
+   "janela_y": 0,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "origem": [
+    540,
+    960
+   ]
+  }
+ ],
+ "titulos": {
+  "gancho": {
+   "tipo": "gancho",
+   "linhas": [
+    {
+     "texto": "ENTREGUEI",
+     "tam": 128,
+     "ancora": "T1:entreguei"
+    },
+    {
+     "texto": "MINHA VIAGEM",
+     "tam": 128,
+     "ancora": "T1:minha"
+    },
+    {
+     "texto": "PRO MUSE",
+     "tam": 168,
+     "ancora": "T1:pro",
+     "cor": "ambar"
+    }
+   ]
+  },
+  "perfil": {
+   "tipo": "titulo",
+   "linhas": [
+    {
+     "texto": "ELE CRIA SEU PERFIL"
+    },
+    {
+     "texto": "DE VIAGENS"
+    }
+   ]
+  },
+  "rotulo01": {
+   "tipo": "rotulo",
+   "numero": "01",
+   "linhas": [
+    {
+     "texto": "COTADO NÃO É PAGO"
+    }
+   ]
+  },
+  "rotulo02": {
+   "tipo": "rotulo",
+   "numero": "02",
+   "linhas": [
+    {
+     "texto": "NADA FICA SOLTO"
+    }
+   ]
+  },
+  "rotulo03": {
+   "tipo": "rotulo",
+   "numero": "03",
+   "linhas": [
+    {
+     "texto": "TUDO NUM LUGAR SÓ"
+    }
+   ]
+  },
+  "monitora": {
+   "tipo": "titulo",
+   "linhas": [
+    {
+     "texto": "ELE MONITORA"
+    },
+    {
+     "texto": "E ORGANIZA"
+    }
+   ]
+  },
+  "_tam": {
+   "titulo": 80,
+   "rotulo": 80
+  }
+ },
+ "cta": {
+  "rotulo": "COMENTA",
+  "destino": "MUSE",
+  "entrada_ms": 120
+ },
+ "legenda": {
+  "max_chars": 24,
+  "max_palavras": 4
+ },
+ "sons": {
+  "keen": {
+   "arquivo": "../../design-system/sons/externos/keen.wav",
+   "pico_s": 0.96,
+   "no_corte": "02a",
+   "rel_db": -6
+  },
+  "logo": {
+   "arquivo": "../../design-system/sons/externos/PDX_swish.wav",
+   "rel_db": -6
+  },
+  "clack": {
+   "arquivo": "../../design-system/sons/PD_clack_v1.wav",
+   "rel_db": -6,
+   "depois_da_entrada_ms": 280
+  },
+  "mascote": {
+   "arquivo": "../../design-system/sons/externos/PDX_swish.wav",
+   "rel_db": -6
+  }
+ },
+ "sobreposicoes": [
+  {
+   "titulo": "gancho",
+   "cena": "01"
+  },
+  {
+   "mascote": {
+    "de": "T1:Muse",
+    "cena": "01",
+    "x": 806,
+    "y": 590,
+    "d": 250
+   }
+  },
+  {
+   "logo": {
+    "de": "T3:Muse",
+    "ate": "T3:Ele"
+   }
+  },
+  {
+   "titulo": "perfil",
+   "cena": "03b"
+  },
+  {
+   "titulo": "rotulo01",
+   "cena": "06a",
+   "dur": 1.6
+  },
+  {
+   "titulo": "rotulo02",
+   "cena": "07",
+   "dur": 1.6
+  },
+  {
+   "titulo": "rotulo03",
+   "cena": "08b"
+  },
+  {
+   "titulo": "monitora",
+   "cena": "10a"
+  }
+ ]
+}

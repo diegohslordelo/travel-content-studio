@@ -1,0 +1,124 @@
+{
+  "_doc": "Decupagem da gravação do Diego (fonte/diego.mp4, 9 tomadas já juntadas por ele). Corta SÓ entre tomadas: cada tomada entra inteira, da 1ª à última palavra, com folga curta (pre/pos). Tempos em segundos do arquivo-fonte. corte_video = junção das tomadas detectada na imagem; fala = início/fim da voz pela energia 120–4.000 Hz (limiar −50 dB). O texto é a fala gravada (Whisper large-v3 conferido com wav2vec2): não é o roteiro do plano.",
+  "fps": 30,
+  "pre": 0.07,
+  "pos": 0.1,
+  "tomadas": [
+    {
+      "id": "T1",
+      "corte_video": [
+        0.0,
+        9.133
+      ],
+      "fala": [
+        2.98,
+        6.5
+      ],
+      "texto": "Eu entreguei minha viagem pro Muse e não acreditei no que ele fez sozinho."
+    },
+    {
+      "id": "T2",
+      "corte_video": [
+        9.133,
+        20.133
+      ],
+      "fala": [
+        10.16,
+        17.47
+      ],
+      "texto": "Porque montar roteiro com IA é fácil. Difícil é você saber do quanto você cotou, o que você já pagou, achar os ingressos no e-mail e não tomar um susto com a fatura do cartão."
+    },
+    {
+      "id": "T3",
+      "corte_video": [
+        20.133,
+        33.233
+      ],
+      "fala": [
+        21.71,
+        30.43
+      ],
+      "texto": "Eu transformei o Muse, o agente pessoal de IA da Meta, no meu gestor de viagens. Ele te entrevista, cria o seu perfil e depois faz tudo baseado no seu estilo, ritmo e bolso."
+    },
+    {
+      "id": "T4",
+      "corte_video": [
+        33.233,
+        37.767
+      ],
+      "fala": [
+        33.77,
+        35.1
+      ],
+      "texto": "E o melhor é que é gratuito, tá?"
+    },
+    {
+      "id": "T5",
+      "corte_video": [
+        37.767,
+        50.167
+      ],
+      "fala": [
+        40.4,
+        47.53
+      ],
+      "texto": "Ele monta um painel com tudo o que você precisa pro seu destino de viagem. Vermelho é o que falta cotar, amarelo é o que você já cotou e o verde é o que já pagou."
+    },
+    {
+      "id": "T6",
+      "corte_video": [
+        50.167,
+        56.3
+      ],
+      "fala": [
+        51.25,
+        53.7
+      ],
+      "texto": "É muito simples, cotação de um lado e gasto real do outro."
+    },
+    {
+      "id": "T7",
+      "corte_video": [
+        56.3,
+        70.267
+      ],
+      "fala": [
+        56.5,
+        67.49
+      ],
+      "texto": "E o diferencial é que com sua permissão ele acessa seu e-mail e pega todas as reservas de passagem, hospedagem, passeio e deixa em um lugar só. Ainda monitora as alterações e te avisa se você esqueceu de algo que estava planejado."
+    },
+    {
+      "id": "T8",
+      "corte_video": [
+        70.267,
+        77.6
+      ],
+      "fala": [
+        70.65,
+        75.06
+      ],
+      "texto": "Ele não decide a viagem para você. Ele tira a parte chata pra você viajar bem sem gastar à toa."
+    },
+    {
+      "id": "T9",
+      "corte_video": [
+        77.6,
+        84.367
+      ],
+      "fala": [
+        77.92,
+        81.33
+      ],
+      "texto": "Comenta Muse que eu te mando prompt para você também ter o seu gestor de viagens."
+    }
+  ],
+  "fora": "Ruídos curtos entre tomadas (cliques, sem palavra; o Whisper só 'alucina' Tchau neles): 1,02 s · 1,91 s · 36,56 s · 50,28 s · 75,69 s · 76,12 s.",
+  "audio": {
+    "passa_alta_hz": 70,
+    "afftdn": "afftdn=nr=8:nf=-58:tn=1",
+    "lufs_master": -14.0,
+    "pico_dbtp": -1.0,
+    "emenda_ms": 12
+  }
+}
