@@ -1,0 +1,83 @@
+# Legenda do post · Reel "Ah, mas Florença é muito cara..." · REV1 (15/12/2026)
+
+Mesmo modelo de Amsterdam (`reels/amsterdam-gratis/legenda_post.md`, branch `claude/kind-ritchie-xkru1r`):
+- **Teste:** é um Reel de teste, e a legenda pede para **seguir** e **salvar**. Foge da regra de CTA único (`docs/referencia-conteudo-instagram.md`, 3.4), por decisão do Diego para os Reels de teste.
+- **Hashtags:** no máximo 5 no Instagram e 3 no Shorts.
+- **Lista:** bate com os cortes da REV1 (`rev1/QA_REV1.md`), na ordem do vídeo, com o mesmo "(por fora)".
+- **Comida:** fica fora até o Diego mandar o preço real da pizza (IMG_5658). Quando entrar, acrescentar o bloco "E pra comer sem gastar muito:" com o valor.
+- **Loggia dei Lanzi:** desde 23/01/2026 pede ingresso gratuito retirado no local (Uffizi). Continua 0 euros.
+
+## Instagram · versão com lista
+
+```
+Ir pra Florença é muito caro? Nem sempre. 👀
+
+10 lugares de Florença que dá pra ver sem pagar nada:
+• Duomo de Florença
+• Ponte Vecchio
+• Piazza della Signoria
+• Duomo por dentro
+• Loggia dei Lanzi
+• Pôr do sol no Arno
+• Campanário de Giotto (por fora)
+• Rampas do Poggi
+• Palazzo Vecchio (por fora)
+• Piazzale Michelangelo
+
+0 euros em todos. 💸
+
+💾 Salva esse vídeo pra montar o seu roteiro.
+➡️ Segue @primeirodiaem pra chegar sabendo quanto custa, o que evitar e o que vale a pena.
+
+📍 Florença, Itália
+
+#florenca #viagemeuropa #viagembarata #dicasdeviagem #primeirodia
+```
+
+## Instagram · versão simples
+
+```
+Isso é só um pedacinho de Florença. 🇮🇹
+E quase tudo isso é de graça.
+
+Segue @primeirodiaem: eu posto dicas de viagem, quanto custa de verdade e o que vale a pena. ✈️
+
+📍 Florença, Itália
+
+#florenca #viagemeuropa #viagembarata #dicasdeviagem #primeirodia
+```
+
+## YouTube Shorts
+
+Título com até 100 caracteres e 3 hashtags (`docs/FORMATOS_REELS.md`, 8). No YouTube, "seguir" vira inscrever-se no canal.
+
+Título (59 caracteres):
+
+```
+Ir pra Florença é muito caro? 10 lugares pra ver de graça 💸
+```
+
+Descrição:
+
+```
+Ir pra Florença é muito caro? Nem sempre. 👀
+
+10 lugares que dá pra ver sem pagar nada:
+• Duomo de Florença
+• Ponte Vecchio
+• Piazza della Signoria
+• Duomo por dentro
+• Loggia dei Lanzi
+• Pôr do sol no Arno
+• Campanário de Giotto (por fora)
+• Rampas do Poggi
+• Palazzo Vecchio (por fora)
+• Piazzale Michelangelo
+
+0 euros em todos. 💸
+
+💾 Salva esse Short pra montar o seu roteiro.
+🔔 Se inscreve no canal pra chegar sabendo quanto custa, o que evitar e o que vale a pena.
+
+#florenca #viagemeuropa #dicasdeviagem
+```
