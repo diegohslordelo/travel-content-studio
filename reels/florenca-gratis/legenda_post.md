@@ -1,9 +1,9 @@
-# Legenda do post · Reel "Ah, mas Florença é muito cara..." · REV1 (15/12/2026)
+# Legenda do post · Reel "Ah, mas Florença é muito cara..." · REV3 (15/12/2026)
 
 Mesmo modelo de Amsterdam (`reels/amsterdam-gratis/legenda_post.md`, branch `claude/kind-ritchie-xkru1r`):
 - **Teste:** é um Reel de teste, e a legenda pede para **seguir** e **salvar**. Foge da regra de CTA único (`docs/referencia-conteudo-instagram.md`, 3.4), por decisão do Diego para os Reels de teste.
 - **Hashtags:** no máximo 5 no Instagram e 3 no Shorts.
-- **Lista:** bate com os cortes da REV1 (`rev1/QA_REV1.md`), na ordem do vídeo, com o mesmo "(por fora)".
+- **Lista:** bate com os cortes da REV3 (`rev3/QA_REV3.md`), na ordem do vídeo, com o mesmo "(por fora)". Na REV3 o último lugar passou a ser o pôr do sol na Piazzale Michelangelo.
 - **Comida:** fica fora até o Diego mandar o preço real da pizza (IMG_5658). Quando entrar, acrescentar o bloco "E pra comer sem gastar muito:" com o valor.
 - **Loggia dei Lanzi:** desde 23/01/2026 pede ingresso gratuito retirado no local (Uffizi). Continua 0 euros.
 
@@ -22,7 +22,7 @@ Ir pra Florença é muito caro? Nem sempre. 👀
 • Campanário de Giotto (por fora)
 • Rampas do Poggi
 • Palazzo Vecchio (por fora)
-• Piazzale Michelangelo
+• Pôr do sol na Piazzale Michelangelo
 
 0 euros em todos. 💸
 
@@ -72,7 +72,7 @@ Ir pra Florença é muito caro? Nem sempre. 👀
 • Campanário de Giotto (por fora)
 • Rampas do Poggi
 • Palazzo Vecchio (por fora)
-• Piazzale Michelangelo
+• Pôr do sol na Piazzale Michelangelo
 
 0 euros em todos. 💸
 
