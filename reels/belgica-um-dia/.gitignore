@@ -1,2 +1,4 @@
 # Derivados regeneráveis pelo pipeline (scripts/preparar.py e scripts/reel.py): voz decupada, efeitos e trechos do acervo
 public/
+# Vídeos da REV1: o push com Git LFS foi recusado em 17/12/2026 (cota de LFS esgotada). Ficam fora do git até a cota ser aumentada (ver rev1/QA_REV1.md)
+rev1/*.mp4
