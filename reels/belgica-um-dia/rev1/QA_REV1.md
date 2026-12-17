@@ -2,6 +2,8 @@
 
 **Entrega:** `rev1/reel_belgica-um-dia_rev1.mp4` (1080 × 1920, 30 qps, 53,0 s, −14,1 LUFS, pico −1,4 dBTP), prévia leve `rev1/reel_belgica-um-dia_rev1_previa.mp4` e capa `rev1/capa_belgica-um-dia_rev1.jpg` (o gancho completo). Sem música: o Diego coloca no app.
 
+> **Os .mp4 não estão no git:** o push com Git LFS foi recusado em 17/12/2026 ("This repository exceeded its LFS budget"). O vídeo foi entregue direto na conversa. Para versionar, o dono da conta precisa aumentar a cota de LFS no GitHub; depois é só `git add` dos dois .mp4 desta pasta.
+
 **Formato:** Narrado (Trello, formato 04). A voz é a que o Diego gravou no quarto (pasta "Um dia" do Drive, 13 arquivos) e as imagens são da viagem: Bruxelas em 15/03/2026 e Bruges em 16/03/2026. O padrão de edição é o de 19/11/2026 (CLAUDE.md, 12). O DS V2 entra só no CTA (CLAUDE.md, 6).
 
 ## 1. A voz: do jeito que o Diego gravou
