@@ -1,0 +1,481 @@
+{
+ "nota": "Cenas ancoradas nas palavras ('fala:palavra', '#n' = n-ésima ocorrência na fala, ± segundos). Cada cena vai até o início da seguinte; alvo de 2 a 3 s (Narrado, Trello). 'video' = acervo do Diego (fonte, entrada em s no bruto, foco x/y do recorte 9:16, zoom do recorte). Escolha das imagens pelas folhas de contato do Drive e pelo tremor medido (scripts/estabilidade.py). 'entrada': transição motivada (chicote = troca de cidade, Bruxelas → Bruges). Sem música (o Diego coloca no app).",
+ "gancho": {
+  "topo": 300,
+  "fim": "f02:E-0.08",
+  "linhas": [
+   {
+    "texto": "SE VOCÊ SÓ TEM",
+    "tam": 140,
+    "em": "0"
+   },
+   {
+    "texto": "UM DIA NA BÉLGICA,",
+    "tam": 118,
+    "em": "f01:um-0.04"
+   },
+   {
+    "texto": "NÃO PASSE ELE",
+    "tam": 150,
+    "em": "f01:não-0.04"
+   },
+   {
+    "texto": "EM BRUXELAS.",
+    "tam": 160,
+    "em": "f01:em-0.04",
+    "cor": "ambar"
+   }
+  ],
+  "nota": "Como o gancho da Grand-Place: Anton, x 72, uma linha por vez na palavra; o texto é a fala gravada. Larguras (fontTools): 829, 862, 818 e 846 px (≤ 872)."
+ },
+ "passos": [
+  {
+   "texto": "PASSO 1",
+   "em": "f05:Primeiro-0.04",
+   "ate": "f06:Passo-0.06"
+  },
+  {
+   "texto": "PASSO 2",
+   "em": "f06:Passo-0.04",
+   "ate": "f07:E-0.06"
+  },
+  {
+   "texto": "PASSO 3",
+   "em": "f07:passo-0.04",
+   "ate": "f10:Por-0.06"
+  },
+  {
+   "texto": "POR FIM",
+   "em": "f10:Por-0.04",
+   "ate": "f11:E-0.06"
+  }
+ ],
+ "transicoes": {
+  "queda": 0.3,
+  "chicote": 0.24
+ },
+ "cta": {
+  "ini": "f13:Se-0.06",
+  "entrada": "f13:segue-0.12",
+  "rotulo": "SEGUE O PERFIL",
+  "destino": "@PRIMEIRODIAEM"
+ },
+ "sons": [
+  {
+   "som": "keen",
+   "em": "f02:E-0.08",
+   "alinhar": "pico",
+   "rel_db": -6,
+   "nota": "som do fim do gancho (regra do Diego de 01/11/2026): pico no corte para a 1ª cena depois do gancho"
+  },
+  {
+   "som": "PDX_swish",
+   "em": "f04:O-0.18",
+   "alinhar": "pico",
+   "rel_db": -6,
+   "nota": "chicote da troca de cidade (Bruxelas → Bruges), pico no meio do movimento"
+  }
+ ],
+ "cenas": [
+  {
+   "id": "gancho_prefeitura",
+   "ini": "0",
+   "video": {
+    "fonte": "IMG_2191",
+    "in": 0.2,
+    "foco": [
+     0.62,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.06
+   ],
+   "nota": "Hôtel de Ville da Grand-Place de dia (15/03, 13h32), a câmera desce da torre: a imagem mais forte de Bruxelas sob o 'não passe ele em Bruxelas'"
+  },
+  {
+   "id": "grand_place_noite",
+   "ini": "f02:E-0.08",
+   "video": {
+    "fonte": "IMG_2411",
+    "in": 0.0,
+    "foco": [
+     0.42,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'aproveita a noite para conhecer uma das praças': a Grand-Place iluminada (15/03, 20h38). Só o trecho nítido (0–1,8 s); depois o plano gira e borra (nitidez medida, Laplaciano)"
+  },
+  {
+   "id": "grand_place_dia_pan",
+   "ini": "f02:mais-0.06",
+   "video": {
+    "fonte": "IMG_2190",
+    "in": 4.0,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'mais bonitas do mundo que fica em Bruxelas, a Grand-Place': a panorâmica de dia chegando ao Hôtel de Ville (15/03, 13h32); o plano da noite borra depois de 2,3 s e não há outro plano nítido da praça à noite"
+  },
+  {
+   "id": "maison_du_roi",
+   "ini": "f03:Eu-0.06",
+   "video": {
+    "fonte": "IMG_2213",
+    "in": 0.3,
+    "foco": [
+     0.46,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'Eu passei um dia lá': Maison du Roi, Grand-Place de dia (15/03)"
+  },
+  {
+   "id": "galeries_royales",
+   "ini": "f03:tivesse-0.05",
+   "video": {
+    "fonte": "IMG_2245",
+    "in": 0.6,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'se eu tivesse só esse dia, eu não faria assim': Galeries Royales Saint-Hubert (15/03, 14h52)"
+  },
+  {
+   "id": "bruges_cartao_postal",
+   "ini": "f04:O-0.06",
+   "video": {
+    "fonte": "IMG_4128",
+    "in": 4.2,
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.08
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'O dia é de Bruges': barco no canal com o Belfort ao fundo (16/03). Chicote: troca de cidade",
+   "entrada": "chicote"
+  },
+  {
+   "id": "mont_des_arts",
+   "ini": "f05:Primeiro-0.06",
+   "video": {
+    "fonte": "IMG_2265",
+    "in": 0.0,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'dorme em Bruxelas, perto da Estação Central': jardim do Mont des Arts (15/03, 16h22), a ~300 m da Estação Central (GPS 50,8441; 4,3563)"
+  },
+  {
+   "id": "maquina_bilhete",
+   "ini": "f06:Passo-0.06",
+   "video": {
+    "fonte": "IMG_2417",
+    "in": 1.5,
+    "foco": [
+     0.56,
+     0.5
+    ],
+    "zoom": 1.25
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'Pegue um trem para Bruges': a máquina da SNCB na Bruxelles-Central (16/03, 09h44), resumo da compra Bruxelles-Central → Brugge"
+  },
+  {
+   "id": "trem",
+   "ini": "f06:18-0.0",
+   "video": {
+    "fonte": "IMG_4244",
+    "in": 0.8,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'Custa 18 euros e dura só 1 hora de viagem': a janela do trem, campo verde"
+  },
+  {
+   "id": "bruges_parque_canal",
+   "ini": "f07:E-0.06",
+   "video": {
+    "fonte": "IMG_2422",
+    "in": 0.3,
+    "foco": [
+     0.45,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'passo 3 é aproveitar a cidade. Em 20 minutos': o canal no parque entre a estação e o centro de Bruges, no caminho a pé que eles fizeram (16/03, 11h11)"
+  },
+  {
+   "id": "markt",
+   "ini": "f07:está-0.06",
+   "video": {
+    "fonte": "IMG_2448",
+    "in": 0.4,
+    "foco": [
+     0.45,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'a principal praça da cidade, a Marketplace': as casas coloridas do Markt (16/03)"
+  },
+  {
+   "id": "waffle",
+   "ini": "f08:Não-0.06",
+   "video": {
+    "fonte": "IMG_2431",
+    "in": 0.6,
+    "foco": [
+     0.45,
+     0.55
+    ],
+    "zoom": 1.2
+   },
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "nota": "'o melhor waffle do mundo': o waffle com a bandeira da Bélgica (16/03)"
+  },
+  {
+   "id": "chez_albert",
+   "ini": "f08:no-0.06",
+   "video": {
+    "fonte": "IMG_2432",
+    "in": 0.4,
+    "foco": [
+     0.3,
+     0.42
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'no Chez Albert': a fachada com o letreiro Chez Albert"
+  },
+  {
+   "id": "batata_frita",
+   "ini": "f09:a-0.06",
+   "video": {
+    "fonte": "IMG_2612",
+    "in": 0.0,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "nota": "'a melhor batata frita que comi na vida no Fritbar' (16/03, 14h03)"
+  },
+  {
+   "id": "canal_estreito",
+   "ini": "f10:Por-0.06",
+   "video": {
+    "fonte": "IMG_4133",
+    "in": 1.0,
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.06
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'você vai se perder nos canais' (16/03)"
+  },
+  {
+   "id": "minnewater_castelinho",
+   "ini": "f10:medieval-0.06",
+   "video": {
+    "fonte": "IMG_4218",
+    "in": 4.0,
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.1
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'cidade medieval que foi tirada direto do conto de fadas': o lago do Minnewater e o castelinho (16/03)"
+  },
+  {
+   "id": "trem_volta",
+   "ini": "f10:e-0.12",
+   "video": {
+    "fonte": "IMG_4244",
+    "in": 4.6,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'e voltar para a capital no final de tarde': o trem (outro trecho do mesmo plano)"
+  },
+  {
+   "id": "manneken_nicho",
+   "ini": "f11:E-0.06",
+   "video": {
+    "fonte": "IMG_2254",
+    "in": 0.2,
+    "foco": [
+     0.5,
+     0.55
+    ],
+    "zoom": 1.22
+   },
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "nota": "'a estátua do menino mais famoso da cidade': o nicho do Manneken Pis (15/03, 16h09)"
+  },
+  {
+   "id": "manneken_perto",
+   "ini": "f11:o-0.06",
+   "video": {
+    "fonte": "IMG_2253",
+    "in": 0.2,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'o Manneken Pis': de perto (vestido de azul)"
+  },
+  {
+   "id": "canal_torre",
+   "ini": "f12:Ou-0.06",
+   "video": {
+    "fonte": "IMG_4131",
+    "in": 0.5,
+    "foco": [
+     0.5,
+     0.5
+    ],
+    "zoom": 1.12
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'Ou seja, se organizar direitinho': canal com a torre da Onze-Lieve-Vrouwekerk (16/03)"
+  },
+  {
+   "id": "belfort",
+   "ini": "f12:tirar-0.0",
+   "video": {
+    "fonte": "IMG_2440",
+    "in": 0.6,
+    "foco": [
+     0.5,
+     0.45
+    ],
+    "zoom": 1.22
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'tirar o máximo proveito do seu dia na Bélgica': o Belfort (16/03)"
+  },
+  {
+   "id": "barco_canal",
+   "ini": "f13:Se-0.06",
+   "video": {
+    "fonte": "IMG_2591",
+    "in": 3.0,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'Se você gosta de dicas de viagem': barco chegando no canal (16/03)"
+  },
+  {
+   "id": "rozenhoedkaai_cta",
+   "ini": "f13:segue-0.06",
+   "video": {
+    "fonte": "IMG_2490",
+    "in": 4.1,
+    "foco": [
+     0.6,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "CTA (DS V2): Rozenhoedkaai com o Belfort, fundo calmo para a placa"
+  }
+ ]
+}

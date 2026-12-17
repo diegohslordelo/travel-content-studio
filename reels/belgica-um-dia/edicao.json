@@ -1,0 +1,195 @@
+{
+ "reel": "belgica-um-dia",
+ "titulo": "Se você só tem um dia na Bélgica, não passe ele em Bruxelas",
+ "formato": "Narrado (Trello, formato 04): a voz do Diego gravada no quarto (dez/2026) sobre imagens da viagem (Bruxelas 15/03/2026 e Bruges 16/03/2026)",
+ "fps": 30,
+ "nota": "Tempos em segundos do arquivo de voz (fonte/voz/voz_NN.m4a). Entrada 0,05 s antes do início da voz e saída 0,10 s depois do fim (scripts/segmentar.py). Nenhum bloco tem pausa interna acima de 0,11 s: nada é cortado dentro das falas. Pedido do Diego: manter as gravações na ordem e do jeito que ele fez, sem cortar uma palavra. A voz nunca é acelerada. O texto de cada bloco é a fala gravada (Whisper large-v3), com a grafia certa dos nomes.",
+ "fontes_drive": {
+  "pasta_voz": "Pasta 'Um dia' (1Z7ebXj7FPT-MOsCCQwEHaywMQyNE5zVr); 13 arquivos .m4a ('Praça Ernesto Lebram', '… 2' a '… 13'), baixados como fonte/voz/voz_01..13.m4a",
+  "voz_01": "1jQvADq1lhyx3oLDStmszIt4zA-P0hqU3",
+  "voz_02": "1-5BjTKEvfdM2IW88d4fMrfLRlx8w2Qcw",
+  "voz_03": "1IOz1dO3tl4T0LK8Mk7c76PZzeuFIPHow",
+  "voz_04": "1NCwV68hmkHIyPRvAU674Dx_e1E8xQGxT",
+  "voz_05": "12hdZcnc0hwjIUivslz4t_ySfPzxNU8IM",
+  "voz_06": "1dkGws4E-9GIDXA4eLBxc_x-pCMWxr2Ef",
+  "voz_07": "1cLciwuyG_1P2xy59tb1jSoq3cLgYAili",
+  "voz_08": "1fklQ2NgqFv9aiKglxvdPSGiQg_IytRnL",
+  "voz_09": "1vIOXJpPycqXDvAI9D2OFRjZe1Dvc3fBb",
+  "voz_10": "1uizCiJujUnKDx6yhUmecoG8Yo5pXKU-m",
+  "voz_11": "1Al3I4eT-ZAZ_9oDRwNVEc-p9zY1ltLQd",
+  "voz_12": "1FgIOOaAf_GcYlu5k4B07VoogyRdDBHDc",
+  "voz_13": "14ZzkvvqseJAPSxfVd1GupuJZyHBiM-DY",
+  "pasta_clipes": "Youtube/Bruxelas (14wTdZ0qoIUBcu4qQyeisfLwvtsXbRnSh), Youtube/Bruges (1rrIxt1b40az7Jpe0_au3V1ZHDRbK-8JZ) e a pasta dos verticais de Bruges (1Easq6Jb6rjQ3Iki_2Vgef5gRl96WesZi); IDs em cenas.json"
+ },
+ "audio": {
+  "passa_alta_hz": 70,
+  "afftdn": "afftdn=nr=8:nf=-58:tn=1",
+  "fade_in_ms": 10,
+  "fade_out_ms": 30
+ },
+ "cauda_s": 1.6,
+ "falas": [
+  {
+   "id": "f01",
+   "bloco": "1 · gancho",
+   "fonte": "voz_01",
+   "trechos": [
+    [
+     0.62,
+     3.61
+    ]
+   ],
+   "texto": "Se você só tem um dia na Bélgica, não passe ele em Bruxelas.",
+   "nota": "Gancho inteiro, sem corte. Saída 0,15 s depois do fim da voz (e não 0,10): a pausa entre o gancho e a fala 2 fica em ~0,20 s, onde o keen tem o pico e a imagem sai do gancho."
+  },
+  {
+   "id": "f02",
+   "bloco": "2 · noite em Bruxelas",
+   "fonte": "voz_02",
+   "trechos": [
+    [
+     0.46,
+     5.21
+    ]
+   ],
+   "texto": "E aí aproveita a noite para conhecer uma das praças mais bonitas do mundo que fica em Bruxelas, a Grand-Place."
+  },
+  {
+   "id": "f03",
+   "bloco": "3 · experiência",
+   "fonte": "voz_03",
+   "trechos": [
+    [
+     0.69,
+     4.75
+    ]
+   ],
+   "texto": "Eu passei um dia lá e eu te digo que se eu tivesse só esse dia, eu não faria assim."
+  },
+  {
+   "id": "f04",
+   "bloco": "4 · virada",
+   "fonte": "voz_04",
+   "trechos": [
+    [
+     0.63,
+     3.44
+    ]
+   ],
+   "texto": "O dia é de Bruges e eu vou te dar o passo a passo pra isso.",
+   "nota": "Falado 'Brujas' (grafia espanhola); a legenda usa Bruges, como nas falas 6 e no resto do perfil."
+  },
+  {
+   "id": "f05",
+   "bloco": "5 · passo 1",
+   "fonte": "voz_05",
+   "trechos": [
+    [
+     0.65,
+     3.24
+    ]
+   ],
+   "texto": "Primeiro, dorme em Bruxelas, perto da Estação Central."
+  },
+  {
+   "id": "f06",
+   "bloco": "6 · passo 2",
+   "fonte": "voz_06",
+   "trechos": [
+    [
+     0.69,
+     4.68
+    ]
+   ],
+   "texto": "Passo 2. Pegue um trem para Bruges. Custa 18 euros e dura só 1 hora de viagem.",
+   "nota": "'Custa 18 euros': valor dito pelo Diego, A CONFIRMAR com o registro de custos (QA_REV1, ponto 1)."
+  },
+  {
+   "id": "f07",
+   "bloco": "7 · passo 3",
+   "fonte": "voz_07",
+   "trechos": [
+    [
+     0.74,
+     6.13
+    ]
+   ],
+   "texto": "E passo 3 é aproveitar a cidade. Em 20 minutos você está a pé da principal praça da cidade, a Marketplace."
+  },
+  {
+   "id": "f08",
+   "bloco": "8 · waffle",
+   "fonte": "voz_08",
+   "trechos": [
+    [
+     0.59,
+     3.48
+    ]
+   ],
+   "texto": "Não deixe de comer o melhor waffle do mundo no Chez Albert.",
+   "nota": "Falado 'Chez Albert' (Whisper ouviu 'Shellbert'): Chez Albert, Breidelstraat, Bruges; o waffle com a bandeira da Bélgica (IMG_2431, 16/03/2026)."
+  },
+  {
+   "id": "f09",
+   "bloco": "9 · batata frita",
+   "fonte": "voz_09",
+   "trechos": [
+    [
+     0.84,
+     4.06
+    ]
+   ],
+   "texto": "E lá também tem a melhor batata frita que comi na vida no Fritbar.",
+   "nota": "Falado 'Frit Bar'/'Fritz Bar'; a casa é a Fritbar (Katelijnestraat 3, Bruges), pelo GPS dos clipes (51,2037; 3,2246) e pela fala do acervo (IMG_2634: 'Tá aí, frit bar')."
+  },
+  {
+   "id": "f10",
+   "bloco": "10 · canais e volta",
+   "fonte": "voz_10",
+   "trechos": [
+    [
+     0.63,
+     6.97
+    ]
+   ],
+   "texto": "Por fim, você vai se perder nos canais da cidade medieval que foi tirada direto do conto de fadas e voltar para a capital no final de tarde."
+  },
+  {
+   "id": "f11",
+   "bloco": "11 · Manneken Pis",
+   "fonte": "voz_11",
+   "trechos": [
+    [
+     0.5,
+     5.05
+    ]
+   ],
+   "texto": "E a estátua do menino mais famoso da cidade, o Manneken Pis, fica só 5 minutos andando.",
+   "nota": "Falado 'Manneken Pis' (Whisper: 'Mannequin Peace'). 'A cidade' aqui é Bruxelas (a capital, da fala anterior)."
+  },
+  {
+   "id": "f12",
+   "bloco": "12 · fechamento",
+   "fonte": "voz_12",
+   "trechos": [
+    [
+     0.45,
+     4.73
+    ]
+   ],
+   "texto": "Ou seja, se organizar direitinho você consegue tirar o máximo proveito do seu dia na Bélgica."
+  },
+  {
+   "id": "f13",
+   "bloco": "13 · CTA",
+   "fonte": "voz_13",
+   "trechos": [
+    [
+     0.38,
+     3.92
+    ]
+   ],
+   "texto": "Se você gosta de dicas de viagem, aproveita e segue esse perfil para não perder nada."
+  }
+ ]
+}
