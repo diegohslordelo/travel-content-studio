@@ -62,13 +62,6 @@
  },
  "sons": [
   {
-   "som": "keen",
-   "em": "f03:Eu-0.06",
-   "alinhar": "pico",
-   "rel_db": -6,
-   "nota": "som do fim do gancho (regra do Diego de 01/11/2026): pico no corte para a 1ª cena depois do gancho"
-  },
-  {
    "som": "PDX_swish",
    "em": "f04:O-0.18",
    "alinhar": "pico",
@@ -477,5 +470,6 @@
    ],
    "nota": "CTA (DS V2): Rozenhoedkaai com o Belfort, fundo calmo para a placa"
   }
- ]
+ ],
+ "nota_sons": "REV3 (pedido do Diego, 17/12/2026: 'Tire o keen'): sem o keen no fim do gancho, só neste Reel. A regra geral (CLAUDE.md, 12) não muda."
 }
