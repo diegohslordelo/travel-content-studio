@@ -40,19 +40,7 @@
     ]
    ],
    "texto": "Se você só tem um dia na Bélgica, não passe ele em Bruxelas.",
-   "nota": "Gancho inteiro, sem corte. Saída 0,15 s depois do fim da voz (e não 0,10): a pausa entre o gancho e a fala 2 fica em ~0,20 s, onde o keen tem o pico e a imagem sai do gancho."
-  },
-  {
-   "id": "f02",
-   "bloco": "2 · noite em Bruxelas",
-   "fonte": "voz_02",
-   "trechos": [
-    [
-     0.46,
-     5.21
-    ]
-   ],
-   "texto": "E aí aproveita a noite para conhecer uma das praças mais bonitas do mundo que fica em Bruxelas, a Grand-Place."
+   "nota": "Gancho inteiro, sem corte. Saída 0,15 s depois do fim da voz: a pausa entre o gancho e a fala seguinte (desde a REV2, a gravação 3) fica em ~0,20 s, onde o keen tem o pico e a imagem sai do gancho."
   },
   {
    "id": "f03",
@@ -153,6 +141,19 @@
     ]
    ],
    "texto": "Por fim, você vai se perder nos canais da cidade medieval que foi tirada direto do conto de fadas e voltar para a capital no final de tarde."
+  },
+  {
+   "id": "f02",
+   "bloco": "2 · noite em Bruxelas",
+   "fonte": "voz_02",
+   "trechos": [
+    [
+     0.46,
+     5.21
+    ]
+   ],
+   "texto": "E aí aproveita a noite para conhecer uma das praças mais bonitas do mundo que fica em Bruxelas, a Grand-Place.",
+   "nota": "REV2 (pedido do Diego, 17/12/2026: 'A parte da grand place, coloque antes da gravação do manneken pis'): a gravação 2 entra entre a 10 (volta para a capital) e a 11 (Manneken Pis). Os ids das falas continuam os números das gravações."
   },
   {
    "id": "f11",

@@ -2,7 +2,7 @@
  "nota": "Cenas ancoradas nas palavras ('fala:palavra', '#n' = n-ésima ocorrência na fala, ± segundos). Cada cena vai até o início da seguinte; alvo de 2 a 3 s (Narrado, Trello). 'video' = acervo do Diego (fonte, entrada em s no bruto, foco x/y do recorte 9:16, zoom do recorte). Escolha das imagens pelas folhas de contato do Drive e pelo tremor medido (scripts/estabilidade.py). 'entrada': transição motivada (chicote = troca de cidade, Bruxelas → Bruges). Sem música (o Diego coloca no app).",
  "gancho": {
   "topo": 300,
-  "fim": "f02:E-0.08",
+  "fim": "f03:Eu-0.06",
   "linhas": [
    {
     "texto": "SE VOCÊ SÓ TEM",
@@ -63,7 +63,7 @@
  "sons": [
   {
    "som": "keen",
-   "em": "f02:E-0.08",
+   "em": "f03:Eu-0.06",
    "alinhar": "pico",
    "rel_db": -6,
    "nota": "som do fim do gancho (regra do Diego de 01/11/2026): pico no corte para a 1ª cena depois do gancho"
@@ -93,40 +93,6 @@
     1.06
    ],
    "nota": "Hôtel de Ville da Grand-Place de dia (15/03, 13h32), a câmera desce da torre: a imagem mais forte de Bruxelas sob o 'não passe ele em Bruxelas'"
-  },
-  {
-   "id": "grand_place_noite",
-   "ini": "f02:E-0.08",
-   "video": {
-    "fonte": "IMG_2411",
-    "in": 0.0,
-    "foco": [
-     0.42,
-     0.5
-    ]
-   },
-   "kb": [
-    1.0,
-    1.04
-   ],
-   "nota": "'aproveita a noite para conhecer uma das praças': a Grand-Place iluminada (15/03, 20h38). Só o trecho nítido (0–1,8 s); depois o plano gira e borra (nitidez medida, Laplaciano)"
-  },
-  {
-   "id": "grand_place_dia_pan",
-   "ini": "f02:mais-0.06",
-   "video": {
-    "fonte": "IMG_2190",
-    "in": 4.0,
-    "foco": [
-     0.5,
-     0.5
-    ]
-   },
-   "kb": [
-    1.0,
-    1.03
-   ],
-   "nota": "'mais bonitas do mundo que fica em Bruxelas, a Grand-Place': a panorâmica de dia chegando ao Hôtel de Ville (15/03, 13h32); o plano da noite borra depois de 2,3 s e não há outro plano nítido da praça à noite"
   },
   {
    "id": "maison_du_roi",
@@ -371,6 +337,40 @@
     1.04
    ],
    "nota": "'e voltar para a capital no final de tarde': o trem (outro trecho do mesmo plano)"
+  },
+  {
+   "id": "grand_place_noite",
+   "ini": "f02:E-0.08",
+   "video": {
+    "fonte": "IMG_2411",
+    "in": 0.0,
+    "foco": [
+     0.42,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "nota": "'aproveita a noite para conhecer uma das praças': a Grand-Place iluminada (15/03, 20h38). Só o trecho nítido (0–1,8 s); depois o plano gira e borra (nitidez medida, Laplaciano)"
+  },
+  {
+   "id": "grand_place_dia_pan",
+   "ini": "f02:mais-0.06",
+   "video": {
+    "fonte": "IMG_2190",
+    "in": 4.0,
+    "foco": [
+     0.5,
+     0.5
+    ]
+   },
+   "kb": [
+    1.0,
+    1.03
+   ],
+   "nota": "'mais bonitas do mundo que fica em Bruxelas, a Grand-Place': a panorâmica de dia chegando ao Hôtel de Ville (15/03, 13h32); o plano da noite borra depois de 2,3 s e não há outro plano nítido da praça à noite"
   },
   {
    "id": "manneken_nicho",
