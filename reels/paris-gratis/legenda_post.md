@@ -132,7 +132,7 @@ Vídeo vertical com pontos turísticos de Paris de graça: Torre Eiffel, Arco do
 
 ## YouTube Shorts · com SEO
 
-Título (59 caracteres):
+Título (58 caracteres):
 
 ```
 Paris de graça: 12 pontos turísticos que não custam nada 💸
