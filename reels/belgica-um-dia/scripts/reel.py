@@ -320,6 +320,36 @@ def transferencia(arq):
                           capture_output=True, text=True).stdout.strip()
 
 
+def janela(e, v):
+    """Janela 9:16 de cada quadro da fonte (recorte + estabilização) da cena e: o mesmo cálculo serve ao SDR e ao HDR."""
+    arq = arquivo_clipe(v["fonte"])
+    nq = e["fim_q"] - e["ini_q"] + e["pre_q"]
+    t0 = v["in"] - e["pre_q"] / FPS
+    w, h, fps_src, dur = info_video(arq)
+    if t0 < 0 or t0 + nq / FPS > dur - 0.02:
+        sys.exit(f"{e['id']}: o trecho ({t0:.2f} + {nq / FPS:.2f} s) não cabe no plano {v['fonte']} ({dur:.2f} s): troque a entrada ou a imagem")
+    z = v.get("zoom", 1.10 if w > h else 1.0)
+    if w / h > 9 / 16:
+        ch = h / z; cw = ch * 9 / 16
+    else:
+        cw = w / z; ch = cw * 16 / 9
+    cw, ch = int(cw) // 2 * 2, int(ch) // 2 * 2
+    fx, fy = v.get("foco", [0.5, 0.5])
+    bx = min(max(0, fx * w - cw / 2), w - cw)
+    by = min(max(0, fy * h - ch / 2), h - ch)
+    dur_dec = nq / FPS + 0.1
+    tx, ty = trajetoria(arq, t0, dur_dec, w, h, fps_src, (bx, by, cw, ch))
+    sig = 1.2 * fps_src  # o que oscila em menos de ~1 s é balanço da mão; panorâmica e inclinação lentas ficam
+    rx, ry = tx - suave(tx, sig), ty - suave(ty, sig)
+    if not v.get("estabilizar", True):
+        # plano em que a câmera se aproxima (escala, não deslocamento): a correlação de fase lê a aproximação como
+        # tremor e empurraria a janela; fica o recorte fixo
+        rx, ry = np.zeros_like(rx), np.zeros_like(ry)
+    xs = np.clip(bx + rx, 0, w - cw); ys = np.clip(by + ry, 0, h - ch)
+    resto = float(np.sqrt(np.mean((rx - (xs - bx)) ** 2 + (ry - (ys - by)) ** 2)))
+    return dict(arq=arq, t0=t0, nq=nq, w=w, h=h, fps_src=fps_src, dur=dur, dur_dec=dur_dec, xs=xs, ys=ys, cw=cw, ch=ch, rx=rx, ry=ry, resto=resto)
+
+
 def broll():
     """Cada trecho do acervo vira um vídeo 1080 × 1920 a 30 qps, mudo, com a conversão técnica HLG → SDR (Reinhard, npl 203; sem ajuste de cor), recortado em
     9:16 no foco da cena. Estabilização: a janela 9:16 acompanha o tremor (a trajetória menos a sua média de 1,2 s), dentro
@@ -333,33 +363,10 @@ def broll():
     for e in p["cenas"]:
         if so and e["id"] not in so:
             continue
-        s = c[e["id"]]
-        v = s["video"]
-        arq = arquivo_clipe(v["fonte"])
-        nq = e["fim_q"] - e["ini_q"] + e["pre_q"]
-        t0 = v["in"] - e["pre_q"] / FPS
-        w, h, fps_src, dur = info_video(arq)
-        if t0 < 0 or t0 + nq / FPS > dur - 0.02:
-            sys.exit(f"{e['id']}: o trecho ({t0:.2f} + {nq / FPS:.2f} s) não cabe no plano {v['fonte']} ({dur:.2f} s): troque a entrada ou a imagem")
-        z = v.get("zoom", 1.10 if w > h else 1.0)
-        if w / h > 9 / 16:
-            ch = h / z; cw = ch * 9 / 16
-        else:
-            cw = w / z; ch = cw * 16 / 9
-        cw, ch = int(cw) // 2 * 2, int(ch) // 2 * 2
-        fx, fy = v.get("foco", [0.5, 0.5])
-        bx = min(max(0, fx * w - cw / 2), w - cw)
-        by = min(max(0, fy * h - ch / 2), h - ch)
-        dur_dec = nq / FPS + 0.1
-        tx, ty = trajetoria(arq, t0, dur_dec, w, h, fps_src, (bx, by, cw, ch))
-        sig = 1.2 * fps_src  # o que oscila em menos de ~1 s é balanço da mão; panorâmica e inclinação lentas ficam
-        rx, ry = tx - suave(tx, sig), ty - suave(ty, sig)
-        if not v.get("estabilizar", True):
-            # plano em que a câmera se aproxima (escala, não deslocamento): a correlação de fase lê a aproximação como
-            # tremor e empurraria a janela; fica o recorte fixo
-            rx, ry = np.zeros_like(rx), np.zeros_like(ry)
-        xs = np.clip(bx + rx, 0, w - cw); ys = np.clip(by + ry, 0, h - ch)
-        resto = float(np.sqrt(np.mean((rx - (xs - bx)) ** 2 + (ry - (ys - by)) ** 2)))
+        v = c[e["id"]]["video"]
+        J = janela(e, v)
+        arq, t0, nq, w, h, fps_src, dur, dur_dec, xs, ys, cw, ch, rx, ry, resto = (J[k] for k in
+            ("arq", "t0", "nq", "w", "h", "fps_src", "dur", "dur_dec", "xs", "ys", "cw", "ch", "rx", "ry", "resto"))
         recorta(arq, t0, dur_dec, w, h, fps_src, xs, ys, cw, ch, nq, os.path.join(PUBLIC, "broll", e["id"] + ".mp4"))
         tremor = float(np.sqrt(np.mean(rx ** 2 + ry ** 2)))
         r = {"cena": e["id"], "fonte": v["fonte"], "in": round(t0, 3), "out": round(t0 + nq / FPS, 3), "plano_s": round(dur, 2),
@@ -505,9 +512,189 @@ def conferir():
           + ", ".join(f"{d['cena']}({d['desvio_s']})" for d in desvios if d not in ok))
 
 
+# ---------------------------------------------------------------- HDR: a cor original da filmagem (Diego, 19/12/2026)
+# "Eu quero a cor original que tá lá": as filmagens HLG 10 bits do iPhone (BT.2020, arib-std-b67) não passam por nenhuma
+# conversão de cor (nem Reinhard, nem outro tonemap). Mesmo caminho dos Reels de Roma, Barcelona, Amsterdam e Florença
+# (desde 30/11/2026). Recorte, estabilização (a MESMA janela do SDR, quadro a quadro), aproximação lenta e chicote são
+# refeitos em 10 bits; textos, legenda e placa do DS (SDR, renderizados com alfa no Remotion) entram no HLG pelo
+# mapeamento de referência do ITU-R BT.2408 (branco SDR = 203 nits = 75% do sinal HLG). O plano SDR (IMG_4218, BT.709)
+# entra pelo mesmo mapeamento.
+TAGS_HLG = ["-color_primaries", "bt2020", "-color_trc", "arib-std-b67", "-colorspace", "bt2020nc", "-color_range", "tv"]
+PRORES_HLG = ["-c:v", "prores_ks", "-profile:v", "3", "-pix_fmt", "yuv422p10le", "-vendor", "apl0", *TAGS_HLG]
+X265_HLG = ["-c:v", "libx265", "-preset", "medium", "-crf", "12", "-pix_fmt", "yuv420p10le", "-profile:v", "main10",
+            "-x265-params", "colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc:range=limited:log-level=error",
+            *TAGS_HLG, "-tag:v", "hvc1"]
+SDR_PARA_HLG = "zscale=tin=bt709:min=bt709:pin=bt709:rin=tv:t=arib-std-b67:m=bt2020nc:p=bt2020:r=tv:npl=203"
+HDR = os.path.join(AQUI, "_tmp", "hdr")
+
+
+def recorta_hlg(J, saida):
+    """A janela do SDR (J), aplicada aos planos Y, U e V de 10 bits da fonte, sem conversão de cor."""
+    import cv2
+    arq, w, h = J["arq"], J["w"], J["h"]
+    vf = "format=yuv420p10le" if transferencia(arq) == "arib-std-b67" else f"{SDR_PARA_HLG},format=yuv420p10le"
+    dec = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{J['t0']:.3f}", "-i", arq, "-t", f"{J['dur_dec']:.3f}", "-an", "-vf", vf,
+                            "-f", "rawvideo", "-pix_fmt", "yuv420p10le", "-"], stdout=subprocess.PIPE)
+    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p10le", "-s", "1080x1920", "-r", f"{J['fps_src']:.6f}",
+                            *TAGS_HLG, "-i", "-", "-vf", "fps=30,setsar=1", "-frames:v", str(J["nq"]), *PRORES_HLG, saida], stdin=subprocess.PIPE)
+    ny, nc = w * h, (w // 2) * (h // 2)
+    tam = (ny + 2 * nc) * 2
+    s = J["cw"] / 1080.0
+    xs, ys = J["xs"], J["ys"]
+    i = 0
+    while True:
+        buf = dec.stdout.read(tam)
+        if len(buf) < tam:
+            break
+        a = np.frombuffer(buf, dtype=np.uint16)
+        k = min(i, len(xs) - 1)
+        planos = []
+        for P, f in ((a[:ny].reshape(h, w), 1), (a[ny:ny + nc].reshape(h // 2, w // 2), 2), (a[ny + nc:].reshape(h // 2, w // 2), 2)):
+            M = np.array([[s, 0, xs[k] / f], [0, s, ys[k] / f]], dtype=np.float64)
+            planos.append(cv2.warpAffine(P, M, (1080 // f, 1920 // f), flags=cv2.INTER_LANCZOS4 | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REFLECT))
+        try:
+            enc.stdin.write(b"".join(q.tobytes() for q in planos))
+        except BrokenPipeError:
+            break
+        i += 1
+    dec.stdout.close(); dec.wait()
+    try:
+        enc.stdin.close()
+    except BrokenPipeError:
+        pass
+    if enc.wait():
+        sys.exit(f"falhou a codificação de {saida}")
+
+
+def hdr_broll():
+    p = ler("_tmp/props.json")
+    c = {s["id"]: s for s in ler("cenas.json")["cenas"]}
+    os.makedirs(os.path.join(HDR, "broll"), exist_ok=True)
+    so = set(sys.argv[2:])
+    for e in p["cenas"]:
+        if so and e["id"] not in so:
+            continue
+        J = janela(e, c[e["id"]]["video"])
+        recorta_hlg(J, os.path.join(HDR, "broll", e["id"] + ".mov"))
+        print(f"  {e['id']:24} HLG {J['t0']:.2f}–{J['t0'] + J['nq'] / FPS:.2f} · recorte {J['cw']}×{J['ch']} · resta {J['resto']:.1f} px")
+
+
+def _ease_in_out(x):
+    x = min(1.0, max(0.0, x))
+    return 4 * x ** 3 if x < 0.5 else 1 - (-2 * x + 2) ** 3 / 2
+
+
+def _movimento(tipo, p, entrando):
+    """O mesmo movimento da composição (ReelDisney.tsx, movimento()): deslocamento em px e desfoque."""
+    import math
+    if tipo == "queda":
+        k = min(1.0, max(0.0, p)) ** 3; v = 3 * p * p
+    else:
+        k = _ease_in_out(p); v = 1.5 * math.sin(math.pi * p)
+    desf = min(18.0, 16 * v)
+    if tipo == "queda":
+        return 0.0, ((1 - k) * 1920 if entrando else -k * 1920), desf
+    return ((1 - k) * 1080 if entrando else -k * 1080), 0.0, desf
+
+
+def hdr_base():
+    """Linha do tempo das filmagens em HLG: as cenas na mesma posição, com a aproximação lenta (kb) e o chicote da
+    composição, quadro a quadro, sobre o fundo preto. Sem conversão de cor."""
+    import cv2
+    p = ler("_tmp/props.json")
+    cenas = p["cenas"]
+    W, H = 1080, 1920
+    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p10le", "-s", f"{W}x{H}", "-r", str(FPS), *TAGS_HLG,
+                            "-i", "-", *PRORES_HLG, os.path.join(HDR, "base.mov")], stdin=subprocess.PIPE)
+    leitores = {}
+    tam = W * H * 3  # yuv420p10le: 1,5 amostra por pixel × 2 bytes
+    fundo = [np.full((H, W), 64.0), np.full((H // 2, W // 2), 512.0), np.full((H // 2, W // 2), 512.0)]
+    for f in range(p["quadros"]):
+        tela = [x.copy() for x in fundo]
+        for k, c in enumerate(cenas):
+            ini_seq = c["ini_q"] - c["pre_q"]
+            if not (ini_seq <= f < c["fim_q"]):
+                continue
+            if c["id"] not in leitores:
+                leitores[c["id"]] = subprocess.Popen(["ffmpeg", "-v", "error", "-i", os.path.join(HDR, "broll", c["id"] + ".mov"), "-f", "rawvideo",
+                                                      "-pix_fmt", "yuv420p10le", "-"], stdout=subprocess.PIPE)
+            buf = leitores[c["id"]].stdout.read(tam)
+            if len(buf) < tam:
+                sys.exit(f"{c['id']}: faltou quadro no trecho HLG (quadro {f})")
+            a = np.frombuffer(buf, dtype=np.uint16)
+            planos = [a[:W * H].reshape(H, W), a[W * H:W * H * 5 // 4].reshape(H // 2, W // 2), a[W * H * 5 // 4:].reshape(H // 2, W // 2)]
+            q = f - ini_seq
+            t = (q - c["pre_q"]) / FPS
+            dur = (c["fim_q"] - c["ini_q"]) / FPS
+            dx = dy = desf = 0.0
+            if c.get("entrada") and t < 0:
+                dx, dy, desf = _movimento(c["entrada"], 1 + t / p["transDur"][c["entrada"]], True)
+            prox = cenas[k + 1] if k + 1 < len(cenas) else None
+            if prox and prox.get("entrada"):
+                d = p["transDur"][prox["entrada"]]
+                if t > dur - d:
+                    dx, dy, desf = _movimento(prox["entrada"], (t - (dur - d)) / d, False)
+            z = c["kb"][0] + (c["kb"][1] - c["kb"][0]) * min(1.0, max(0.0, t / dur))
+            simples = abs(dx) < 1e-6 and abs(dy) < 1e-6 and desf <= 0.3
+            for i, (P, fa) in enumerate(zip(planos, (1, 2, 2))):
+                cx, cy = W / 2 / fa, H / 2 / fa
+                # CSS scale(z) em volta do centro e translate(dx, dy): fonte = (destino − deslocamento − centro) / z + centro
+                M = np.array([[1 / z, 0, cx - (cx + dx / fa) / z], [0, 1 / z, cy - (cy + dy / fa) / z]], dtype=np.float64)
+                img = cv2.warpAffine(P.astype(np.float32), M, (W // fa, H // fa), flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REPLICATE)
+                if simples:
+                    tela[i] = img
+                    continue
+                alfa = np.zeros((H // fa, W // fa), np.float32)
+                x0, y0 = int(round(dx / fa)), int(round(dy / fa))
+                alfa[max(0, y0):max(0, min(H // fa, H // fa + y0)), max(0, x0):max(0, min(W // fa, W // fa + x0))] = 1.0
+                pre = img * alfa
+                if desf > 0.3:
+                    sg = desf / fa
+                    pre = cv2.GaussianBlur(pre, (0, 0), sg); alfa = cv2.GaussianBlur(alfa, (0, 0), sg)
+                tela[i] = pre + (1 - alfa) * tela[i]
+            if f == c["fim_q"] - 1:
+                leitores.pop(c["id"]).stdout.close()
+        enc.stdin.write(b"".join(np.clip(np.rint(x), 0, 1023).astype(np.uint16).tobytes() for x in tela))
+        if f % 150 == 0:
+            print(f"  base HLG: quadro {f}/{p['quadros']}")
+    enc.stdin.close()
+    if enc.wait():
+        sys.exit("falhou a base HLG")
+
+
+def graficos():
+    """Só os textos, a legenda e a placa do DS (fundo transparente, sem vídeo e sem som), em ProRes 4444 com alfa."""
+    pg = ler("_tmp/props.json"); pg["camada"] = "graficos"
+    json.dump(pg, open(os.path.join(AQUI, "_tmp", "props_graficos.json"), "w"), ensure_ascii=False)
+    cmd = ["npx", "remotion", "render", "src/index.ts", "ReelBelgica", os.path.join(HDR, "graficos.mov"),
+           f"--props={os.path.join(AQUI, '_tmp', 'props_graficos.json')}", f"--public-dir={PUBLIC}", "--concurrency=4",
+           "--codec=prores", "--prores-profile=4444", "--pixel-format=yuva444p10le", "--image-format=png", "--muted", "--log=warn"]
+    if CHROME:
+        cmd.append(f"--browser-executable={CHROME}")
+    sh(cmd, cwd=REMOTION)
+
+
+def hdr():
+    """Base HLG + gráficos (SDR → HLG, BT.2408) → HEVC Main10 HLG (tag hvc1). O áudio é copiado sem mexer (AUDIO_DE, padrão: o
+    master desta revisão), então volumes e falas ficam idênticos."""
+    os.makedirs(REV, exist_ok=True)
+    audio = os.environ.get("AUDIO_DE", f"{REV}/reel_{NOME}_{REV}.mp4")
+    sai = f"{REV}/reel_{NOME}_{REV}.mp4"
+    if os.path.abspath(audio) == os.path.abspath(sai):
+        sys.exit("AUDIO_DE não pode ser o próprio arquivo de saída")
+    fc = (f"[1:v]{SDR_PARA_HLG},format=yuva444p10le[g];"
+          "[0:v][g]overlay=format=yuv444p10:alpha=straight:eof_action=pass,format=yuv420p10le[v]")
+    sh(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(HDR, "base.mov"), "-i", os.path.join(HDR, "graficos.mov"), "-i", audio,
+        "-filter_complex", fc, "-map", "[v]", "-map", "2:a", *X265_HLG, "-c:a", "copy", "-movflags", "+faststart", sai])
+    sh(["ffmpeg", "-v", "error", "-y", "-i", sai, "-vf", "scale=540:960:flags=lanczos", "-c:v", "libx265", "-preset", "medium", "-crf", "24",
+        "-pix_fmt", "yuv420p10le", "-profile:v", "main10",
+        "-x265-params", "colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc:range=limited:log-level=error", *TAGS_HLG, "-tag:v", "hvc1",
+        "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", f"{REV}/reel_{NOME}_{REV}_previa.mp4"])
+
+
 if __name__ == "__main__":
     passo = sys.argv[1] if len(sys.argv) > 1 else "tudo"
-    passos = {"props": props, "broll": broll, "sons": sons, "render": render, "master": master, "capa": capa, "quadros": quadros, "conferir": conferir}
+    passos = {"props": props, "broll": broll, "hdr_broll": hdr_broll, "hdr_base": hdr_base, "graficos": graficos, "hdr": hdr, "sons": sons, "render": render, "master": master, "capa": capa, "quadros": quadros, "conferir": conferir}
     if passo == "tudo":
         for k in ["props", "broll", "sons", "props", "render", "master", "capa", "quadros", "conferir"]:
             passos[k]()

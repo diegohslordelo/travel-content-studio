@@ -39,6 +39,8 @@ export type PropsDisney = {
   cta: { ini: number; rotulo: string; destino: string; entrada: number };
   mix: { voz_lufs: number; clack_db_rel: number };
   sfx: boolean;
+  /** "graficos": só textos, legenda e CTA, sem vídeo, fundo e som (camada com alfa para compor sobre a filmagem em HDR). */
+  camada?: "tudo" | "graficos";
 };
 
 export const propsVaziasDisney: PropsDisney = {
@@ -184,9 +186,10 @@ export const ReelDisney: React.FC<PropsDisney> = (p) => {
   if (!p.cenas.length) return <AbsoluteFill style={{ background: COR.preto }} />;
   const tS = q / fps;
   const ctaQ = Math.round(p.cta.ini * fps);
+  const soGraficos = p.camada === "graficos";
   return (
-    <AbsoluteFill style={{ background: COR.preto }}>
-      {p.cenas.map((c, k) => (
+    <AbsoluteFill style={{ background: soGraficos ? undefined : COR.preto }}>
+      {!soGraficos && p.cenas.map((c, k) => (
         <Sequence key={c.id} from={c.ini_q - c.pre_q} durationInFrames={c.fim_q - c.ini_q + c.pre_q} premountFor={30} name={c.id}>
           <CenaVideo p={p} c={c} prox={p.cenas[k + 1]} />
         </Sequence>
@@ -198,8 +201,8 @@ export const ReelDisney: React.FC<PropsDisney> = (p) => {
         <Placa rotulo={p.cta.rotulo} destino={p.cta.destino} modulo="seta" entrada={p.cta.entrada} />
         <Som nome="clack" em={p.cta.entrada + 280} relDb={p.mix.clack_db_rel} refLufs={p.mix.voz_lufs} />
       </Sequence>
-      <Audio src={staticFile("voz.wav")} />
-      {p.sfx && <Audio src={staticFile("sfx.wav")} />}
+      {!soGraficos && <Audio src={staticFile("voz.wav")} />}
+      {!soGraficos && p.sfx && <Audio src={staticFile("sfx.wav")} />}
     </AbsoluteFill>
   );
 };
