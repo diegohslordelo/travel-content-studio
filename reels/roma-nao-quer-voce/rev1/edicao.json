@@ -1,0 +1,96 @@
+{
+ "fps": 30,
+ "fonte_dir": "../fonte/quarto",
+ "fontes": {
+  "Q": "roma_quarto.mp4"
+ },
+ "audio": {
+  "fade_ms": 12,
+  "passa_alta_hz": 70,
+  "tom_quarto": [
+   5.0,
+   6.5
+  ]
+ },
+ "nota": "Trechos da gravação do Diego (Drive Roma/Reel/Naoquervcla), um por take, na ordem dele. Cortes só entre takes, no início e no fim exatos da fala; nos takes com erro, a última tentativa completa. A voz não é acelerada.",
+ "falas": [
+  {
+   "id": "f1",
+   "in": 2.8,
+   "out": 4.3,
+   "texto": "Roma não quer você lá."
+  },
+  {
+   "id": "f2",
+   "in": 11.62,
+   "out": 14.24,
+   "texto": "Pelo menos não se você for igual a todo mundo."
+  },
+  {
+   "id": "f3",
+   "in": 23.03,
+   "out": 29.28,
+   "texto": "Roma recebeu quase 23 milhões de turistas em 2025. E muitas dessas pessoas ainda viajam sem estratégia."
+  },
+  {
+   "id": "f4",
+   "in": 37.39,
+   "out": 44.86,
+   "texto": "Aí você já imagina, né? A área que você quer ir no Coliseu tá esgotada, fica de fora da Capela Sistina no Vaticano e ainda paga caro com alimentação."
+  },
+  {
+   "id": "f5",
+   "in": 54.97,
+   "out": 59.39,
+   "texto": "Mas calma que eu vou te ajudar e vou te dar três pulos do gato com base na minha experiência em Roma."
+  },
+  {
+   "id": "f6",
+   "in": 64.67,
+   "out": 71.79,
+   "texto": "Primeiro, compre o ingresso do Coliseu no site oficial, que eu vou deixar aqui na legenda, que é mais barato. E ele já está incluso o Monte Palatino e o Fórum Romano."
+  },
+  {
+   "id": "f7",
+   "in": 107.9,
+   "out": 117.1,
+   "texto": "E se você quer visitar uma área extra, como subterrâneo ou ático, que a vista panorâmica do Coliseu, compra com antecedência, porque esgota. Abre 30 dias antes da data da visita."
+  },
+  {
+   "id": "f8",
+   "in": 147.81,
+   "out": 154.89,
+   "texto": "Segundo, a Basílica de São Pedro no Vaticano costuma ter filas muito longas. Então, pra você evitar isso, chega 10 minutos antes do horário de abertura da igreja."
+  },
+  {
+   "id": "f9",
+   "in": 168.67,
+   "out": 177.52,
+   "texto": "E um extra do Vaticano: se você quer visitar a Capela Sistina, no Museu do Vaticano, ela abre com 60 dias de antecedência da data da visita pra compra. A gente não conseguiu comprar e perdemos."
+  },
+  {
+   "id": "f10",
+   "in": 200.58,
+   "out": 207.24,
+   "texto": "E por último, eu te garanto que você não vai passar perrengue pra comer em Roma, só que foge da frente dos pontos turísticos, porque lá tende a ser mais caro."
+  },
+  {
+   "id": "f11",
+   "in": 217.18,
+   "out": 224.55,
+   "texto": "O certo mesmo é ir pelas ruazinhas de dentro pra procurar restaurantes bons. E fica ligado: se no cardápio tiver muita foto do prato, é pega-turista."
+  },
+  {
+   "id": "f12",
+   "in": 236.16,
+   "out": 239.98,
+   "texto": "Eu te garanto: Roma não é pra ver correndo, é pra quem chega preparado."
+  },
+  {
+   "id": "f13",
+   "in": 249.52,
+   "out": 253.36,
+   "texto": "Se você gostou, já me segue, que toda semana tem dicas de viagem aqui no perfil."
+  }
+ ]
+}

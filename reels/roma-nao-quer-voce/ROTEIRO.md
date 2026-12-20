@@ -66,3 +66,25 @@ Igual à Disney, Florença e Milão: do peito para cima, olhando para a lente, c
 | Museus Vaticanos e Capela Sistina: venda 60 dias antes, no site oficial | Guias concordam em 60 dias; o site oficial confirma que a única venda on-line é tickets.museivaticani.va. Conferir a janela no dia de postar | [Musei Vaticani, tarifas](https://www.museivaticani.va/content/museivaticani/it/organizza-visita/tariffe-e-biglietti.html) · [vaticanmuseum.co](https://vaticanmuseum.co/it/tickets/vatican-museums-official-website/) |
 | Chegar 10 min antes da abertura da Basílica de São Pedro | Dica do Diego (20/12/2026). A Basílica abre às 7h, todos os dias, pela maioria dos guias de 2026 (não achei a página oficial); nas manhãs de quarta fecha para a Audiência Geral do Papa e reabre por volta de 12h30. A hora não entra na fala | [The Better Vacation](https://thebettervacation.com/rome/st-peters-basilica-in-rome/) · [The Catholic Traveler](https://thecatholictraveler.com/guides/rome/churches/saint-peters-basilica/) |
 | Praça São Pedro vazia de manhã (imagem) | Vídeos de vocês IMG_5387–5407, 27/12/2024, 8h22–8h51 | acervo |
+
+## Fala gravada (20/12/2026) · base da edição REV1
+
+O Diego gravou o roteiro no quarto (Drive `Roma/Reel/Naoquervcla`, 256 s com todas as tomadas) e mudou algumas falas ao gravar. A edição segue **a fala gravada**, não o texto acima. A última tomada de cada trecho, decupada entre as tomadas (`rev1/edicao.json`):
+
+```
+Roma não quer você lá.
+Pelo menos não se você for igual a todo mundo.
+Roma recebeu quase 23 milhões de turistas em 2025. E muitas dessas pessoas ainda viajam sem estratégia.
+Aí você já imagina, né? A área que você quer ir no Coliseu tá esgotada, fica de fora da Capela Sistina no Vaticano e ainda paga caro com alimentação.
+Mas calma que eu vou te ajudar e vou te dar três pulos do gato com base na minha experiência em Roma.
+Primeiro, compre o ingresso do Coliseu no site oficial, que eu vou deixar aqui na legenda, que é mais barato. E ele já está incluso o Monte Palatino e o Fórum Romano.
+E se você quer visitar uma área extra, como subterrâneo ou ático, que a vista panorâmica do Coliseu, compra com antecedência, porque esgota. Abre 30 dias antes da data da visita.
+Segundo, a Basílica de São Pedro no Vaticano costuma ter filas muito longas. Então, pra você evitar isso, chega 10 minutos antes do horário de abertura da igreja.
+E um extra do Vaticano: se você quer visitar a Capela Sistina, no Museu do Vaticano, ela abre com 60 dias de antecedência da data da visita pra compra. A gente não conseguiu comprar e perdemos.
+E por último, eu te garanto que você não vai passar perrengue pra comer em Roma, só que foge da frente dos pontos turísticos, porque lá tende a ser mais caro.
+O certo mesmo é ir pelas ruazinhas de dentro pra procurar restaurantes bons. E fica ligado: se no cardápio tiver muita foto do prato, é pega-turista.
+Eu te garanto: Roma não é pra ver correndo, é pra quem chega preparado.
+Se você gostou, já me segue, que toda semana tem dicas de viagem aqui no perfil.
+```
+
+Mudanças em relação ao roteiro v3: o pulo 1 virou "ingresso do Coliseu no site oficial" (com Palatino e Fórum e a área extra 30 dias antes), e o pulo 2 ganhou o extra da Capela Sistina (60 dias, "a gente não conseguiu comprar e perdemos"). Os prazos de 30 e 60 dias não foram confirmados em página oficial na busca de 20/12/2026 (ver `rev1/legenda_post.md`, Notas).

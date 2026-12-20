@@ -1,0 +1,1098 @@
+{
+ "nota": "Cenas do Reel (REV1, 20/12/2026), na mesma linha do Reel de Florença (branch claude/hopeful-cray-bw452s), que segue a estrutura do Reel da Disney (5 dicas): gancho com fita zebrada e o Coliseu em tela dividida, corte no meio da sentada, print da notícia que cai, gato dos pulos, selo de cada dica, palavra-chave em dupla tipografia e DS V2 só no CTA. Âncoras de palavra: 'f3:23' = início de '23' na fala 3; '#n' = n-ésima ocorrência; '+/-s' = deslocamento; 'f2:^' = começo do trecho. Nada gravado pelo Diego (acervo ou rosto) fica menos de 2 s, exceto o gancho (1,5 s, como a fala dele) e as fotos paradas (1 s). Animações sempre sobre imagem de Roma em opacidade. Nenhuma edição de cor: o vídeo do Diego já vem editado; nos clipes HLG do acervo, só a conversão técnica para SDR.",
+ "acervo_dir": "../fonte/acervo",
+ "rostoY": 620,
+ "min_excecao": {
+  "abertura": 1.5
+ },
+ "broll": {
+  "IMG_5252.MOV": {
+   "ini": 11.5,
+   "fim_limpo": 15.3,
+   "nota": "o Coliseu ao fundo, da rua com os ciprestes (plano estável, tremor 0,64%)"
+  },
+  "IMG_5067.MOV": {
+   "ini": 0.0,
+   "fim_limpo": 12.7,
+   "nota": "Fontana di Trevi cheia de gente (tremor 0,18%)"
+  },
+  "IMG_5255.MOV": {
+   "ini": 14.58,
+   "fim_limpo": 30.1,
+   "nota": "Coliseu por fora, com a multidão (melhor janela)",
+   "estabilizar": true
+  },
+  "IMG_5316.MOV": {
+   "ini": 9.17,
+   "fim_limpo": 13.2,
+   "nota": "Fórum Romano visto do Palatino (tremor 0,19%)"
+  },
+  "IMG_5261.MOV": {
+   "ini": 0.25,
+   "fim_limpo": 16.2,
+   "nota": "Coliseu por dentro: o subterrâneo (hipogeu) e a arena (tremor 0,20%)"
+  },
+  "IMG_5260.MOV": {
+   "ini": 7.5,
+   "fim_limpo": 17.3,
+   "nota": "Coliseu por dentro: a arena com as arquibancadas (tremor 0,49%)"
+  },
+  "IMG_5387.MOV": {
+   "ini": 8.2,
+   "fim_limpo": 10.95,
+   "nota": "Praça de São Pedro com o obelisco e a fachada da Basílica (tremor 0,43%)"
+  },
+  "IMG_5115.MOV": {
+   "ini": 0.04,
+   "fim_limpo": 5.5,
+   "nota": "Panteão: o pórtico (tremor 0,18%)"
+  },
+  "IMG_5061.MOV": {
+   "ini": 0.42,
+   "fim_limpo": 19.7,
+   "nota": "rua arborizada a pé (melhor janela do clipe)",
+   "estabilizar": true
+  },
+  "IMG_5519.MOV": {
+   "ini": 7.5,
+   "fim_limpo": 17.5,
+   "nota": "mirante no fim da tarde, com Roma ao fundo (tremor 0,12%)"
+  },
+  "IMG_5392.MOV": {
+   "ini": 0.5,
+   "fim_limpo": 5.55,
+   "nota": "colunata de Bernini e a fonte da Praça de São Pedro (tremor 0,01%)"
+  }
+ },
+ "imagens": {
+  "turismoroma": "turismoroma_print.png",
+  "sistina": "sistina_teto.jpg",
+  "fundo_coliseu": {
+   "arquivo": "IMG_5255.MOV",
+   "t": 15.0
+  },
+  "fundo_coliseu_dentro": {
+   "arquivo": "IMG_5260.MOV",
+   "t": 8.0
+  },
+  "fundo_vista": {
+   "arquivo": "IMG_5519.MOV",
+   "t": 8.0
+  },
+  "fundo_forum": {
+   "arquivo": "IMG_5316.MOV",
+   "t": 10.0
+  },
+  "fundo_praca": {
+   "arquivo": "IMG_5387.MOV",
+   "t": 2.0
+  },
+  "fundo_praca2": {
+   "arquivo": "IMG_5387.MOV",
+   "t": 9.0
+  },
+  "fundo_vaticano": {
+   "arquivo": "IMG_5392.MOV",
+   "t": 3.0
+  },
+  "fundo_trevi": {
+   "arquivo": "IMG_5067.MOV",
+   "t": 2.0
+  },
+  "navona": {
+   "arquivo": "IMG_5133.MOV",
+   "t": 5.0
+  },
+  "carbonara": {
+   "foto": "IMG_5544.JPEG"
+  }
+ },
+ "gancho": {
+  "topo": 290,
+  "fim": "f2:^",
+  "blocos": [
+   {
+    "ini": 0,
+    "linhas": [
+     {
+      "texto": "ROMA",
+      "tam": 150,
+      "em": 0
+     },
+     {
+      "texto": "NÃO QUER",
+      "tam": 140,
+      "em": "f1:não-0.05"
+     },
+     {
+      "texto": "VOCÊ LÁ.",
+      "tam": 140,
+      "cor": "vermelho",
+      "em": "f1:você-0.05"
+     }
+    ]
+   }
+  ]
+ },
+ "chaves": [
+  {
+   "ini": "f2:Pelo-0.08",
+   "fim": "f3:^",
+   "linhas": [
+    {
+     "texto": "PELO MENOS…",
+     "estilo": "rotulo",
+     "em": "f2:Pelo-0.05"
+    },
+    {
+     "texto": "NÃO SE VOCÊ FOR",
+     "estilo": "titulo",
+     "em": "f2:não-0.05"
+    },
+    {
+     "texto": "igual a todo mundo",
+     "estilo": "serifa",
+     "em": "f2:igual-0.05"
+    }
+   ]
+  },
+  {
+   "ini": "f6:que-0.05",
+   "fim": "f6:E+0.03",
+   "linhas": [
+    {
+     "texto": "LINK NA LEGENDA",
+     "estilo": "titulo",
+     "em": "f6:legenda-0.05"
+    },
+    {
+     "texto": "mais barato",
+     "estilo": "serifa",
+     "em": "f6:barato-0.05"
+    }
+   ]
+  },
+  {
+   "ini": "f12:^",
+   "fim": "f12:é#2-0.05",
+   "linhas": [
+    {
+     "texto": "NÃO É PRA VER",
+     "estilo": "titulo",
+     "em": "f12:não-0.05"
+    },
+    {
+     "texto": "correndo",
+     "estilo": "serifa",
+     "em": "f12:correndo-0.05"
+    }
+   ]
+  },
+  {
+   "ini": "f12:é#2-0.05",
+   "fim": "f13:^",
+   "linhas": [
+    {
+     "texto": "É PRA QUEM CHEGA",
+     "estilo": "titulo",
+     "em": "f12:é#2-0.05"
+    },
+    {
+     "texto": "preparado",
+     "estilo": "serifa",
+     "em": "f12:preparado-0.05"
+    }
+   ]
+  }
+ ],
+ "legenda": {
+  "troca": {},
+  "quebrar_antes": [],
+  "sem_legenda": [
+   [
+    "f2:^",
+    "f3:^"
+   ],
+   [
+    "f6:que-0.05",
+    "f6:E+0.03"
+   ],
+   [
+    "f12:^",
+    "f13:^"
+   ]
+  ]
+ },
+ "cenas": [
+  {
+   "id": "abertura",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_5252.MOV",
+   "ini_src": 11.5,
+   "ini": 0,
+   "fim": "f2:^",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "fita": [
+    {
+     "em": "f1:não-0.1",
+     "y": 640,
+     "giro": -7,
+     "lado": "esq"
+    },
+    {
+     "em": "f1:lá-0.12",
+     "y": 760,
+     "giro": 5,
+     "lado": "dir"
+    }
+   ],
+   "nota": "Gancho igual ao de Florença: fita zebrada (desenho) sobre o Coliseu; o texto entra linha a linha no tempo da fala"
+  },
+  {
+   "id": "sentada",
+   "tipo": "fala",
+   "ini": "f2:^",
+   "fim": "f3:^",
+   "nota": "corte no meio da sentada; palavra-chave em dupla tipografia"
+  },
+  {
+   "id": "print",
+   "tipo": "anim",
+   "anim": "print",
+   "layout": "split",
+   "fundo": "fundo_coliseu",
+   "ini": "f3:^",
+   "fim": "f3:E-0.05",
+   "credito": "Fonte: Turismo Roma (turismoroma.it)",
+   "dados": {
+    "print": "turismoroma",
+    "w0": 1240,
+    "h0": 917,
+    "W": 600,
+    "x": 50,
+    "y": 300,
+    "colX": 676,
+    "colY": 300,
+    "colW": 360,
+    "marcas": [
+     {
+      "r": [
+       485,
+       769,
+       194,
+       37
+      ],
+      "em": "f3:23"
+     },
+     {
+      "r": [
+       511,
+       579,
+       635,
+       32
+      ],
+      "em": "f3:2025"
+     }
+    ],
+    "linhas": [
+     {
+      "texto": "QUASE",
+      "em": "f3:quase-0.05",
+      "tam": 40,
+      "cor": "papel",
+      "fonte": "texto"
+     },
+     {
+      "texto": "23 MILHÕES",
+      "em": "f3:23-0.05",
+      "tam": 92,
+      "cor": "ambar"
+     },
+     {
+      "texto": "DE TURISTAS",
+      "em": "f3:turistas-0.05",
+      "tam": 34,
+      "cor": "papel",
+      "fonte": "texto"
+     },
+     {
+      "texto": "EM 2025",
+      "em": "f3:2025-0.05",
+      "tam": 70,
+      "cor": "branco"
+     }
+    ]
+   },
+   "nota": "a notícia que prova a primeira frase: página oficial de turismo de Roma ('Turismo da record a Roma nel 2025', 22,9 milhões de turistas); print sem alteração de texto, só recortado"
+  },
+  {
+   "id": "sem_estrategia",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_5067.MOV",
+   "ini_src": 0.0,
+   "ini": "f3:E-0.05",
+   "fim": "f4:^",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "SEM",
+     "tam": 110,
+     "em": "f3:sem-0.05"
+    },
+    {
+     "texto": "ESTRATÉGIA",
+     "tam": 130,
+     "em": "f3:estratégia-0.05",
+     "cor": "ambar"
+    }
+   ],
+   "nota": "a multidão na Fontana di Trevi"
+  },
+  {
+   "id": "imagina",
+   "tipo": "fala",
+   "ini": "f4:^",
+   "fim": "f4:Coliseu-0.05"
+  },
+  {
+   "id": "esgotada",
+   "tipo": "foto",
+   "layout": "split",
+   "foto": "fundo_coliseu",
+   "ini": "f4:Coliseu-0.05",
+   "fim": "f4:fica-0.05",
+   "kb": [
+    1.0,
+    1.06
+   ],
+   "carimbos": [
+    {
+     "texto": "ESGOTADA",
+     "em": "f4:esgotada-0.05",
+     "x": 560,
+     "y": 560,
+     "giro": -8,
+     "tam": 140
+    }
+   ],
+   "letreiro": [
+    {
+     "texto": "COLISEU",
+     "tam": 130,
+     "em": "f4:Coliseu-0.02"
+    }
+   ],
+   "nota": "quadro parado do Coliseu por fora (IMG_5255)"
+  },
+  {
+   "id": "sistina",
+   "tipo": "foto",
+   "layout": "split",
+   "foto": "sistina",
+   "ini": "f4:fica-0.05",
+   "fim": "f4:e-0.05",
+   "kb": [
+    1.0,
+    1.07
+   ],
+   "letreiro": [
+    {
+     "texto": "FICA DE FORA",
+     "tam": 96,
+     "em": "f4:fica-0.02"
+    },
+    {
+     "texto": "CAPELA SISTINA",
+     "tam": 104,
+     "em": "f4:Capela-0.05",
+     "cor": "ambar"
+    }
+   ],
+   "credito": "Foto: Gary Todd (Wikimedia Commons), CC0",
+   "nota": "o teto da Capela Sistina: foto da internet (CC0); o acervo não tem imagem da Capela (eles não conseguiram entrar)"
+  },
+  {
+   "id": "caro",
+   "tipo": "foto",
+   "layout": "split",
+   "foto": "navona",
+   "ini": "f4:e-0.05",
+   "fim": "f5:^",
+   "kb": [
+    1.0,
+    1.06
+   ],
+   "carimbos": [
+    {
+     "texto": "CARO",
+     "em": "f4:caro-0.05",
+     "x": 600,
+     "y": 640,
+     "giro": -9,
+     "tam": 170
+    }
+   ],
+   "letreiro": [
+    {
+     "texto": "PAGA CARO",
+     "tam": 104,
+     "em": "f4:paga-0.05"
+    },
+    {
+     "texto": "PRA COMER",
+     "tam": 104,
+     "em": "f4:alimentação-0.05",
+     "cor": "ambar"
+    }
+   ],
+   "nota": "Piazza Navona cheia, com Sant'Agnese (IMG_5133), quadro parado"
+  },
+  {
+   "id": "calma",
+   "tipo": "fala",
+   "ini": "f5:^",
+   "fim": "f5:do-0.05"
+  },
+  {
+   "id": "gato",
+   "tipo": "anim",
+   "anim": "gato3",
+   "layout": "split",
+   "fundo": "fundo_vista",
+   "ini": "f5:do-0.05",
+   "fim": "f6:^",
+   "marcos": {
+    "pulos": "f5:do+0.1"
+   },
+   "dados": {
+    "linhas": [
+     {
+      "texto": "3 PULOS DO GATO",
+      "em": "f5:do-0.05",
+      "tam": 104,
+      "cor": "ambar"
+     },
+     {
+      "texto": "COM BASE NA",
+      "em": "f5:base-0.05",
+      "tam": 38,
+      "cor": "papel",
+      "fonte": "texto"
+     },
+     {
+      "texto": "MINHA EXPERIÊNCIA",
+      "em": "f5:experiência-0.05",
+      "tam": 38,
+      "cor": "papel",
+      "fonte": "texto"
+     }
+    ]
+   }
+  },
+  {
+   "id": "coliseu",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_5255.MOV",
+   "ini_src": 14.58,
+   "ini": "f6:^",
+   "fim": "f6:que-0.05",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "numero": 1,
+   "marcos": {
+    "numero": "f6:Primeiro"
+   },
+   "letreiro": [
+    {
+     "texto": "COLISEU",
+     "tam": 130,
+     "em": "f6:Coliseu-0.05",
+     "cor": "ambar"
+    },
+    {
+     "texto": "SITE OFICIAL",
+     "tam": 96,
+     "em": "f6:site-0.05"
+    }
+   ]
+  },
+  {
+   "id": "legenda",
+   "tipo": "fala",
+   "ini": "f6:que-0.05",
+   "fim": "f6:E+0.03",
+   "nota": "você em tela cheia em 'que eu vou deixar aqui na legenda, que é mais barato'"
+  },
+  {
+   "id": "forum",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_5316.MOV",
+   "ini_src": 9.17,
+   "ini": "f6:E+0.03",
+   "fim": "f7:^",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "+ MONTE PALATINO",
+     "tam": 88,
+     "em": "f6:Monte-0.05"
+    },
+    {
+     "texto": "+ FÓRUM ROMANO",
+     "tam": 88,
+     "em": "f6:Fórum-0.05",
+     "cor": "ambar"
+    }
+   ],
+   "nota": "o Fórum visto do Palatino (os dois entram no mesmo ingresso)"
+  },
+  {
+   "id": "subterraneo",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_5261.MOV",
+   "ini_src": 0.25,
+   "ini": "f7:^",
+   "fim": "f7:ático-0.05",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "ÁREA EXTRA",
+     "tam": 96,
+     "em": "f7:área-0.05"
+    },
+    {
+     "texto": "SUBTERRÂNEO",
+     "tam": 110,
+     "em": "f7:subterrâneo-0.05",
+     "cor": "ambar"
+    }
+   ]
+  },
+  {
+   "id": "atico",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_5260.MOV",
+   "ini_src": 7.5,
+   "ini": "f7:ático-0.05",
+   "fim": "f7:antecedência-0.05",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "OU ÁTICO",
+     "tam": 120,
+     "em": "f7:ático-0.02",
+     "cor": "ambar"
+    },
+    {
+     "texto": "VISTA PANORÂMICA",
+     "tam": 80,
+     "em": "f7:vista-0.05"
+    }
+   ]
+  },
+  {
+   "id": "cal30",
+   "tipo": "anim",
+   "anim": "calendario",
+   "layout": "split",
+   "fundo": "fundo_coliseu_dentro",
+   "ini": "f7:antecedência-0.05",
+   "fim": "f8:^",
+   "marcos": {
+    "dias": "f7:Abre-0.1"
+   },
+   "carimbos": [
+    {
+     "texto": "ESGOTA",
+     "em": "f7:esgota-0.05",
+     "x": 300,
+     "y": 160,
+     "giro": -8,
+     "tam": 110
+    }
+   ],
+   "dados": {
+    "dias": 30,
+    "linhas": [
+     {
+      "texto": "COMPRA",
+      "em": "f7:antecedência-0.05",
+      "tam": 80
+     },
+     {
+      "texto": "30 DIAS",
+      "em": "f7:30-0.05",
+      "tam": 120,
+      "cor": "ambar"
+     },
+     {
+      "texto": "ANTES DA VISITA",
+      "em": "f7:antes-0.05",
+      "tam": 34,
+      "cor": "papel",
+      "fonte": "texto"
+     }
+    ]
+   },
+   "nota": "calendário de traço: os 30 dias se acendem da data da visita (vermelho) para trás"
+  },
+  {
+   "id": "basilica",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_5387.MOV",
+   "ini_src": 8.2,
+   "ini": "f8:^",
+   "fim": "f8:filas-0.05",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "numero": 2,
+   "marcos": {
+    "numero": "f8:Segundo"
+   },
+   "letreiro": [
+    {
+     "texto": "BASÍLICA DE",
+     "tam": 96,
+     "em": "f8:Basílica-0.05"
+    },
+    {
+     "texto": "SÃO PEDRO",
+     "tam": 120,
+     "em": "f8:São-0.05",
+     "cor": "ambar"
+    }
+   ]
+  },
+  {
+   "id": "fila",
+   "tipo": "anim",
+   "anim": "fila",
+   "layout": "split",
+   "fundo": "fundo_praca2",
+   "ini": "f8:filas-0.05",
+   "fim": "f8:chega-0.05",
+   "marcos": {
+    "fila": "f8:filas+0.05"
+   },
+   "dados": {
+    "linhas": [
+     {
+      "texto": "FILAS",
+      "em": "f8:filas-0.05",
+      "tam": 110,
+      "cor": "ambar"
+     },
+     {
+      "texto": "MUITO LONGAS",
+      "em": "f8:muito-0.05",
+      "tam": 80
+     }
+    ]
+   },
+   "nota": "bonecos de traço formam a fila até a porta da igreja (desenho)"
+  },
+  {
+   "id": "relogio",
+   "tipo": "anim",
+   "anim": "relogio",
+   "layout": "split",
+   "fundo": "fundo_praca",
+   "ini": "f8:chega-0.05",
+   "fim": "f9:^",
+   "marcos": {
+    "volta": "f8:10-0.05"
+   },
+   "dados": {
+    "de": [
+     7,
+     0
+    ],
+    "para": [
+     6,
+     50
+    ],
+    "semHora": true,
+    "linhas": [
+     {
+      "texto": "10 MIN",
+      "em": "f8:10-0.05",
+      "tam": 150,
+      "cor": "ambar"
+     },
+     {
+      "texto": "ANTES DE ABRIR",
+      "em": "f8:abertura-0.1",
+      "tam": 80
+     }
+    ]
+   },
+   "nota": "relógio sem hora escrita: a fala diz só '10 minutos antes do horário de abertura'; os ponteiros voltam 10 minutos"
+  },
+  {
+   "id": "vaticano",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_5392.MOV",
+   "ini_src": 0.5,
+   "ini": "f9:^",
+   "fim": "f9:Sistina-0.05",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "EXTRA DO",
+     "tam": 104,
+     "em": "f9:extra-0.05"
+    },
+    {
+     "texto": "VATICANO",
+     "tam": 130,
+     "em": "f9:Vaticano-0.05",
+     "cor": "ambar"
+    }
+   ]
+  },
+  {
+   "id": "sistina2",
+   "tipo": "foto",
+   "layout": "split",
+   "foto": "sistina",
+   "ini": "f9:Sistina-0.05",
+   "fim": "f9:ela-0.05",
+   "kb": [
+    1.06,
+    1.0
+   ],
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "letreiro": [
+    {
+     "texto": "CAPELA",
+     "tam": 120,
+     "em": "f9:Sistina-0.05"
+    },
+    {
+     "texto": "SISTINA",
+     "tam": 150,
+     "em": "f9:Sistina+0.15",
+     "cor": "ambar"
+    }
+   ],
+   "credito": "Foto: Gary Todd (Wikimedia Commons), CC0"
+  },
+  {
+   "id": "cal60",
+   "tipo": "anim",
+   "anim": "calendario",
+   "layout": "split",
+   "fundo": "fundo_vaticano",
+   "ini": "f9:ela-0.05",
+   "fim": "f9:A#2-0.07",
+   "marcos": {
+    "dias": "f9:60-0.1"
+   },
+   "dados": {
+    "dias": 60,
+    "linhas": [
+     {
+      "texto": "ABRE",
+      "em": "f9:ela-0.05",
+      "tam": 80
+     },
+     {
+      "texto": "60 DIAS",
+      "em": "f9:60-0.05",
+      "tam": 120,
+      "cor": "ambar"
+     },
+     {
+      "texto": "ANTES DA VISITA",
+      "em": "f9:antecedência-0.05",
+      "tam": 34,
+      "cor": "papel",
+      "fonte": "texto"
+     }
+    ]
+   }
+  },
+  {
+   "id": "perdemos",
+   "tipo": "fala",
+   "ini": "f9:A#2-0.07",
+   "fim": "f10:^",
+   "nota": "'A gente não conseguiu comprar e perdemos' em tela cheia: o fato real da viagem"
+  },
+  {
+   "id": "carbonara",
+   "tipo": "foto",
+   "layout": "split",
+   "foto": "carbonara",
+   "ini": "f10:^",
+   "fim": "f10:foge-0.05",
+   "kb": [
+    1.0,
+    1.06
+   ],
+   "numero": 3,
+   "marcos": {
+    "numero": "f10:último"
+   },
+   "letreiro": [
+    {
+     "texto": "PRA COMER",
+     "tam": 110,
+     "em": "f10:comer-0.05"
+    },
+    {
+     "texto": "EM ROMA",
+     "tam": 130,
+     "em": "f10:Roma-0.05",
+     "cor": "ambar"
+    }
+   ],
+   "nota": "foto do Diego: a carbonara (27/12, 19h22)"
+  },
+  {
+   "id": "pantheon",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_5115.MOV",
+   "ini_src": 0.04,
+   "ini": "f10:foge-0.05",
+   "fim": "f11:^",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "FOGE DA FRENTE",
+     "tam": 96,
+     "em": "f10:foge-0.05"
+    },
+    {
+     "texto": "DOS PONTOS TURÍSTICOS",
+     "tam": 64,
+     "em": "f10:pontos-0.05",
+     "cor": "ambar"
+    }
+   ],
+   "carimbos": [
+    {
+     "texto": "MAIS CARO",
+     "em": "f10:caro-0.05",
+     "x": 560,
+     "y": 720,
+     "giro": -8,
+     "tam": 110
+    }
+   ]
+  },
+  {
+   "id": "ruazinhas",
+   "tipo": "broll",
+   "layout": "full",
+   "arquivo": "IMG_5061.MOV",
+   "ini_src": 0.42,
+   "ini": "f11:^",
+   "fim": "f11:E-0.05",
+   "transicao": "whip",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "RUAZINHAS",
+     "tam": 140,
+     "em": "f11:ruazinhas-0.05",
+     "cor": "ambar"
+    },
+    {
+     "texto": "DE DENTRO",
+     "tam": 120,
+     "em": "f11:dentro-0.05"
+    }
+   ],
+   "nota": "a pé por uma rua de Roma; chicote vindo do Panteão"
+  },
+  {
+   "id": "cardapio",
+   "tipo": "anim",
+   "anim": "cardapio",
+   "layout": "split",
+   "fundo": "fundo_trevi",
+   "ini": "f11:E-0.05",
+   "fim": "f12:^",
+   "marcos": {
+    "fotos": "f11:foto-0.1"
+   },
+   "carimbos": [
+    {
+     "texto": "PEGA-TURISTA",
+     "em": "f11:pegaturista-0.05",
+     "x": 540,
+     "y": 760,
+     "giro": -8,
+     "tam": 104
+    }
+   ],
+   "dados": {
+    "linhas": [
+     {
+      "texto": "CARDÁPIO",
+      "em": "f11:cardápio-0.05",
+      "tam": 80
+     },
+     {
+      "texto": "COM FOTO",
+      "em": "f11:foto-0.05",
+      "tam": 96,
+      "cor": "ambar"
+     },
+     {
+      "texto": "DO PRATO",
+      "em": "f11:prato-0.05",
+      "tam": 60
+     }
+    ]
+   },
+   "nota": "cardápio de traço (desenho); não é foto de restaurante real"
+  },
+  {
+   "id": "garanto",
+   "tipo": "fala",
+   "ini": "f12:^",
+   "fim": "f13:^",
+   "nota": "a moral, com as palavras-chave em dupla tipografia"
+  },
+  {
+   "id": "cta",
+   "tipo": "broll",
+   "layout": "full",
+   "arquivo": "IMG_5519.MOV",
+   "ini_src": 7.5,
+   "ini": "f13:^",
+   "fim": "fim",
+   "kb": [
+    1.0,
+    1.04
+   ]
+  }
+ ],
+ "sons": [
+  {
+   "arquivo": "PDX_swish.wav",
+   "em": "f2:^",
+   "desl": 0.2,
+   "rel_db": -6,
+   "alinhar": "pico",
+   "nota": "a sentada"
+  },
+  {
+   "arquivo": "PDX_impacto.wav",
+   "em": "f3:^",
+   "desl": 0.36,
+   "rel_db": -4,
+   "alinhar": "pico",
+   "nota": "o print pousa"
+  },
+  {
+   "arquivo": "PDX_impacto.wav",
+   "em": "f3:23",
+   "rel_db": -6,
+   "alinhar": "pico",
+   "nota": "23 MILHÕES"
+  },
+  {
+   "arquivo": "PDX_impacto.wav",
+   "em": "f4:esgotada",
+   "rel_db": -4,
+   "alinhar": "pico",
+   "nota": "carimbo ESGOTADA"
+  },
+  {
+   "arquivo": "PDX_impacto.wav",
+   "em": "f4:caro",
+   "rel_db": -4,
+   "alinhar": "pico",
+   "nota": "carimbo CARO"
+  },
+  {
+   "arquivo": "PDX_swish.wav",
+   "em": "f5:do",
+   "desl": 0.2,
+   "rel_db": -6,
+   "alinhar": "pico",
+   "nota": "1º pulo do gato"
+  },
+  {
+   "arquivo": "PDX_impacto.wav",
+   "em": "f7:esgota",
+   "rel_db": -4,
+   "alinhar": "pico",
+   "nota": "carimbo ESGOTA"
+  },
+  {
+   "arquivo": "PDX_impacto.wav",
+   "em": "f10:caro",
+   "rel_db": -4,
+   "alinhar": "pico",
+   "nota": "carimbo MAIS CARO"
+  },
+  {
+   "arquivo": "PDX_swish.wav",
+   "em": "f11:^",
+   "desl": 0.1,
+   "rel_db": -6,
+   "alinhar": "pico",
+   "nota": "chicote para a rua"
+  },
+  {
+   "arquivo": "PDX_impacto.wav",
+   "em": "f11:pegaturista",
+   "rel_db": -4,
+   "alinhar": "pico",
+   "nota": "carimbo PEGA-TURISTA"
+  }
+ ],
+ "cta": {
+  "ini": "f13:segue-0.05",
+  "rotulo": "JÁ ME SEGUE AÍ",
+  "destino": "PRIMEIRO DIA",
+  "modulo": "seta",
+  "entrada_ms": 0,
+  "clack_db_rel": -6,
+  "cauda": 1.0
+ }
+}

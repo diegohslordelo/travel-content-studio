@@ -1,0 +1,394 @@
+{
+ "gravacao": {
+  "fonte": "roma_quarto.mp4",
+  "lufs_fala_bruta": -16.4,
+  "ruido_abaixo_da_fala_db_antes": 39.4,
+  "reducao_ruido": 0.77,
+  "piso_bruto_db": -53.6,
+  "piso_final_db": -35.5
+ },
+ "frases": [
+  {
+   "fala": "f1",
+   "ini": 0.081,
+   "fim": 1.378,
+   "texto": "Roma não quer você lá.",
+   "antes_lufs": -13.5,
+   "ganho_db": -4.0,
+   "depois_lufs": -15.5
+  },
+  {
+   "fala": "f2",
+   "ini": 1.56,
+   "fim": 4.019,
+   "texto": "Pelo menos não se você for igual a todo mundo.",
+   "antes_lufs": -19.5,
+   "ganho_db": 2.0,
+   "depois_lufs": -15.7
+  },
+  {
+   "fala": "f3",
+   "ini": 4.213,
+   "fim": 7.799,
+   "texto": "Roma recebeu quase 23 milhões de turistas em 2025.",
+   "antes_lufs": -19.2,
+   "ganho_db": 1.7,
+   "depois_lufs": -15.7
+  },
+  {
+   "fala": "f3",
+   "ini": 7.839,
+   "fim": 10.283,
+   "texto": "E muitas dessas pessoas ainda viajam sem estratégia.",
+   "antes_lufs": -19.8,
+   "ganho_db": 2.3,
+   "depois_lufs": -15.6
+  },
+  {
+   "fala": "f4",
+   "ini": 10.48,
+   "fim": 11.361,
+   "texto": "Aí você já imagina,",
+   "antes_lufs": -15.5,
+   "ganho_db": -2.0,
+   "depois_lufs": -15.4
+  },
+  {
+   "fala": "f4",
+   "ini": 11.421,
+   "fim": 11.501,
+   "texto": "né?",
+   "antes_lufs": -26.0,
+   "ganho_db": 6.0,
+   "depois_lufs": -19.3
+  },
+  {
+   "fala": "f4",
+   "ini": 11.501,
+   "fim": 13.905,
+   "texto": "A área que você quer ir no Coliseu tá esgotada,",
+   "antes_lufs": -14.4,
+   "ganho_db": -3.1,
+   "depois_lufs": -15.7
+  },
+  {
+   "fala": "f4",
+   "ini": 13.965,
+   "fim": 17.75,
+   "texto": "fica de fora da Capela Sistina no Vaticano e ainda paga caro com alimentação.",
+   "antes_lufs": -17.7,
+   "ganho_db": 0.2,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f5",
+   "ini": 17.927,
+   "fim": 22.187,
+   "texto": "Mas calma que eu vou te ajudar e vou te dar três pulos do gato com base na minha experiência em Roma.",
+   "antes_lufs": -16.2,
+   "ganho_db": -1.3,
+   "depois_lufs": -15.9
+  },
+  {
+   "fala": "f6",
+   "ini": 22.36,
+   "fim": 22.821,
+   "texto": "Primeiro,",
+   "antes_lufs": -14.0,
+   "ganho_db": -3.5,
+   "depois_lufs": -14.6
+  },
+  {
+   "fala": "f6",
+   "ini": 22.882,
+   "fim": 25.008,
+   "texto": "compre o ingresso do Coliseu no site oficial,",
+   "antes_lufs": -14.6,
+   "ganho_db": -2.9,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f6",
+   "ini": 25.048,
+   "fim": 26.171,
+   "texto": "que eu vou deixar aqui na legenda,",
+   "antes_lufs": -17.8,
+   "ganho_db": 0.3,
+   "depois_lufs": -15.2
+  },
+  {
+   "fala": "f6",
+   "ini": 26.211,
+   "fim": 27.033,
+   "texto": "que é mais barato.",
+   "antes_lufs": -13.7,
+   "ganho_db": -3.8,
+   "depois_lufs": -15.4
+  },
+  {
+   "fala": "f6",
+   "ini": 27.033,
+   "fim": 29.34,
+   "texto": "E ele já está incluso o Monte Palatino e o Fórum Romano.",
+   "antes_lufs": -16.7,
+   "ganho_db": -0.8,
+   "depois_lufs": -15.9
+  },
+  {
+   "fala": "f7",
+   "ini": 29.553,
+   "fim": 31.097,
+   "texto": "E se você quer visitar uma área extra,",
+   "antes_lufs": -12.2,
+   "ganho_db": -5.3,
+   "depois_lufs": -15.4
+  },
+  {
+   "fala": "f7",
+   "ini": 31.137,
+   "fim": 32.64,
+   "texto": "como subterrâneo ou ático,",
+   "antes_lufs": -14.9,
+   "ganho_db": -2.6,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f7",
+   "ini": 32.7,
+   "fim": 34.304,
+   "texto": "que a vista panorâmica do Coliseu,",
+   "antes_lufs": -18.0,
+   "ganho_db": 0.5,
+   "depois_lufs": -15.5
+  },
+  {
+   "fala": "f7",
+   "ini": 34.644,
+   "fim": 35.586,
+   "texto": "compra com antecedência,",
+   "antes_lufs": -18.4,
+   "ganho_db": 0.9,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f7",
+   "ini": 35.606,
+   "fim": 36.368,
+   "texto": "porque esgota.",
+   "antes_lufs": -16.6,
+   "ganho_db": -0.9,
+   "depois_lufs": -16.1
+  },
+  {
+   "fala": "f7",
+   "ini": 36.508,
+   "fim": 38.533,
+   "texto": "Abre 30 dias antes da data da visita.",
+   "antes_lufs": -15.2,
+   "ganho_db": -2.3,
+   "depois_lufs": -16.2
+  },
+  {
+   "fala": "f8",
+   "ini": 38.713,
+   "fim": 39.114,
+   "texto": "Segundo,",
+   "antes_lufs": -17.7,
+   "ganho_db": 0.2,
+   "depois_lufs": -15.2
+  },
+  {
+   "fala": "f8",
+   "ini": 39.114,
+   "fim": 42.003,
+   "texto": "a Basílica de São Pedro no Vaticano costuma ter filas muito longas.",
+   "antes_lufs": -17.8,
+   "ganho_db": 0.3,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f8",
+   "ini": 42.023,
+   "fim": 42.163,
+   "texto": "Então,",
+   "antes_lufs": -35.8,
+   "ganho_db": 6.0,
+   "depois_lufs": -24.0
+  },
+  {
+   "fala": "f8",
+   "ini": 42.183,
+   "fim": 43.226,
+   "texto": "pra você evitar isso,",
+   "antes_lufs": -17.1,
+   "ganho_db": -0.4,
+   "depois_lufs": -15.9
+  },
+  {
+   "fala": "f8",
+   "ini": 43.266,
+   "fim": 45.633,
+   "texto": "chega 10 minutos antes do horário de abertura da igreja.",
+   "antes_lufs": -17.6,
+   "ganho_db": 0.1,
+   "depois_lufs": -15.6
+  },
+  {
+   "fala": "f9",
+   "ini": 45.78,
+   "fim": 48.423,
+   "texto": "E um extra do Vaticano: se você quer visitar a Capela Sistina,",
+   "antes_lufs": -18.2,
+   "ganho_db": 0.7,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f9",
+   "ini": 48.463,
+   "fim": 49.364,
+   "texto": "no Museu do Vaticano,",
+   "antes_lufs": -21.3,
+   "ganho_db": 3.8,
+   "depois_lufs": -15.6
+  },
+  {
+   "fala": "f9",
+   "ini": 49.404,
+   "fim": 52.608,
+   "texto": "ela abre com 60 dias de antecedência da data da visita pra compra.",
+   "antes_lufs": -21.0,
+   "ganho_db": 3.5,
+   "depois_lufs": -16.1
+  },
+  {
+   "fala": "f9",
+   "ini": 52.628,
+   "fim": 54.43,
+   "texto": "A gente não conseguiu comprar e perdemos.",
+   "antes_lufs": -21.2,
+   "ganho_db": 3.7,
+   "depois_lufs": -16.0
+  },
+  {
+   "fala": "f10",
+   "ini": 54.647,
+   "fim": 55.249,
+   "texto": "E por último,",
+   "antes_lufs": -17.3,
+   "ganho_db": -0.2,
+   "depois_lufs": -15.1
+  },
+  {
+   "fala": "f10",
+   "ini": 55.269,
+   "fim": 57.917,
+   "texto": "eu te garanto que você não vai passar perrengue pra comer em Roma,",
+   "antes_lufs": -17.5,
+   "ganho_db": 0.0,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f10",
+   "ini": 57.977,
+   "fim": 59.763,
+   "texto": "só que foge da frente dos pontos turísticos,",
+   "antes_lufs": -22.2,
+   "ganho_db": 4.7,
+   "depois_lufs": -15.9
+  },
+  {
+   "fala": "f10",
+   "ini": 59.803,
+   "fim": 61.127,
+   "texto": "porque lá tende a ser mais caro.",
+   "antes_lufs": -19.2,
+   "ganho_db": 1.7,
+   "depois_lufs": -15.7
+  },
+  {
+   "fala": "f11",
+   "ini": 61.313,
+   "fim": 64.558,
+   "texto": "O certo mesmo é ir pelas ruazinhas de dentro pra procurar restaurantes bons.",
+   "antes_lufs": -16.4,
+   "ganho_db": -1.1,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f11",
+   "ini": 64.658,
+   "fim": 67.421,
+   "texto": "E fica ligado: se no cardápio tiver muita foto do prato,",
+   "antes_lufs": -17.6,
+   "ganho_db": 0.1,
+   "depois_lufs": -16.1
+  },
+  {
+   "fala": "f11",
+   "ini": 67.642,
+   "fim": 68.483,
+   "texto": "é pega-turista.",
+   "antes_lufs": -16.5,
+   "ganho_db": -1.0,
+   "depois_lufs": -16.3
+  },
+  {
+   "fala": "f12",
+   "ini": 68.68,
+   "fim": 70.812,
+   "texto": "Eu te garanto: Roma não é pra ver correndo,",
+   "antes_lufs": -14.6,
+   "ganho_db": -2.9,
+   "depois_lufs": -15.7
+  },
+  {
+   "fala": "f12",
+   "ini": 70.932,
+   "fim": 72.319,
+   "texto": "é pra quem chega preparado.",
+   "antes_lufs": -17.1,
+   "ganho_db": -0.4,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f13",
+   "ini": 72.493,
+   "fim": 73.217,
+   "texto": "Se você gostou,",
+   "antes_lufs": -15.1,
+   "ganho_db": -2.4,
+   "depois_lufs": -15.1
+  },
+  {
+   "fala": "f13",
+   "ini": 73.257,
+   "fim": 73.881,
+   "texto": "já me segue,",
+   "antes_lufs": -15.8,
+   "ganho_db": -1.7,
+   "depois_lufs": -15.2
+  },
+  {
+   "fala": "f13",
+   "ini": 73.921,
+   "fim": 76.213,
+   "texto": "que toda semana tem dicas de viagem aqui no perfil.",
+   "antes_lufs": -17.7,
+   "ganho_db": 0.2,
+   "depois_lufs": -16.0
+  }
+ ],
+ "resumo_frases": {
+  "frases": 41,
+  "antes": {
+   "min": -35.8,
+   "max": -12.2,
+   "desvio": 3.86
+  },
+  "depois": {
+   "min": -24.0,
+   "max": -14.6,
+   "desvio": 1.43
+  }
+ }
+}
