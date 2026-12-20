@@ -81,3 +81,28 @@ Ir pra Florença é muito caro? Nem sempre. 👀
 
 #florenca #viagemeuropa #dicasdeviagem
 ```
+
+---
+
+# YouTube Shorts · com SEO (20/12/2026)
+
+Pedido do Diego: "Florença pra youtube shorts legenda com seo". Mesmas regras da versão com SEO de Paris (`reels/paris-gratis/legenda_post.md`): busca principal na primeira linha do título e da descrição, palavras-chave em frases naturais, 3 hashtags. Guias de mercado, não regra oficial do YouTube.
+
+Título (59 caracteres):
+
+```
+Florença de graça: 10 pontos turísticos que não custam nada 💸
+```
+
+Descrição:
+
+```
+O que fazer em Florença de graça? Esse é um roteiro com 10 pontos turísticos de Florença que dá pra ver sem pagar nada: Duomo de Florença, Ponte Vecchio, Piazza della Signoria, Duomo por dentro, Loggia dei Lanzi, pôr do sol no Arno, Campanário de Giotto (por fora), Rampas do Poggi, Palazzo Vecchio (por fora) e o pôr do sol na Piazzale Michelangelo.
+
+0 euros em todos. O Campanário de Giotto e o Palazzo Vecchio cobram ingresso por dentro, e por isso aparecem só por fora. A Loggia dei Lanzi pede um ingresso gratuito retirado no local.
+
+💾 Salva esse Short pra montar o seu roteiro de Florença barato.
+🔔 Se inscreve no canal pra chegar sabendo quanto custa, o que evitar e o que vale a pena.
+
+#florenca #viagembarata #oquefazeremflorenca
+```
