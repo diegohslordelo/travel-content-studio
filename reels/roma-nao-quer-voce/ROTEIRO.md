@@ -1,8 +1,9 @@
 # Roma · "Roma não quer você lá" · 3 pulos do gato · Roteiro v1 (aguardando aprovação do Diego)
 
+**v2 (20/12/2026, pedido do Diego):** a dica de ouro deixou de ser Trastevere + Praça Garibaldi e virou a dos restaurantes (a maioria é boa; não comer na frente dos pontos turísticos; procurar os mais internos; cardápio com muita foto de prato tende a ser pega-turista). É dica do Diego.
 **Pedido do Diego (20/12/2026):** a mesma estrutura do Reel de Milão (v2) para Roma: 3 pulos do gato e CTA pedindo para seguir, sem "parte 2".
 **Estrutura:** a do Reel "A Disney de Paris não quer você lá" (`reels/disney-5-dicas/`, branch `claude/sharp-gauss-ycru43`; 43,5 mil visualizações), a mesma de Florença e Milão: **Jeito Errado × Jeito Certo** (Trello) em **tela dividida** (formato 01).
-**Vivências usadas:** só o que o Diego já relatou em 30/11/2026 (`reels/roma-erros-acertos/ROTEIRO_NARRADO.md`, branch `claude/intelligent-turing-0ud2xm`): não reservaram o subterrâneo do Coliseu (só a arena), ficaram de fora da Capela Sistina (esgotou), chegaram às 8h20 na Praça São Pedro vazia, perceberam que comer bem e mais barato era em Trastevere ou perto da Piazza Navona, e viram o pôr do sol na Praça Garibaldi com vinho.
+**Vivências usadas:** só o que o Diego já relatou em 30/11/2026 (`reels/roma-erros-acertos/ROTEIRO_NARRADO.md`, branch `claude/intelligent-turing-0ud2xm`): não reservaram o subterrâneo do Coliseu (só a arena), ficaram de fora da Capela Sistina (esgotou), chegaram às 8h20 na Praça São Pedro vazia, e perceberam que comer bem e mais barato era longe do Coliseu. A dica dos restaurantes é do Diego (20/12/2026).
 **Repetição:** os Reels `roma-dicas` (29/11) e `roma-erros-acertos` (30/11) já usaram parte destas dicas. Aqui muda a embalagem (gancho e estrutura da Disney). Se os dois já foram postados, vale espaçar.
 **Roteiro feito a partir do roteiro, não do acervo** (CLAUDE.md, 7). **DS só no CTA** (CLAUDE.md, 6).
 
@@ -23,7 +24,7 @@
 5. Mas calma aí que eu vou te ajudar. Eu vou te dar 3 pulos do gato com base na minha experiência em Roma.
 6. Primeiro: o ingresso do Coliseu já inclui o Fórum Romano e o Monte Palatino. E se você quer o subterrâneo, compra assim que abrir, trinta dias antes, porque esgota. A gente ficou de fora.
 7. Segundo: a Capela Sistina abre a venda sessenta dias antes, no site oficial. Essa a gente também perdeu. Mas chega cedo na Praça São Pedro: oito e vinte da manhã tava vazia, sem fila.
-8. E por último, a dica de ouro: fica em Trastevere, onde você come bem e mais barato, e reserva um fim de tarde pra Praça Garibaldi, lá no alto. Leva um vinho e vê Roma inteira lá de cima.
+8. E por último, a dica de ouro: a maioria dos restaurantes de Roma é boa, mas não come na frente dos pontos turísticos. Procura os restaurantes mais pra dentro das ruas. E se o cardápio tiver muita foto de prato, tende a ser pega-turista também.
 9. Eu te garanto: Roma não é pra ver correndo. É pra quem chega preparado.
 10. Se você gostou, já me segue aí que toda semana tem dica de viagem no perfil.
 ```
@@ -39,11 +40,11 @@
 | 5 | 19–23 s | Virada | 5 | Diego em tela cheia → gato âmbar dá 3 pulos pelos arcos do Coliseu em traço; 3 PULOS / DO GATO | Corte seco | swish no 1º pulo |
 | 6 | 23–32 s | Jeito certo 1 | 6 | Selo 1. Arcos do Coliseu (IMG_5255) → cartões do Fórum (IMG_5331) e do Palatino (IMG_5335) caem na palavra → calendário 30 DIAS sobre o subterrâneo (IMG_5261, véu 40%) | **Mergulho** para baixo em "subterrâneo" | `PDX_ar_longo` (−6 dB) |
 | 7 | 32–42 s | Jeito certo 2 | 7 | Selo 2. Calendário 60 DIAS sobre os Museus Vaticanos (véu 40%) → **Praça São Pedro vazia às 8h22, tela cheia** (IMG_5387) em "tava vazia" | Corte seco | — |
-| 8 | 42–51 s | Jeito certo 3 (dica de ouro) | 8 | Medalha DICA DE OURO → rua de Trastevere (foto CC0 da Piazza di Santa Maria in Trastevere, Commons) → subida do Gianicolo no fim de tarde (IMG_5508) → o vinho (IMG_5537) → Roma lá de cima (IMG_5519) | **Luz de passagem** (luz do sol) na entrada do mirante | impacto em "dica" (−4 dB) |
+| 8 | 42–51 s | Jeito certo 3 (dica de ouro) | 8 | Medalha DICA DE OURO → restaurantes de rua cheia ao lado de um ponto turístico (acervo, a escolher; ex.: Piazza Navona IMG_5133) com X em "não come na frente" → **chicote** para uma rua interna com mesas na calçada (acervo de Roma ou foto livre com crédito) em "mais pra dentro" → cardápio cheio de fotos de prato (desenho do formato, não foto de restaurante real) com carimbo PEGA-TURISTA | **Chicote** do ponto turístico para a rua interna | impacto em "dica" (−4 dB) · `PDX_swish` no chicote (−6 dB) |
 | 9 | 51–54 s | Mudança | 9 | Diego em tela cheia; NÃO É PRA VER / *correndo* | Corte seco | — |
 | 10 | 54–58 s | CTA (DS) | 10 | Pôr do sol do Gianicolo (IMG_5519) + **placa do DS V2** JÁ ME SEGUE AÍ / PRIMEIRO DIA → em "segue" | Chegada da placa | *clack* (−6 dB), único som do DS |
 
-**Duração:** ≈ 175 palavras, ≈ 55–58 s. Cada erro do bloco 4 é pago: subterrâneo → pulo 1, Sistina e fila de São Pedro → pulo 2, comer caro → dica de ouro. Para cortar, nesta ordem: (1) "o ingresso do Coliseu já inclui o Fórum Romano e o Monte Palatino"; (2) o bloco 9; nunca acelerar a voz.
+**Duração:** ≈ 180 palavras, ≈ 55–58 s. Cada erro do bloco 4 é pago: subterrâneo → pulo 1, Sistina e fila de São Pedro → pulo 2, comer caro do lado dos pontos turísticos → dica de ouro (restaurantes). Para cortar, nesta ordem: (1) "o ingresso do Coliseu já inclui o Fórum Romano e o Monte Palatino"; (2) o bloco 9; nunca acelerar a voz.
 
 ## Como gravar
 
@@ -52,8 +53,7 @@ Igual à Disney, Florença e Milão: do peito para cima, olhando para a lente, c
 ## A confirmar com o Diego antes de gravar
 
 1. **Bloco 4, "fila enorme na Praça São Pedro":** é o jeito errado genérico (o de vocês foi o contrário: vazia às 8h20). Se preferir só o que viveu, troque por "e vai pro Vaticano na hora que todo mundo vai".
-2. **Bloco 8, "onde você come bem e mais barato":** é a conclusão que você relatou em 30/11 (o erro foi ficar perto do Coliseu). Vocês não se hospedaram em Trastevere, por isso a fala recomenda e não diz "a gente ficou".
-3. **Bloco 8, vinho na Praça Garibaldi:** relato seu de 30/11 e o IMG_5537. Confirma que foi lá.
+2. **Bloco 8, "muita foto de prato":** entendi como cardápio (ou placa na porta) cheio de foto de prato. Se você quis dizer outra coisa, me fala que eu ajusto a frase.
 
 ## Fatos externos (conferidos em 20/12/2026)
 
