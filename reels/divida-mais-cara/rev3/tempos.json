@@ -1,0 +1,249 @@
+{
+ "fps": 30,
+ "cor": "HEVC 10 bits, HLG (arib-std-b67), BT.2020, igual aos brutos",
+ "duracao_s": 59.3,
+ "cortes": [
+  {
+   "id": "canal",
+   "fonte": "IMG_2068.MOV",
+   "entrada_s": 1.0,
+   "de": 0.0,
+   "ate": 5.4,
+   "descricao": "Amsterdam, canal com céu rosa (14/03 18h53) · gancho",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 0.15,
+   "correcao_max_px": 0.5
+  },
+  {
+   "id": "montjuic",
+   "fonte": "IMG_0568.MOV",
+   "entrada_s": 4.3,
+   "de": 5.4,
+   "ate": 9.667,
+   "descricao": "Barcelona, Marina andando até o Palau Nacional · 'E é bem provável'",
+   "recorte": "1216x2160 em (1004,0)",
+   "tremor_px_quadro": 1.62,
+   "correcao_max_px": 8.8
+  },
+  {
+   "id": "grandplace2",
+   "fonte": "IMG_2397.MOV",
+   "entrada_s": 0.4,
+   "de": 9.667,
+   "ate": 11.767,
+   "descricao": "Bruxelas, praça acendendo as luzes (15/03 19h02) · 'Não tô falando'",
+   "recorte": "1216x2160 em (1312,0)",
+   "tremor_px_quadro": 6.83,
+   "correcao_max_px": 12.9
+  },
+  {
+   "id": "diego_dlp",
+   "fonte": "IMG_3445.MOV",
+   "entrada_s": 0.3,
+   "de": 11.767,
+   "ate": 14.167,
+   "descricao": "Disney, Diego andando de mochila (de costas) · 'financiamento'",
+   "recorte": "1216x2160 em (1312,0)",
+   "tremor_px_quadro": 2.47,
+   "correcao_max_px": 10.3
+  },
+  {
+   "id": "florenca",
+   "fonte": "IMG_5519.MOV",
+   "entrada_s": 1.0,
+   "de": 14.167,
+   "ate": 17.333,
+   "descricao": "Florença, mirante no fim de tarde · 'Eu tô falando'",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 2.29,
+   "correcao_max_px": 1.2
+  },
+  {
+   "id": "aviao",
+   "fonte": "IMG_1369.MOV",
+   "entrada_s": 1.0,
+   "de": 17.333,
+   "ate": 19.8,
+   "descricao": "Chegando em Amsterdam, asa do avião · 'Ah, quando sobrar' (viajo)",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 0.56,
+   "correcao_max_px": 1.4
+  },
+  {
+   "id": "selfie_bcn",
+   "fonte": "IMG_0697-1.MOV",
+   "entrada_s": 0.3,
+   "de": 19.8,
+   "ate": 21.933,
+   "descricao": "Barcelona, selfie dos dois sorrindo, sem fala · 'quando o negócio' (descanso)",
+   "recorte": "1214x2158 em (0,0)",
+   "tremor_px_quadro": 1.15,
+   "correcao_max_px": 12.7
+  },
+  {
+   "id": "selfie_bxl",
+   "fonte": "IMG_2290.MOV",
+   "entrada_s": 1.1,
+   "de": 21.933,
+   "ate": 24.633,
+   "descricao": "Bruxelas, selfie dos dois no Mont des Arts, sem fala · 'quando a vida' (aproveito)",
+   "recorte": "1216x2160 em (1312,0)",
+   "tremor_px_quadro": 6.1,
+   "correcao_max_px": 38.0
+  },
+  {
+   "id": "milà_noite",
+   "fonte": "IMG_1105.MOV",
+   "entrada_s": 0.5,
+   "de": 24.633,
+   "ate": 28.533,
+   "descricao": "Barcelona, Casa Milà acendendo (10/03 19h05) · 'Meu parceiro'",
+   "recorte": "1216x2160 em (1312,0)",
+   "tremor_px_quadro": 3.2,
+   "correcao_max_px": 5.2
+  },
+  {
+   "id": "batllo",
+   "fonte": "IMG_1093.MOV",
+   "entrada_s": 0.4,
+   "de": 28.533,
+   "ate": 31.133,
+   "descricao": "Barcelona, Casa Batlló de baixo para cima · 'Mas pô' (construir)",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 0.36,
+   "correcao_max_px": 0.5
+  },
+  {
+   "id": "selfie_ams",
+   "fonte": "IMG_1691.MOV",
+   "entrada_s": 0.3,
+   "de": 31.133,
+   "ate": 33.6,
+   "descricao": "Amsterdam, selfie dos dois no Vondelpark, sem fala · 'Claro que tem'",
+   "recorte": "1216x2160 em (1312,0)",
+   "tremor_px_quadro": 4.25,
+   "correcao_max_px": 26.5
+  },
+  {
+   "id": "castelo",
+   "fonte": "IMG_3536.MOV",
+   "entrada_s": 0.5,
+   "de": 33.6,
+   "ate": 35.9,
+   "descricao": "Disney, castelo ao entardecer (18/03 19h08) · 'Só que tem uma armadilha'",
+   "recorte": "1216x2160 em (1312,0)",
+   "tremor_px_quadro": 3.91,
+   "correcao_max_px": 6.3
+  },
+  {
+   "id": "diego_brg",
+   "fonte": "IMG_2489.MOV",
+   "entrada_s": 2.5,
+   "de": 35.9,
+   "ate": 38.5,
+   "descricao": "Bruges, Diego andando na praça (de costas) · 'Você acredita'",
+   "recorte": "1216x2160 em (1312,0)",
+   "tremor_px_quadro": 1.85,
+   "correcao_max_px": 5.9
+  },
+  {
+   "id": "beco_brg",
+   "fonte": "IMG_2427.MOV",
+   "entrada_s": 1.0,
+   "de": 38.5,
+   "ate": 40.767,
+   "descricao": "Bruges, Marina andando na viela · 'sem contas'",
+   "recorte": "1216x2160 em (1312,0)",
+   "tremor_px_quadro": 1.81,
+   "correcao_max_px": 12.6
+  },
+  {
+   "id": "arno",
+   "fonte": "IMG_5634.MOV",
+   "entrada_s": 2.0,
+   "de": 40.767,
+   "ate": 43.933,
+   "descricao": "Florença, rio Arno no pôr do sol · 'E sabe quando'",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 0.07,
+   "correcao_max_px": 0.2
+  },
+  {
+   "id": "sol_roma",
+   "fonte": "IMG_5206.MOV",
+   "entrada_s": 3.5,
+   "de": 43.933,
+   "ate": 44.833,
+   "descricao": "Roma, sol se pondo no Pincio · 'Nunca!'",
+   "recorte": "1080x1920 em (0,0)",
+   "tremor_px_quadro": 3.15,
+   "correcao_max_px": 1.1
+  },
+  {
+   "id": "diego_arco",
+   "fonte": "IMG_0781.MOV",
+   "entrada_s": 2.0,
+   "de": 44.833,
+   "ate": 47.6,
+   "descricao": "Barcelona, Diego andando até o Arco do Triunfo · 'Sempre vai ter'",
+   "recorte": "1216x2160 em (1312,0)",
+   "tremor_px_quadro": 2.38,
+   "correcao_max_px": 9.0
+  },
+  {
+   "id": "ponte",
+   "fonte": "IMG_5809.MOV",
+   "entrada_s": 1.0,
+   "de": 47.6,
+   "ate": 50.1,
+   "descricao": "Florença, ponte no pôr do sol · 'Então, meu parceiro'",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 0.28,
+   "correcao_max_px": 0.7
+  },
+  {
+   "id": "alameda2",
+   "fonte": "IMG_2594.MOV",
+   "entrada_s": 1.5,
+   "de": 50.1,
+   "ate": 51.833,
+   "descricao": "Bruges, Marina andando na alameda · 'ganhe dinheiro'",
+   "recorte": "1216x2160 em (1312,0)",
+   "tremor_px_quadro": 7.69,
+   "correcao_max_px": 10.3
+  },
+  {
+   "id": "thunder",
+   "fonte": "IMG_4525.mov",
+   "entrada_s": 45.5,
+   "de": 51.833,
+   "ate": 54.033,
+   "descricao": "Disney, selfie dos dois na Big Thunder Mountain · 'mas aproveita o caminho'",
+   "recorte": "1080x1920 em (0,0)",
+   "tremor_px_quadro": 1.93,
+   "correcao_max_px": 20.4
+  },
+  {
+   "id": "piazzale",
+   "fonte": "IMG_5963.MOV",
+   "entrada_s": 3.0,
+   "de": 54.033,
+   "ate": 56.4,
+   "descricao": "Florença, horizonte no pôr do sol · 'Porque o tempo'",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 1.51,
+   "correcao_max_px": 2.3
+  },
+  {
+   "id": "veneza",
+   "fonte": "IMG_6098.MOV",
+   "entrada_s": 5.0,
+   "de": 56.4,
+   "ate": 59.3,
+   "descricao": "Veneza, Grande Canal no pôr do sol · 'que você não consegue pagar depois'",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 1.5,
+   "correcao_max_px": 0.6
+  }
+ ]
+}
