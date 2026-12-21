@@ -1,17 +1,15 @@
 {
-  "extraKnownMarketplaces": {
-    "sofia-plugins": {
-      "source": { "source": "github", "repo": "Criadores-do-Futuro/sofia-plugins" }
-    },
-    "criadores-do-futuro": {
-      "source": { "source": "github", "repo": "Criadores-do-Futuro/sofia-estrategista" }
-    }
-  },
   "enabledPlugins": {
-    "sofia-estrategista@criadores-do-futuro": true,
-    "sofia-painel@criadores-do-futuro": true,
     "sofia-br@sofia-plugins": true,
     "sofia-latam@sofia-plugins": true,
     "sofia-english@sofia-plugins": true
+  },
+  "extraKnownMarketplaces": {
+    "sofia-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "Criadores-do-Futuro/sofia-plugins"
+      }
+    }
   }
 }
