@@ -74,12 +74,12 @@ Este arquivo **não** descreve a identidade visual. Cores, fontes, componentes, 
 | Procedimento | Passo a passo do vídeo longo para uma cidade nova | `docs/VIDEO_LONGO_PASSO_A_PASSO.md` | Receita refeita do vlog de Amsterdam (`reels/ams-yt/`): pasta, scripts, ordem de trabalho, objetos, narrações, áudio, render e entrega. Os requisitos do DS V2, dos tokens e de `VIDEO_LONGO_YOUTUBE.md` prevalecem |
 | Procedimento | Padrão de revisão de áudio (vídeos longos do YouTube) | `docs/AUDIO_REVIEW_STANDARD.md` | Método, checklist e relatório da revisão de áudio. Os requisitos do DS V2 e dos tokens prevalecem sobre ele |
 | Apoio | Instrução-base | `docs/design-system-marca-viagens.md` | Método e teoria (o porquê). As cores e fontes "sugeridas" dele não valem como identidade |
-| Roteiro e formato | Trello "Formatos Criativos de Conteúdo [Alunos]" | `docs/ESTRUTURAS_DE_ROTEIRO.md` e `docs/FORMATOS_TRELLO.md` (espelhos do quadro, https://trello.com/b/VOx6su53/formatos-criativos-de-conteudo-alunos) | Estruturas de roteiro e formatos (tela dividida, tela verde, narrado e, quando incorporados, os demais). Decisão do Diego, 28/10/2026: **é a referência** para estrutura e formato de roteiro. Não vale sobre o DS V2 (identidade visual) nem sobre as regras de marca |
+| Roteiro e formato | Sofia (plugins `sofia-estrategista`, do marketplace `Criadores-do-Futuro/sofia-estrategista`, e `sofia-br`, do marketplace `Criadores-do-Futuro/sofia-plugins`) | Configurados em `.claude/settings.json` | Método de roteiro de vídeo curto: ideia, pesquisa com fonte, formato, estrutura, hook, roteiro, legenda e crítica. Decisão do Diego, 21/12/2026: **é a referência** para estrutura e formato de roteiro e substitui o Trello. A `sofia-estrategista` é a principal (versão do curso Criador Estrategista; o método chega pelo conector depois do login do Diego); sem o conector, vale a `sofia-br`. Não vale sobre o DS V2 (identidade visual) nem sobre as regras de marca |
 
 As fontes do DS V2 ainda não estão no repositório (seção 14).
 
 **Em caso de conflito:**
-- **Roteiro e formato** (decisão do Diego, 28/10/2026): entre o Trello e o que o Claude já sabe ou lembra sobre estrutura de roteiro e formato de vídeo, **vale o Trello**. Os espelhos em `docs/` copiam o quadro sem acréscimos; se o quadro mudar, atualize o espelho. Só as listas já incorporadas valem como referência (hoje: "Estruturas de roteiro" e os formatos 01 Tela dividida, 02 Tela verde e 04 Narrado). O Trello não substitui o DS V2, os tokens, as regras editoriais (seção 9) nem a referência de conteúdo no que não trata de roteiro e formato.
+- **Roteiro e formato** (decisão do Diego, 21/12/2026, que substitui a de 28/10/2026): entre a Sofia e o que o Claude já sabe ou lembra sobre estrutura de roteiro e formato de vídeo, **vale a Sofia**. O Trello deixou de ser referência: `docs/ESTRUTURAS_DE_ROTEIRO.md` e `docs/FORMATOS_TRELLO.md` ficam no repositório só como histórico. A Sofia não substitui o DS V2, os tokens, as regras editoriais (seção 9) nem a referência de conteúdo no que não trata de roteiro e formato. Nada é publicado ou agendado pela Sofia (`/publicar`) sem pedido explícito do Diego.
 - Uma regra específica de Reel não altera o Design System.
 - Uma regra antiga da V1 (ou da v0) não prevalece sobre a V2.
 - **DS × tokens × bundle** (decisão do Diego, 05/10/2026): os tokens valem para **valores**; o brand book vale para **regras**; o bundle é só implementação de prévia e, se divergir, corrige-se o bundle.
@@ -120,22 +120,21 @@ A referência de conteúdo Instagram é a fonte destas regras. Consulte o docume
 5. **Calendário e testes:** planos antes, durante e depois de cada viagem.
 6. **Métricas:** interpretação dos Insights e recomendação do próximo teste.
 
-**Montagem de roteiro de Reel** (decisão do Diego, 28/10/2026). **Toda vez** que for montar um roteiro, leia antes, nesta ordem:
+**Montagem de roteiro de Reel** (decisão do Diego, 28/10/2026; referência trocada do Trello para a Sofia em 21/12/2026). **Toda vez** que for montar um roteiro, leia antes, nesta ordem:
 
 | # | Arquivo | Para quê |
 |---|---|---|
-| 1 | `docs/ESTRUTURAS_DE_ROTEIRO.md` | As 5 estruturas do Trello (AIDA, I.H.C., Jeito Errado × Jeito Certo, Ele-Eu-Você-Futuro, Análise Estratégica). É a referência de estrutura |
-| 2 | `docs/FORMATOS_TRELLO.md` | Formatos do Trello (tela dividida, tela verde, narrado), com os roteiros virais analisados e o prompt de adaptação (proibido inventar história; fato real e verificável) |
-| 3 | `docs/FORMATOS_REELS.md` | Como o perfil executa o formato: anatomia da tela, composições, legendas, sincronia, material de apoio, montagem do roteiro e QA |
-| 4 | `docs/REFERENCIA_EDICAO_FORMATOS.md` | Edição: transições por momento do roteiro, sons e volumes, ferramentas, checklist e o que as 9 referências ensinam (análise completa em `docs/referencias/`) |
-| 5 | `design-system/sons/externos/README.md` | Kit de sons de transição (`PDX_*`) |
-| 6 | `docs/referencia-conteudo-instagram.md` | Gancho, duração, CTA único e checklist pré-publicação |
+| 1 | Sofia (skill `sofia-estrategista`; sem conector, `sofia-br`) | Método de estrutura, formato, hook e roteiro, com a equipe de revisão e a conferência dela. É a referência de roteiro (decisão do Diego, 21/12/2026). Fato externo só com fonte aberta; nada inventado |
+| 2 | `docs/FORMATOS_REELS.md` | Como o perfil executa o formato: anatomia da tela, composições, legendas, sincronia, material de apoio, montagem do roteiro e QA |
+| 3 | `docs/REFERENCIA_EDICAO_FORMATOS.md` | Edição: transições por momento do roteiro, sons e volumes, ferramentas, checklist e o que as 9 referências ensinam (análise completa em `docs/referencias/`) |
+| 4 | `design-system/sons/externos/README.md` | Kit de sons de transição (`PDX_*`) |
+| 5 | `docs/referencia-conteudo-instagram.md` | Gancho, duração, CTA único e checklist pré-publicação |
 
 Como entregar:
-- **Duas opções**, cada uma com estrutura e formato do Trello, gancho pronto, roteiro em tabela (tempo, fala, imagem/fundo, transição e som) e o sinal que favorece. Depois, **uma recomendação** com o motivo.
+- **Duas opções**, cada uma com estrutura e formato da Sofia, gancho pronto, roteiro em tabela (tempo, fala, imagem/fundo, transição e som) e o sinal que favorece. Depois, **uma recomendação** com o motivo.
 - O texto que o Diego vai **gravar no quarto** sai num bloco de código, com as instruções de gravação.
 - **O roteiro nasce do roteiro, não do acervo** (decisão do Diego, 04/11/2026). Quando ele pedir um Reel sobre uma cidade, entregue um roteiro **pensado para viralizar**: gancho forte, vida, identidade e retenção do primeiro ao último segundo. **Esqueça os vídeos do acervo ao montar o roteiro**: não parta das falas, dos clipes nem da linha do tempo da viagem. O acervo dos Reels é só um **backlog de paisagens** para ilustrar o que o Diego fala; a imagem se escolhe depois que o roteiro está pronto. O poder está no roteiro.
-- Fatos externos (história, números, curiosidades) são reais e verificáveis, com fonte (prompt do Trello). Dado pessoal da viagem que faltar (valor, hora, lugar) fica marcado como a confirmar e nunca é inventado.
+- Fatos externos (história, números, curiosidades) são reais e verificáveis, com fonte (regra da Sofia: dado sem fonte fica fora do roteiro). Dado pessoal da viagem que faltar (valor, hora, lugar) fica marcado como a confirmar e nunca é inventado.
 - DS só no CTA final (seção 6). O roteiro aprovado é salvo em `reels/<reel>/`.
 
 **Planejamento operacional** (`planejamento/planejamento-primeiro-dia-v5.html`, V5 de 15/10/2026, feita sobre a V4 que o Diego enviou; a V4 fica em `planejamento/versoes/`):
@@ -201,7 +200,7 @@ travel-content-studio/
 ├── README.md        visão geral e como recuperar o que foi removido
 ├── CLAUDE.md        este manual
 ├── design-system/   DS V2, tokens, bundle, Remotion, kit, sons e fontes (ver design-system/README.md)
-├── docs/            referência de conteúdo Instagram, estruturas e formatos do Trello, guias de formato e de edição, prompts e análises de referência, instrução-base do DS e padrões do YouTube
+├── docs/            referência de conteúdo Instagram, estruturas e formatos do Trello (histórico, aposentados em 21/12/2026), guias de formato e de edição, prompts e análises de referência, instrução-base do DS e padrões do YouTube
 ├── acervo/          base de acervo: índice, transcrição e linha do tempo de cada cidade (Colab, 15/10/2026)
 ├── planejamento/    painel V5, auditoria criativa, banco de ideias, CSVs de auditoria, scripts e versões
 └── reels/           um Reel por pasta, uma revisão por subpasta (brutos em reels/<reel>/fonte/, fora do git)
@@ -284,3 +283,4 @@ Questões em aberto. Esta seção não cria regras.
 17. **DS só no CTA dos Reels:** decisão do Diego em 28/10/2026 (seção 6). O brand book (estrutura do Reel, objetos, legendas, transições e sons 4.4–4.6) e os tokens não foram alterados; atualizar depende de pedido dele. A Pendência 14 (moeda no Recibo e no Placar) deixa de se aplicar a Reels.
 18. **Som `keen` do fim do gancho:** decisão do Diego em 01/11/2026 (seção 12, Padrão de edição). Origem e licença do som não informadas (veio de um vídeo enviado por ele); ninguém ouviu o arquivo pelo repositório. O volume de −6 dB da voz é provisório.
 19. **Padrão de edição × vídeo longo do YouTube:** o padrão de 19/11/2026 (seção 12) vale "para todos os vídeos", mas a legenda gravada e o "sem música de fundo" divergem de `docs/VIDEO_LONGO_YOUTUBE.md` (16/10/2026: só `.srt`; música da Biblioteca de áudio do YouTube). Falta o Diego dizer se o vídeo longo também muda.
+20. **Sofia × regras do CLAUDE.md** (decisão do Diego, 21/12/2026: Sofia como referência de roteiro). Pontos a decidir: (a) a Sofia entrega **um** roteiro e para só na escolha do hook, e a seção 7 pede **duas opções** e uma recomendação; até o Diego dizer, vale a seção 7. (b) `docs/FORMATOS_REELS.md` e `docs/REFERENCIA_EDICAO_FORMATOS.md` ainda citam o Trello; atualizar depende de pedido dele. (c) O método da `sofia-estrategista` chega pelo conector `plataforma.criadorestrategista.com.br`, que exige o login do Diego (comando `/sofia-estrategista:conectar`); sem login, vale a `sofia-br`. (d) A Sofia tem regras de texto próprias (sem travessão, sem "não é X, é Y", sem advérbio em -mente, sem pergunta retórica fora do CTA); valem nos roteiros e legendas, sem mudar a identidade verbal do DS V2.
