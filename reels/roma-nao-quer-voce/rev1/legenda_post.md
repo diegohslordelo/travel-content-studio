@@ -17,14 +17,14 @@ Dicas de Roma pra quem vai pela primeira vez: a cidade recebeu quase 23 milhões
 
 3️⃣ Onde comer em Roma: fuja da frente dos pontos turísticos, que é mais caro. Vá pelas ruazinhas de dentro, onde ficam os restaurantes bons. Cardápio com muita foto de prato? Pega-turista.
 
-Salva esse post pra consultar antes da sua viagem para Roma. Se você gostou, já me segue que toda semana tem dica de viagem aqui no perfil.
+Esse é o meu roteiro em Roma pra quem vai pela primeira vez. Se você gostou, já me segue que toda semana tem dica de viagem aqui no perfil.
 
 Fonte: Turismo Roma (turismoroma.it), dados de 2025. Teto da Capela Sistina: Gary Todd, CC0.
 
 #roma #dicasderoma #viagemparaitalia #coliseu #vaticano #primeirodia
 ```
 
-**Atenção ao CTA único:** o texto acima tem "salva" **e** "me segue". Pela referência (3.4), é um ou outro. A versão que vale é a do vídeo, que pede **seguir**. Se você preferir seguir só o CTA do vídeo, apague a frase "Salva esse post pra consultar antes da sua viagem para Roma." (ela está só para o SEO de "viagem para Roma" e pode ser trocada por "Esse é o meu roteiro em Roma pra quem vai pela primeira vez.").
+O CTA é um só (seguir), igual ao do vídeo.
 
 ## TikTok
 
