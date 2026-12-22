@@ -39,7 +39,7 @@ Um arquivo por bloco. No quarto, sem acelerar, com um segundo de silêncio no co
 
 14  Confesso que trapaceamos: o Rijksmuseum e o Van Gogh a gente só viu por fora.
 
-15  Provavelmente hoje a gente iria na primavera. Se você puder, vá. Se só der no frio, não se desespere. Amsterdam é encantadora e você vai aproveitar cada rua.
+15  Acho que hoje a gente iria na primavera. Se você puder, vá. Se só der no frio, não se desespere. Amsterdam é encantadora e você vai aproveitar cada rua.
 
 16  Se você gostou desse vídeo, me segue aí para mais dicas e roteiros de viagem.
 ```
@@ -64,7 +64,7 @@ Os tempos são estimativas. Os arquivos são candidatos tirados das transcriçõ
 | 12 | 44,8–48,6 | Último dia: De Pijp, bairro de morador, e um croquete na FEBO que é bom demais. | Sarphatipark (`IMG_1903`); o croquete (`IMG_1921`) | corte seco |
 | 13 | 48,6–52,4 | Para fechar, fomos na Heineken Experience, e vale a pena até pra quem não bebe cerveja. | Fachada e interior da Heineken (`IMG_1953`, `IMG_2042`) | corte seco |
 | 14 | 52,4–56,0 | Confesso que trapaceamos: o Rijksmuseum e o Van Gogh a gente só viu por fora. | Praça dos Museus (`IMG_1647`) | corte seco |
-| 15 | 56,0–62,6 | Provavelmente hoje a gente iria na primavera. Se você puder, vá. Se só der no frio, não se desespere. Amsterdam é encantadora e você vai aproveitar cada rua. | Ruas e canais, o plano mais bonito de cada frase (a escolher) | corte seco |
+| 15 | 56,0–62,6 | Acho que hoje a gente iria na primavera. Se você puder, vá. Se só der no frio, não se desespere. Amsterdam é encantadora e você vai aproveitar cada rua. | Ruas e canais, o plano mais bonito de cada frase (a escolher) | corte seco |
 | 16 | 62,6–66,2 | Se você gostou desse vídeo, me segue aí para mais dicas e roteiros de viagem. | Volta ao quadro do gancho (loop); placa `SEGUE O PERFIL / @PRIMEIRODIAEM` | corte seco; *clack* da placa |
 
 ## Padrão de edição (o da Disney)
