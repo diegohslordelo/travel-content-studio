@@ -1,83 +1,87 @@
-# Reel "Amsterdam não te quer lá" · roteiro (rascunho, aguarda aprovação do Diego)
+# Reel "Amsterdam não te quer lá" · roteiro v2 (rascunho, aguarda aprovação do Diego)
 
-**Base** (pedido do Diego, 22/12/2026: só o Reel da Disney e a Sofia): formato Narrado, estrutura AIDA, voz gravada no quarto sobre imagens da viagem (12 a 14/03/2026), padrão do Reel da Disney REV2 (branch `claude/new-session-a5toxu`, `reels/disney-atracoes/`). As listas do Trello não foram usadas.
+**Base** (pedido do Diego, 22/12/2026): o molde do Reel da Disney REV2 (branch `claude/new-session-a5toxu`, `reels/disney-atracoes/`) e a Sofia. Narrado, estrutura AIDA, voz gravada no quarto sobre imagens de 12 a 14/03/2026. A v1 (lista de regras da cidade) foi recusada por não seguir o molde; está no histórico do git.
 
-**Duração:** ≈ 43 s (173 palavras no ritmo da voz decupada da Disney, 4,2 palavras/s, + 1,6 s de cauda). A Sofia estima 69 s num ritmo de 150 palavras/min.
+**Molde:** gancho com desafio → "Vem comigo…" → o que fizemos, em ordem, com uma opinião em cada parada → "Confesso que trapaceamos" → conselho → "me segue".
 
-**Sinal que favorece:** envio para quem vai a Amsterdam e retenção pela lista de motivos.
+**Duração:** ≈ 68 s (278 palavras no ritmo da voz decupada da Disney, 4,2 palavras/s, + 1,6 s de cauda). A Disney saiu com 68 s.
 
 ## Texto para gravar
 
-Um arquivo por bloco, como na Disney. No quarto, sem acelerar, com um segundo de silêncio no começo e no fim de cada arquivo.
+Um arquivo por bloco. No quarto, sem acelerar, com um segundo de silêncio no começo e no fim.
 
 ```
-01  Amsterdam não te quer lá.
+01  Amsterdam não te quer lá. Foi o que pareceu quando a gente chegou, e nós tínhamos dois casacos e um sonho.
 
-02  A prefeitura fez até anúncio mandando britânico farrista ficar longe. E nós fomos, com dois casacos e um sonho.
+02  Vem comigo que eu vou te mostrar tudo o que fizemos e o que você pode fazer em três dias em Amsterdam.
 
-03  Vem comigo ver o que essa cidade faz pra te botar pra correr.
+03  Começamos procurando comida e demos de cara com as Dancing Houses, as casas tortas. E aquele vento matando a gente.
 
-04  Primeiro, o bolso: a taxa de turista é doze e meio por cento da diária, a maior da Europa. E em 2027 vai pra dezesseis.
+04  Depois fomos pra Praça Dam, e é tanta bicicleta que você fica com medo de ser atropelado.
 
-05  Hotel novo, só se outro fechar.
+05  Era pra ser um doce, mas a gente passou na Manneken Pis e virou batata frita.
 
-06  Maconha na rua no centro antigo pode dar multa de cem euros.
+06  De lá, Tony's Chocolonely e um stroopwafel quentinho, feito na hora.
 
-07  Na Red Light, nem tour guiado pode. A gente passou lá bem rápido.
+07  E fechamos o primeiro dia na Red Light. Confesso que foi bem rápido, é uma reta.
 
-08  Aí vêm as bicicletas, muita bicicleta, e você atravessa com medo de ser atropelado.
+08  Segundo dia: chuva, véi. Compramos um guarda-chuva e fomos pra Casa de Anne Frank. Muito forte.
 
-09  E se a prefeitura não te expulsar, o frio tenta: onze graus com sensação de três.
+09  Depois, mercado Albert Cuyp: sanduíche de frango e stroopwafel de novo.
 
-10  Confesso que a cidade me ganhou mesmo assim, e eu entendo ela querer sossego.
+10  No Vondelpark, o jardim de rosas sem uma rosa e a piscina sem água. Aí eu tive certeza: a cidade não queria a gente.
 
-11  Se você vai pra bagunçar, fica em casa. Se vai pra conhecer, pode ir: leva casaco, que Amsterdam é linda demais.
+11  Mesmo assim, fomos pro bairro Jordaan e teve batata de novo, na Fabel Friet.
 
-12  Se você gostou desse vídeo, me segue aí para mais dicas e roteiros de viagem.
+12  Último dia: De Pijp, bairro de morador, e um croquete na FEBO que é bom demais.
+
+13  Para fechar, fomos na Heineken Experience, e vale a pena até pra quem não bebe cerveja.
+
+14  Confesso que trapaceamos: o Rijksmuseum e o Van Gogh a gente só viu por fora.
+
+15  Provavelmente hoje a gente iria na primavera. Se você puder, vá. Se só der no frio, não se desespere. Amsterdam é encantadora e você vai aproveitar cada rua.
+
+16  Se você gostou desse vídeo, me segue aí para mais dicas e roteiros de viagem.
 ```
 
-## Roteiro de montagem
+## Montagem
 
-Os tempos são estimativas; os reais saem do alinhamento da voz. As imagens são a indicação do que procurar no acervo: ninguém conferiu os planos nas folhas de contato.
+Os tempos são estimativas. Os arquivos são candidatos tirados das transcrições e do vlog: os planos ainda não foram conferidos nas folhas de contato nem medidos quanto ao tremor.
 
-| # | Tempo (s) | Fala (resumo) | Imagem | Entrada e som |
+| # | Tempo (s) | Fala | Imagem | Entrada e efeito |
 |---|---|---|---|---|
-| 01 | 0,0–2,0 | gancho | Canal com casas tortas no fim de tarde, o plano mais forte e estável. Texto garrafal: `AMSTERDAM / NÃO TE / QUER LÁ.` | início; `keen` com o pico no corte do fim |
-| 02 | 2,0–6,7 | anúncio + casacos | Praça Dam cheia; corte em "nós fomos" para vocês dois agasalhados (procurar `D7785D07…mp4`, o dos dois casacos) | corte seco |
-| 03 | 6,7–9,8 | "Vem comigo" | Marina ou você andando à beira do canal e olhando para a câmera | corte seco |
-| 04 | 9,8–15,5 | taxa | Fachada e entrada do hotel (perto de `IMG_1390`); em "maior da Europa", multidão no centro | corte seco |
-| 05 | 15,5–17,5 | hotel | Fachada de hotel; o quadro congela em "fechar" | corte seco; `PDX_obturador` |
-| 06 | 17,5–20,1 | maconha | Fachada de coffeeshop ou rua do centro antigo | corte seco |
-| 07 | 20,1–23,2 | Red Light | Canal com as luzes vermelhas, de longe, sem janelas nem pessoas identificáveis | corte seco |
-| 08 | 23,2–26,5 | bicicletas | Bicicletas cruzando a tela (perto de `IMG_1440`) | corte seco |
-| 09 | 26,5–30,1 | frio | Vocês encolhidos no frio; em "onze graus", o guarda-chuva (`IMG_1536` a `1538`) | chicote; `PDX_swish` |
-| 10 | 30,1–33,4 | confissão | O canal mais bonito, plano parado | corte seco |
-| 11 | 33,4–38,4 | conselho | "fica em casa": rua à noite; "pode ir": vocês andando de casaco | corte seco |
-| 12 | 38,4–43,6 | CTA | Volta ao quadro do gancho (loop). Placa `SEGUE O PERFIL / @PRIMEIRODIAEM` em "segue" | corte seco; *clack* da placa |
+| 01 | 0,0–5,3 | Amsterdam não te quer lá. Foi o que pareceu quando a gente chegou, e nós tínhamos dois casacos e um sonho. | Gancho em letras garrafais sobre um canal no fim de tarde; em "Foi o que pareceu", a chegada no frio (`IMG_1383`, `IMG_1384`) | início; `keen` no corte do gancho |
+| 02 | 5,3–10,5 | Vem comigo que eu vou te mostrar tudo o que fizemos e o que você pode fazer em três dias em Amsterdam. | Marina andando na rua e virando para a câmera (a escolher) | corte seco |
+| 03 | 10,5–15,2 | Começamos procurando comida e demos de cara com as Dancing Houses, as casas tortas. E aquele vento matando a gente. | Dancing Houses (`IMG_1406`, `IMG_1409`) | corte seco |
+| 04 | 15,2–19,3 | Depois fomos pra Praça Dam, e é tanta bicicleta que você fica com medo de ser atropelado. | Praça Dam (`IMG_1425`); bicicletas cruzando (`IMG_1440`) | corte seco; queda depois de "atropelado" |
+| 05 | 19,3–23,0 | Era pra ser um doce, mas a gente passou na Manneken Pis e virou batata frita. | A batata na mão (`IMG_1449`) | entra pela queda |
+| 06 | 23,0–25,7 | De lá, Tony's Chocolonely e um stroopwafel quentinho, feito na hora. | Tony's (`IMG_1454`); stroopwafel na chapa (`IMG_1479`) | corte seco |
+| 07 | 25,7–29,4 | E fechamos o primeiro dia na Red Light. Confesso que foi bem rápido, é uma reta. | Canal com luz vermelha, de longe, sem janelas nem pessoas identificáveis | corte seco |
+| 08 | 29,4–33,2 | Segundo dia: chuva, véi. Compramos um guarda-chuva e fomos pra Casa de Anne Frank. Muito forte. | O guarda-chuva (`IMG_1537`); fachada da Casa de Anne Frank | chicote na troca de dia |
+| 09 | 33,2–35,8 | Depois, mercado Albert Cuyp: sanduíche de frango e stroopwafel de novo. | A rua do mercado (`IMG_1576`); o doce (`IMG_1614`) | corte seco |
+| 10 | 35,8–41,5 | No Vondelpark, o jardim de rosas sem uma rosa e a piscina sem água. Aí eu tive certeza: a cidade não queria a gente. | Jardim seco (`IMG_1752`); piscina vazia (`IMG_1743`, `IMG_1745`) | quadro congela em "gente" |
+| 11 | 41,5–44,8 | Mesmo assim, fomos pro bairro Jordaan e teve batata de novo, na Fabel Friet. | Canais do Jordaan; a batata da Fabel Friet (`IMG_1817`) | corte seco |
+| 12 | 44,8–48,6 | Último dia: De Pijp, bairro de morador, e um croquete na FEBO que é bom demais. | Sarphatipark (`IMG_1903`); o croquete (`IMG_1921`) | corte seco |
+| 13 | 48,6–52,4 | Para fechar, fomos na Heineken Experience, e vale a pena até pra quem não bebe cerveja. | Fachada e interior da Heineken (`IMG_1953`, `IMG_2042`) | corte seco |
+| 14 | 52,4–56,0 | Confesso que trapaceamos: o Rijksmuseum e o Van Gogh a gente só viu por fora. | Praça dos Museus (`IMG_1647`) | corte seco |
+| 15 | 56,0–62,6 | Provavelmente hoje a gente iria na primavera. Se você puder, vá. Se só der no frio, não se desespere. Amsterdam é encantadora e você vai aproveitar cada rua. | Ruas e canais, o plano mais bonito de cada frase (a escolher) | corte seco |
+| 16 | 62,6–66,2 | Se você gostou desse vídeo, me segue aí para mais dicas e roteiros de viagem. | Volta ao quadro do gancho (loop); placa `SEGUE O PERFIL / @PRIMEIRODIAEM` | corte seco; *clack* da placa |
 
-## Padrão de edição (Reel da Disney)
+## Padrão de edição (o da Disney)
 
-- 1080 × 1920, 30 fps. Cenas de 2 a 3 s; bloco maior que 3 s ganha duas imagens.
-- Voz decupada no silêncio, sem acelerar. 0,30 s depois do gancho.
-- Gancho em Anton, x 72, uma linha por vez na palavra, a última em âmbar.
+- 1080 × 1920, 30 fps. Cenas de 2 a 3,5 s.
+- Gancho em Anton, x 72, uma linha por vez na palavra: `AMSTERDAM / NÃO TE / QUER LÁ.`, a última em âmbar.
 - Legenda Inter 800, 66 px, x 540, y 1320: entra branca e cada palavra fica âmbar (`#E0AE5C`) quando é dita.
-- Corte seco na palavra. Só dois efeitos: o congelamento no bloco 05 e o chicote no 09.
-- Efeitos a −6 dB da voz (obturador a −8 dB). Sem música. Master −14 LUFS, pico ≤ −1 dBTP.
-- Sem grade, filtro, grão ou degradê. HLG → SDR: Reinhard, `npl=203`. Recorte estabilizado.
+- Voz decupada no silêncio, sem acelerar; 0,30 s depois do gancho.
+- Três efeitos: a queda (04 → 05), o chicote (07 → 08) e o congelamento (10).
+- `keen` e efeitos a −6 dB da voz, obturador a −8 dB. Sem música. Master −14 LUFS, pico ≤ −1 dBTP.
+- Imagens sem tratamento; HLG → SDR com Reinhard, `npl=203`; recorte estabilizado.
 
-## Fatos e fontes (conferidos em 22/12/2026)
+## O que precisa ser verdade (confirmar antes de gravar)
 
-| Fala | Fonte | Observação |
-|---|---|---|
-| Anúncio para britânico ficar longe | [DutchNews, 28/03/2023](https://www.dutchnews.nl/2023/03/young-british-men-after-a-wild-time-told-to-stay-away-from-amsterdam/) | Campanha "Stay Away", voltada a homens britânicos de 18 a 35 anos |
-| Taxa de 12,5%, a maior da Europa | [DutchNews, 28/09/2023](https://dutchnews.nl/2023/09/amsterdam-tourist-tax-to-hit-12-5-the-highest-in-the-eu) | "A maior" é declaração da secretária de finanças da cidade, sem ranking conferido |
-| 16% em 2027 | [NL Times, 12/11/2026](https://nltimes.nl/2026/11/12/amsterdam-approves-sharp-tourist-tax-increase-despite-objections-businesses) | Aprovado no orçamento de 2027. O vídeo da viagem é de março de 2026, com 12,5% |
-| Hotel novo só se outro fechar | [DutchNews, 18/04/2024](https://www.dutchnews.nl/2024/04/amsterdam-toughens-up-new-hotel-ban-takes-it-city-wide/) | Havia 26 projetos já licenciados que seguiram |
-| Maconha na rua: € 100 | [I amsterdam, 27/02/2025](https://www.iamsterdam.com/en/travel-stay/sex-and-drugs-in-amsterdam) | No centro antigo (Red Light, Nieuwmarkt, Dam) |
-| Tour guiado proibido na Red Light | mesma página do I amsterdam | A página diz "official guided tours" |
-| Bicicletas, frio, Red Light "bem rápido" | falas do dia (`acervo/amsterdam`, `IMG_1440`, `1516`, `1518`) | Transcrição automática: confirmar de ouvido |
+As falas saem das transcrições automáticas (`acervo/amsterdam`) e dos lugares do vlog (`reels/ams-yt/rev3`). Ninguém ouviu os áudios.
 
-## Confirmar antes de gravar
-
-1. "Onze graus com sensação de três" é o que a transcrição automática ouviu em `IMG_1516`, na noite de 12/03.
-2. Os dois casacos: a fala está numa exportação (`D7785D07…mp4`), sem data confiável.
+1. Rijksmuseum e Van Gogh: vocês só viram por fora.
+2. "Hoje a gente iria na primavera": vem da sua fala no jardim de rosas (`IMG_1752`). É opinião sua, confirme.
+3. Croquete na FEBO no De Pijp, e Manneken Pis como o nome da loja de batata.
+4. "Foi o que pareceu quando a gente chegou": a Disney dizia "foi o que me falaram". Se alguém te disse mesmo para não ir, use a frase original.
