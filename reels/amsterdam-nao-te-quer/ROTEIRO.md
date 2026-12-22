@@ -1,87 +1,57 @@
-# Reel "Amsterdam não te quer lá" · roteiro v2 (rascunho, aguarda aprovação do Diego)
+# Amsterdam · "Amsterdam não te quer lá" · 3 pulos do gato · Roteiro v3 (aguardando aprovação do Diego)
 
-**Base** (pedido do Diego, 22/12/2026): o molde do Reel da Disney REV2 (branch `claude/new-session-a5toxu`, `reels/disney-atracoes/`) e a Sofia. Narrado, estrutura AIDA, voz gravada no quarto sobre imagens de 12 a 14/03/2026. A v1 (lista de regras da cidade) foi recusada por não seguir o molde; está no histórico do git.
+**Estrutura:** a do Reel "A Disney de Paris não quer você lá" (`reels/disney-5-dicas/`, branch `claude/sharp-gauss-ycru43`), no formato mais novo, de 3 pulos do gato (`reels/milao-nao-quer-voce/`, branch `claude/optimistic-bohr-f2841o`): Jeito Errado × Jeito Certo em tela dividida. Sequência: "não te quer lá" → "pelo menos não se você for igual a todo mundo" (sentando, tela cheia) → número com print → "e aí você já imagina, né?" → "mas calma aí, 3 pulos do gato" → dicas 1 e 2 → dica de ouro → "eu te garanto" → me segue.
 
-**Molde:** gancho com desafio → "Vem comigo…" → o que fizemos, em ordem, com uma opinião em cada parada → "Confesso que trapaceamos" → conselho → "me segue".
+A v1 (regras da cidade) e a v2 (diário dos três dias, molde do Reel "tudo o que fizemos") estão no histórico do git.
 
-**Duração:** ≈ 68 s (278 palavras no ritmo da voz decupada da Disney, 4,2 palavras/s, + 1,6 s de cauda). A Disney saiu com 68 s.
+**Duração:** ≈ 56 s (233 palavras no ritmo da voz do Reel das 5 dicas, 4,3 palavras/s).
+**Sinal que favorece:** salvamento (lista curta para a viagem) e envio.
 
-## Texto para gravar
-
-Um arquivo por bloco. No quarto, sem acelerar, com um segundo de silêncio no começo e no fim.
+## Texto para gravar (no quarto)
 
 ```
-01  Amsterdam não te quer lá. Foi o que pareceu quando a gente chegou, e nós tínhamos dois casacos e um sonho.
-
-02  Vem comigo que eu vou te mostrar tudo o que fizemos e o que você pode fazer em três dias em Amsterdam.
-
-03  Começamos procurando comida e demos de cara com as Dancing Houses, as casas tortas. E aquele vento matando a gente.
-
-04  Depois fomos pra Praça Dam, e é tanta bicicleta que você fica com medo de ser atropelado.
-
-05  Era pra ser um doce, mas a gente passou na Manneken Pis e virou batata frita.
-
-06  De lá, Tony's Chocolonely e um stroopwafel quentinho, feito na hora.
-
-07  E fechamos o primeiro dia na Red Light. Confesso que foi bem rápido, é uma reta.
-
-08  Segundo dia: chuva, véi. Compramos um guarda-chuva e fomos pra Casa de Anne Frank. Muito forte.
-
-09  Depois, mercado Albert Cuyp: sanduíche de frango e stroopwafel de novo.
-
-10  No Vondelpark, o jardim de rosas sem uma rosa e a piscina sem água. Aí eu tive certeza: a cidade não queria a gente.
-
-11  Mesmo assim, fomos pro bairro Jordaan e teve batata de novo, na Fabel Friet.
-
-12  Último dia: De Pijp, bairro de morador, e um croquete na FEBO que é bom demais.
-
-13  Para fechar, fomos na Heineken Experience, e vale a pena até pra quem não bebe cerveja.
-
-14  Confesso que trapaceamos: o Rijksmuseum e o Van Gogh a gente só viu por fora.
-
-15  Acho que hoje a gente iria na primavera. Se você puder, vá. Se só der no frio, não se desespere. Amsterdam é encantadora e você vai aproveitar cada rua.
-
-16  Se você gostou desse vídeo, me segue aí para mais dicas e roteiros de viagem.
+1. Amsterdam não te quer lá.
+2. Pelo menos não se você for igual a todo mundo.
+3. Amsterdam teve quase 24 milhões de pernoites de turistas em 2025, recorde. E muita gente ainda chega lá sem estratégia.
+4. E aí você já imagina, né? Chega na Casa de Anne Frank sem ingresso, para na ciclovia e quase é atropelado e vai embora dizendo que Amsterdam é só Red Light e maconha.
+5. Mas calma aí que eu vou te ajudar. Eu vou te dar 3 pulos do gato pra você conhecer Amsterdam do jeito certo.
+6. Primeiro: quer entrar na Casa de Anne Frank? O ingresso só se vende online. Toda terça, às 10 da manhã de lá, abre a venda pra visita de seis semanas depois. E vale muito, é forte demais.
+7. Segundo: sai do centro e vai pro De Pijp. Tem o mercado Albert Cuyp, com stroopwafel feito na hora, e o Sarphatipark, que foi o programa mais local que a gente fez.
+8. E por último, a dica de ouro: no fim da tarde, se perde pelas Nove Ruas, entre os canais, e no caminho prova a batata da Fabel Friet.
+9. E a ciclovia? Olha pros dois lados e nunca para nela pra tirar foto. Eu te garanto que você não vai querer voltar de viagem com marca de pneu.
+10. Se você gostou, já me segue aí que toda semana tem dica de viagem no perfil.
 ```
 
-## Montagem
+## Roteiro de montagem
 
-Os tempos são estimativas. Os arquivos são candidatos tirados das transcrições e do vlog: os planos ainda não foram conferidos nas folhas de contato nem medidos quanto ao tremor.
+Os tempos são estimativas. Os arquivos são candidatos pelas transcrições; os planos não foram conferidos nas folhas de contato.
 
-| # | Tempo (s) | Fala | Imagem | Entrada e efeito |
-|---|---|---|---|---|
-| 01 | 0,0–5,3 | Amsterdam não te quer lá. Foi o que pareceu quando a gente chegou, e nós tínhamos dois casacos e um sonho. | Gancho em letras garrafais sobre um canal no fim de tarde; em "Foi o que pareceu", a chegada no frio (`IMG_1383`, `IMG_1384`) | início; `keen` no corte do gancho |
-| 02 | 5,3–10,5 | Vem comigo que eu vou te mostrar tudo o que fizemos e o que você pode fazer em três dias em Amsterdam. | Marina andando na rua e virando para a câmera (a escolher) | corte seco |
-| 03 | 10,5–15,2 | Começamos procurando comida e demos de cara com as Dancing Houses, as casas tortas. E aquele vento matando a gente. | Dancing Houses (`IMG_1406`, `IMG_1409`) | corte seco |
-| 04 | 15,2–19,3 | Depois fomos pra Praça Dam, e é tanta bicicleta que você fica com medo de ser atropelado. | Praça Dam (`IMG_1425`); bicicletas cruzando (`IMG_1440`) | corte seco; queda depois de "atropelado" |
-| 05 | 19,3–23,0 | Era pra ser um doce, mas a gente passou na Manneken Pis e virou batata frita. | A batata na mão (`IMG_1449`) | entra pela queda |
-| 06 | 23,0–25,7 | De lá, Tony's Chocolonely e um stroopwafel quentinho, feito na hora. | Tony's (`IMG_1454`); stroopwafel na chapa (`IMG_1479`) | corte seco |
-| 07 | 25,7–29,4 | E fechamos o primeiro dia na Red Light. Confesso que foi bem rápido, é uma reta. | Canal com luz vermelha, de longe, sem janelas nem pessoas identificáveis | corte seco |
-| 08 | 29,4–33,2 | Segundo dia: chuva, véi. Compramos um guarda-chuva e fomos pra Casa de Anne Frank. Muito forte. | O guarda-chuva (`IMG_1537`); fachada da Casa de Anne Frank | chicote na troca de dia |
-| 09 | 33,2–35,8 | Depois, mercado Albert Cuyp: sanduíche de frango e stroopwafel de novo. | A rua do mercado (`IMG_1576`); o doce (`IMG_1614`) | corte seco |
-| 10 | 35,8–41,5 | No Vondelpark, o jardim de rosas sem uma rosa e a piscina sem água. Aí eu tive certeza: a cidade não queria a gente. | Jardim seco (`IMG_1752`); piscina vazia (`IMG_1743`, `IMG_1745`) | quadro congela em "gente" |
-| 11 | 41,5–44,8 | Mesmo assim, fomos pro bairro Jordaan e teve batata de novo, na Fabel Friet. | Canais do Jordaan; a batata da Fabel Friet (`IMG_1817`) | corte seco |
-| 12 | 44,8–48,6 | Último dia: De Pijp, bairro de morador, e um croquete na FEBO que é bom demais. | Sarphatipark (`IMG_1903`); o croquete (`IMG_1921`) | corte seco |
-| 13 | 48,6–52,4 | Para fechar, fomos na Heineken Experience, e vale a pena até pra quem não bebe cerveja. | Fachada e interior da Heineken (`IMG_1953`, `IMG_2042`) | corte seco |
-| 14 | 52,4–56,0 | Confesso que trapaceamos: o Rijksmuseum e o Van Gogh a gente só viu por fora. | Praça dos Museus (`IMG_1647`) | corte seco |
-| 15 | 56,0–62,6 | Acho que hoje a gente iria na primavera. Se você puder, vá. Se só der no frio, não se desespere. Amsterdam é encantadora e você vai aproveitar cada rua. | Ruas e canais, o plano mais bonito de cada frase (a escolher) | corte seco |
-| 16 | 62,6–66,2 | Se você gostou desse vídeo, me segue aí para mais dicas e roteiros de viagem. | Volta ao quadro do gancho (loop); placa `SEGUE O PERFIL / @PRIMEIRODIAEM` | corte seco; *clack* da placa |
+| # | Tempo | Etapa | Fala | Imagem (metade de cima / tela cheia) | Transição | Som |
+|---|---|---|---|---|---|---|
+| 1 | 0,0–1,2 s | Gancho | 1 | Canal com casas tortas; fita zebrada em "não" e "lá"; texto garrafal linha a linha: AMSTERDAM / NÃO TE / QUER LÁ. Diego embaixo desde o 1º quadro | — | `keen`, pico no corte para o bloco 2 (−6 dB) |
+| 2 | 1,2–3,5 s | Conflito | 2 | **Diego em tela cheia, corte no meio da sentada**; PELO MENOS… / NÃO SE VOCÊ FOR / *igual a todo mundo* | Corte seco | swish na sentada |
+| 3 | 3,5–8,2 s | Conflito | 3 | **Print** do Daily Dutch News cai e assenta; marca-texto em "23.7 million"; QUASE / 24 MILHÕES → rua cheia no centro (Praça Dam, `IMG_1425`), SEM / ESTRATÉGIA | Queda | impacto no pouso |
+| 4 | 8,2–16,0 s | Jeito errado | 4 | 3 cartões na palavra: porta da Casa de Anne Frank com ESGOTADO (desenho) · ciclovia (`IMG_1440`) · canal com luz vermelha, sem janelas nem pessoas; carimbo vermelho em cada erro | Corte seco no ritmo da lista | impacto em "maconha" (−4 dB) |
+| 5 | 16,0–21,4 s | Virada | 5 | Diego em tela cheia → gato âmbar dá 3 pulos pelas fachadas em traço; 3 PULOS / DO GATO | Corte seco | swish no 1º pulo |
+| 6 | 21,4–30,1 s | Jeito certo 1 | 6 | Selo 1. **Print** da página oficial de ingressos ("not sold at the door, only online") → calendário com a terça acesa; SÓ / ONLINE → 6 SEMANAS → fachada da casa (acervo de 13/03) | Corte seco | — |
+| 7 | 30,1–37,6 s | Jeito certo 2 | 7 | Selo 2. Mercado (`IMG_1576`) → stroopwafel na chapa (`IMG_1614`) → Sarphatipark (`IMG_1901`, `IMG_1903`) | Arrasto acompanhando a caminhada | `PDX_swish` (−6 dB) |
+| 8 | 37,6–44,2 s | Jeito certo 3 | 8 | Medalha DICA DE OURO → canais das Nove Ruas no fim de tarde → a batata da Fabel Friet (`IMG_1817`) | Corte seco | impacto em "dica" (−4 dB) |
+| 9 | 44,2–51,0 s | Payoff | 9 | Bicicletas passando → Diego em tela cheia em "eu te garanto"; NÃO VAI QUERER / *marca de pneu* | Corte seco | — |
+| 10 | 51,0–54,7 s | CTA (DS) | 10 | Canal no fim de tarde + **placa do DS V2** JÁ ME SEGUE AÍ / PRIMEIRO DIA → em "segue" | Chegada da placa | *clack* (−6 dB), único som do DS |
 
-## Padrão de edição (o da Disney)
+## Como gravar
 
-- 1080 × 1920, 30 fps. Cenas de 2 a 3,5 s.
-- Gancho em Anton, x 72, uma linha por vez na palavra: `AMSTERDAM / NÃO TE / QUER LÁ.`, a última em âmbar.
-- Legenda Inter 800, 66 px, x 540, y 1320: entra branca e cada palavra fica âmbar (`#E0AE5C`) quando é dita.
-- Voz decupada no silêncio, sem acelerar; 0,30 s depois do gancho.
-- Três efeitos: a queda (04 → 05), o chicote (07 → 08) e o congelamento (10).
-- `keen` e efeitos a −6 dB da voz, obturador a −8 dB. Sem música. Master −14 LUFS, pico ≤ −1 dBTP.
-- Imagens sem tratamento; HLG → SDR com Reinhard, `npl=203`; recorte estabilizado.
+Igual à Disney: do peito para cima, olhando para a lente, celular na vertical, luz de frente. Comece o bloco 2 **sentando na cadeira**. Uma tomada por bloco, 1 s de pausa entre blocos, 1 s de silêncio antes de parar. Bloco 1 em duas tomadas (séria e com meio sorriso).
 
-## O que precisa ser verdade (confirmar antes de gravar)
+## A confirmar antes de gravar
 
-As falas saem das transcrições automáticas (`acervo/amsterdam`) e dos lugares do vlog (`reels/ams-yt/rev3`). Ninguém ouviu os áudios.
+1. **Bloco 6:** vocês entraram na Casa de Anne Frank em 13/03 e a sua fala do dia foi "muito forte".
+2. **Bloco 7:** "o programa mais local que a gente fez" é a sua fala no parque (`IMG_1912`, transcrição automática).
+3. **Bloco 8:** a passagem pelas Nove Ruas e a batata da Fabel Friet (`IMG_1798`, `IMG_1817`, 13/03).
 
-1. Rijksmuseum e Van Gogh: vocês só viram por fora.
-2. "Hoje a gente iria na primavera": vem da sua fala no jardim de rosas (`IMG_1752`). É opinião sua, confirme.
-3. Croquete na FEBO no De Pijp, e Manneken Pis como o nome da loja de batata.
-4. "Foi o que pareceu quando a gente chegou": a Disney dizia "foi o que me falaram". Se alguém te disse mesmo para não ir, use a frase original.
+## Fatos externos (conferidos em 22/12/2026)
+
+| Fato dito | Fonte |
+|---|---|
+| 23,7 milhões de pernoites de turistas em 2025, acima de 2024 e do limite de 20 milhões da cidade | [Daily Dutch News, 30/05/2026](https://dailydutchnews.nl/amsterdam-breaks-tourism-record-again/) (é o print do bloco 3) |
+| Ingresso só online, sem venda na porta; toda terça às 10h (CET) para visitas seis semanas depois | [Casa de Anne Frank, página de ingressos](https://www.annefrank.org/en/museum/tickets/) |
