@@ -1,0 +1,14 @@
+{"nota":"Diego em tela cheia sempre que não houver cena aqui. Âncora = fala:palavra (início da palavra; #n = ocorrência); '^' = início da fala; 'fim' = fim do vídeo.",
+"cenas":[
+{"id":"fila_gancho","de":"f1:^","ate":"f2:^","arquivo":"IMG_0456.mov","ini":2.95},
+{"id":"fila_2h","de":"f4:e","ate":"f4:tive","arquivo":"IMG_0456.mov","ini":0.05},
+{"id":"aviao_patio","de":"f4:pra","ate":"f5:^","arquivo":"IMG_0457.mov","ini":0.1},
+{"id":"asa_voo","de":"f5:com","ate":"f6:^","arquivo":"IMG_0461.mov","ini":1.0},
+{"id":"asa_ceu","de":"f9:e","ate":"fim","arquivo":"IMG_0455.mov","ini":1.0}],
+"gancho":{"topo":290,"linhas":[
+{"texto":"NÃO CONFIE","tam":170,"em":0},
+{"texto":"EM UMA CONEXÃO","tam":126,"em":"f1:em"},
+{"texto":"CURTA","tam":230,"cor":"vermelho","em":"f1:curta"},
+{"texto":"NA EUROPA.","tam":170,"em":"f1:na"}]},
+"quebrar_antes":["f2:por","f4:final","f7:pelo","f7:3","f9:pra","f3:algumas","f4:tive","f4:senão","f5:com","f7:no","f8:eu","f9:se","f9:e"],
+"cta":{"rotulo":"ME SEGUE AQUI","destino":"PRIMEIRO DIA"},"cauda":1.0}

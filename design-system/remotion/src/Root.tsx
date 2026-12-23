@@ -5,6 +5,7 @@
  * - Reel / CapaReel: montagem de um Reel a partir de reels/<reel>/revN (props + --public-dir).
  * - AmostraYT: amostra de 30 s dos grafismos do vídeo longo do YouTube (16:9), --public-dir=reels/amostra-yt/public.
  * - VideoLongo: vídeo longo do YouTube (16:9, 24 fps) montado de reels/<video>/revN (props + --public-dir).
+ * - Ees: camada de texto do Reel da conexão curta (reels/ees-fila), com alfa.
  */
 import React from "react";
 import { Composition, Still } from "remotion";
@@ -14,9 +15,12 @@ import { CapaReel, Reel, metadadosReel, propsVazias } from "./reel/Reel";
 import { AmostraYT } from "./yt/AmostraYT";
 import { AmostraFimYT, DUR_AMOSTRA_FIM } from "./yt/AmostraFimYT";
 import { VideoLongo, metadadosVideoLongo, propsVideoLongoVazias } from "./yt/VideoLongo";
+import { ReelEes, metadadosEes, propsVaziasEes } from "./ees/Ees";
+import { carregarFontesEes } from "./ees/estilo";
 import { ThumbYT, propsThumbVazias } from "./yt/ThumbYT";
 
 carregarFontes();
+carregarFontesEes();
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -25,6 +29,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="AmostraYT" component={AmostraYT} durationInFrames={900} fps={30} width={1920} height={1080} />
     <Composition id="AmostraFimYT" component={AmostraFimYT} durationInFrames={Math.round((DUR_AMOSTRA_FIM * 30) / 1000)} fps={30} width={1920} height={1080} />
     <Composition id="VideoLongo" component={VideoLongo} durationInFrames={24} fps={24} width={1920} height={1080} defaultProps={propsVideoLongoVazias} calculateMetadata={metadadosVideoLongo} />
+    <Composition id="Ees" component={ReelEes} durationInFrames={30} fps={30} width={1080} height={1920} defaultProps={propsVaziasEes} calculateMetadata={metadadosEes} />
     <Still id="ThumbYT" component={ThumbYT} width={1280} height={720} defaultProps={propsThumbVazias} />
     <Still id="CapaReel" component={CapaReel} width={1080} height={1920} defaultProps={propsVazias} />
   </>

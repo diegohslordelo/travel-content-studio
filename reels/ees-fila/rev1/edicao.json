@@ -1,0 +1,11 @@
+{"fps":30,"fonte":"../fonte/fala.mp4","nota":"Último take completo de cada frase da gravação do Diego (Drive, pasta Ees). Tempos em s no arquivo bruto. Voz não acelerada.",
+"falas":[
+{"id":"f1","in":6.12,"out":8.88,"texto":"Não confie em uma conexão curta na Europa."},
+{"id":"f2","in":25.26,"out":30.68,"texto":"O novo sistema europeu de entrada e saída substituiu os carimbos do passaporte por foto e digital."},
+{"id":"f3","in":38.92,"out":45.14,"texto":"Só que tem um problema nisso aí, é que a fila pode levar mais de 2 horas pra você passar, algumas podendo chegar até 3 horas."},
+{"id":"f4","in":78.91,"out":87.48,"texto":"Eu fui final de março, que era baixa estação, e ainda assim passei 2 horas na fila. Tive que ser chamado por um funcionário da companhia aérea pra poder passar, senão eu ia perder a conexão."},
+{"id":"f5","in":115.53,"out":119.79,"texto":"Só que o pico começa hoje, na alta estação, com quase 25 mil voos na Europa por dia."},
+{"id":"f6","in":130.85,"out":134.76,"texto":"Ou seja, se você tem uma conexão curta, você corre um risco real de perder o voo."},
+{"id":"f7","in":150.02,"out":155.74,"texto":"O pulo do gato aqui é deixar pelo menos 3 horas de conexão no primeiro aeroporto europeu, com tudo na mesma reserva."},
+{"id":"f8","in":162.37,"out":170.02,"texto":"Se você já comprou uma conexão curta e não está atrelado na mesma reserva, eu te aconselho a falar com a companhia aérea antes de você viajar e não deixar pra resolver na fila."},
+{"id":"f9","in":177.42,"out":182.0,"texto":"Manda esse vídeo pra quem vai pra Europa na alta estação, e me segue aqui se você gosta de dicas de viagens."}]}

@@ -1,0 +1,184 @@
+{
+ "fala_acima_do_ruido_db": 36.2,
+ "reducao_ruido": 0.84,
+ "master_lufs": -14.1,
+ "pico_dbtp": -4.7,
+ "frases": [
+  {
+   "fala": "f1",
+   "ini": 0.141,
+   "fim": 2.74,
+   "texto": "Não confie em uma conexão curta na Europa.",
+   "antes_lufs": -17.3,
+   "ganho_db": -2.0
+  },
+  {
+   "fala": "f2",
+   "ini": 2.867,
+   "fim": 8.087,
+   "texto": "O novo sistema europeu de entrada e saída substituiu os carimbos do passaporte por foto e digital.",
+   "antes_lufs": -20.6,
+   "ganho_db": 1.3
+  },
+  {
+   "fala": "f3",
+   "ini": 8.28,
+   "fim": 9.504,
+   "texto": "Só que tem um problema nisso aí,",
+   "antes_lufs": -16.3,
+   "ganho_db": -2.9
+  },
+  {
+   "fala": "f3",
+   "ini": 9.564,
+   "fim": 12.454,
+   "texto": "é que a fila pode levar mais de 2 horas pra você passar,",
+   "antes_lufs": -18.2,
+   "ganho_db": -1.0
+  },
+  {
+   "fala": "f3",
+   "ini": 12.574,
+   "fim": 14.36,
+   "texto": "algumas podendo chegar até 3 horas.",
+   "antes_lufs": -18.0,
+   "ganho_db": -1.2
+  },
+  {
+   "fala": "f4",
+   "ini": 14.533,
+   "fim": 15.474,
+   "texto": "Eu fui final de março,",
+   "antes_lufs": -19.8,
+   "ganho_db": 0.5
+  },
+  {
+   "fala": "f4",
+   "ini": 15.494,
+   "fim": 16.415,
+   "texto": "que era baixa estação,",
+   "antes_lufs": -18.7,
+   "ganho_db": -0.5
+  },
+  {
+   "fala": "f4",
+   "ini": 16.435,
+   "fim": 18.298,
+   "texto": "e ainda assim passei 2 horas na fila.",
+   "antes_lufs": -21.2,
+   "ganho_db": 1.9
+  },
+  {
+   "fala": "f4",
+   "ini": 18.398,
+   "fim": 21.661,
+   "texto": "Tive que ser chamado por um funcionário da companhia aérea pra poder passar,",
+   "antes_lufs": -21.9,
+   "ganho_db": 2.6
+  },
+  {
+   "fala": "f4",
+   "ini": 21.701,
+   "fim": 22.943,
+   "texto": "senão eu ia perder a conexão.",
+   "antes_lufs": -21.5,
+   "ganho_db": 2.2
+  },
+  {
+   "fala": "f5",
+   "ini": 23.06,
+   "fim": 24.206,
+   "texto": "Só que o pico começa hoje,",
+   "antes_lufs": -18.6,
+   "ganho_db": -0.7
+  },
+  {
+   "fala": "f5",
+   "ini": 24.226,
+   "fim": 24.808,
+   "texto": "na alta estação,",
+   "antes_lufs": -19.9,
+   "ganho_db": 0.7
+  },
+  {
+   "fala": "f5",
+   "ini": 24.849,
+   "fim": 27.18,
+   "texto": "com quase 25 mil voos na Europa por dia.",
+   "antes_lufs": -21.7,
+   "ganho_db": 2.5
+  },
+  {
+   "fala": "f6",
+   "ini": 27.407,
+   "fim": 27.828,
+   "texto": "Ou seja,",
+   "antes_lufs": -17.4,
+   "ganho_db": -1.9
+  },
+  {
+   "fala": "f6",
+   "ini": 27.869,
+   "fim": 29.152,
+   "texto": "se você tem uma conexão curta,",
+   "antes_lufs": -22.7,
+   "ganho_db": 3.4
+  },
+  {
+   "fala": "f6",
+   "ini": 29.192,
+   "fim": 31.097,
+   "texto": "você corre um risco real de perder o voo.",
+   "antes_lufs": -20.3,
+   "ganho_db": 1.0
+  },
+  {
+   "fala": "f7",
+   "ini": 31.267,
+   "fim": 35.542,
+   "texto": "O pulo do gato aqui é deixar pelo menos 3 horas de conexão no primeiro aeroporto europeu,",
+   "antes_lufs": -19.3,
+   "ganho_db": 0.0
+  },
+  {
+   "fala": "f7",
+   "ini": 35.603,
+   "fim": 36.867,
+   "texto": "com tudo na mesma reserva.",
+   "antes_lufs": -20.1,
+   "ganho_db": 0.8
+  },
+  {
+   "fala": "f8",
+   "ini": 36.94,
+   "fim": 40.304,
+   "texto": "Se você já comprou uma conexão curta e não está atrelado na mesma reserva,",
+   "antes_lufs": -18.0,
+   "ganho_db": -1.3
+  },
+  {
+   "fala": "f8",
+   "ini": 40.304,
+   "fim": 44.51,
+   "texto": "eu te aconselho a falar com a companhia aérea antes de você viajar e não deixar pra resolver na fila.",
+   "antes_lufs": -19.3,
+   "ganho_db": -0.0
+  },
+  {
+   "fala": "f9",
+   "ini": 44.647,
+   "fim": 46.897,
+   "texto": "Manda esse vídeo pra quem vai pra Europa na alta estação,",
+   "antes_lufs": -15.8,
+   "ganho_db": -3.5
+  },
+  {
+   "fala": "f9",
+   "ini": 46.917,
+   "fim": 49.127,
+   "texto": "e me segue aqui se você gosta de dicas de viagens.",
+   "antes_lufs": -18.8,
+   "ganho_db": -0.5
+  }
+ ]
+}
