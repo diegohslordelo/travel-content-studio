@@ -1,0 +1,439 @@
+{
+ "gravacao": {
+  "fonte": "ams_quarto.mp4",
+  "lufs_fala_bruta": -17.4,
+  "ruido_abaixo_da_fala_db_antes": 37.5,
+  "reducao_ruido": 0.81,
+  "piso_bruto_db": -53.4,
+  "piso_final_db": -35.8
+ },
+ "frases": [
+  {
+   "fala": "f1",
+   "ini": 0.1,
+   "fim": 0.663,
+   "texto": "Amsterdã",
+   "antes_lufs": -11.3,
+   "ganho_db": -6.0,
+   "depois_lufs": -14.7
+  },
+  {
+   "fala": "f1",
+   "ini": 0.925,
+   "fim": 1.91,
+   "texto": "não quer você lá.",
+   "antes_lufs": -13.2,
+   "ganho_db": -5.3,
+   "depois_lufs": -15.7
+  },
+  {
+   "fala": "f2",
+   "ini": 2.161,
+   "fim": 4.49,
+   "texto": "Pelo menos não se você for igual a todo mundo.",
+   "antes_lufs": -15.6,
+   "ganho_db": -2.9,
+   "depois_lufs": -15.7
+  },
+  {
+   "fala": "f3",
+   "ini": 4.7,
+   "fim": 8.85,
+   "texto": "Vem comigo que eu vou te mostrar três pulos do gato pra conhecer Amsterdã do jeito certo.",
+   "antes_lufs": -17.5,
+   "ganho_db": -1.0,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f4",
+   "ini": 9.033,
+   "fim": 13.239,
+   "texto": "Amsterdã teve quase 24 milhões de pernoites de turistas em 2025.",
+   "antes_lufs": -18.8,
+   "ganho_db": 0.3,
+   "depois_lufs": -15.6
+  },
+  {
+   "fala": "f4",
+   "ini": 13.299,
+   "fim": 14.16,
+   "texto": "Isso é um recorde,",
+   "antes_lufs": -19.1,
+   "ganho_db": 0.5,
+   "depois_lufs": -16.3
+  },
+  {
+   "fala": "f4",
+   "ini": 14.2,
+   "fim": 16.183,
+   "texto": "e muita gente ainda vai lá sem estratégia.",
+   "antes_lufs": -18.5,
+   "ganho_db": -0.0,
+   "depois_lufs": -15.9
+  },
+  {
+   "fala": "f5",
+   "ini": 16.42,
+   "fim": 17.643,
+   "texto": "E aí você já imagina,",
+   "antes_lufs": -13.2,
+   "ganho_db": -5.3,
+   "depois_lufs": -15.4
+  },
+  {
+   "fala": "f5",
+   "ini": 17.703,
+   "fim": 17.763,
+   "texto": "né?",
+   "antes_lufs": -26.8,
+   "ganho_db": 6.0,
+   "depois_lufs": -19.1
+  },
+  {
+   "fala": "f5",
+   "ini": 17.823,
+   "fim": 22.092,
+   "texto": "Você chega no centro e acha que Amsterdã é aquela muvuca com um bocado de canal igual.",
+   "antes_lufs": -19.3,
+   "ganho_db": 0.8,
+   "depois_lufs": -15.5
+  },
+  {
+   "fala": "f5",
+   "ini": 22.132,
+   "fim": 23.975,
+   "texto": "E quando você acha alguma coisa diferente,",
+   "antes_lufs": -16.7,
+   "ganho_db": -1.8,
+   "depois_lufs": -15.6
+  },
+  {
+   "fala": "f5",
+   "ini": 24.016,
+   "fim": 26.14,
+   "texto": "descobre que precisava ter comprado o ingresso.",
+   "antes_lufs": -21.5,
+   "ganho_db": 3.0,
+   "depois_lufs": -15.9
+  },
+  {
+   "fala": "f6",
+   "ini": 26.375,
+   "fim": 27.931,
+   "texto": "Mas calma aí que eu vou te ajudar.",
+   "antes_lufs": -13.6,
+   "ganho_db": -5.0,
+   "depois_lufs": -15.6
+  },
+  {
+   "fala": "f7",
+   "ini": 28.147,
+   "fim": 28.489,
+   "texto": "Primeiro,",
+   "antes_lufs": -17.2,
+   "ganho_db": -1.3,
+   "depois_lufs": -15.1
+  },
+  {
+   "fala": "f7",
+   "ini": 28.529,
+   "fim": 29.333,
+   "texto": "a Casa de Anne Frank,",
+   "antes_lufs": -21.4,
+   "ganho_db": 2.8,
+   "depois_lufs": -16.3
+  },
+  {
+   "fala": "f7",
+   "ini": 29.393,
+   "fim": 30.498,
+   "texto": "a principal atração de lá,",
+   "antes_lufs": -18.6,
+   "ganho_db": 0.0,
+   "depois_lufs": -15.7
+  },
+  {
+   "fala": "f7",
+   "ini": 30.538,
+   "fim": 31.141,
+   "texto": "na minha opinião.",
+   "antes_lufs": -25.9,
+   "ganho_db": 6.0,
+   "depois_lufs": -16.7
+  },
+  {
+   "fala": "f7",
+   "ini": 31.181,
+   "fim": 32.407,
+   "texto": "O ingresso só se vende online.",
+   "antes_lufs": -21.9,
+   "ganho_db": 3.3,
+   "depois_lufs": -15.4
+  },
+  {
+   "fala": "f8",
+   "ini": 32.56,
+   "fim": 33.242,
+   "texto": "Toda terça,",
+   "antes_lufs": -17.3,
+   "ganho_db": -1.2,
+   "depois_lufs": -15.7
+  },
+  {
+   "fala": "f8",
+   "ini": 33.262,
+   "fim": 34.285,
+   "texto": "às 10 da manhã de lá,",
+   "antes_lufs": -16.8,
+   "ganho_db": -1.7,
+   "depois_lufs": -15.6
+  },
+  {
+   "fala": "f8",
+   "ini": 34.486,
+   "fim": 36.913,
+   "texto": "abre a venda pra visita pra 6 semanas depois.",
+   "antes_lufs": -20.3,
+   "ganho_db": 1.7,
+   "depois_lufs": -15.6
+  },
+  {
+   "fala": "f8",
+   "ini": 37.013,
+   "fim": 38.097,
+   "texto": "E vale muito a pena,",
+   "antes_lufs": -20.5,
+   "ganho_db": 1.9,
+   "depois_lufs": -15.9
+  },
+  {
+   "fala": "f8",
+   "ini": 38.137,
+   "fim": 39.1,
+   "texto": "é muito forte lá.",
+   "antes_lufs": -24.3,
+   "ganho_db": 5.8,
+   "depois_lufs": -16.1
+  },
+  {
+   "fala": "f9",
+   "ini": 39.34,
+   "fim": 39.801,
+   "texto": "Segundo,",
+   "antes_lufs": -20.2,
+   "ganho_db": 1.7,
+   "depois_lufs": -15.3
+  },
+  {
+   "fala": "f9",
+   "ini": 39.901,
+   "fim": 41.964,
+   "texto": "sai do centro e vai pro bairro chamado De Pijp.",
+   "antes_lufs": -19.2,
+   "ganho_db": 0.7,
+   "depois_lufs": -15.7
+  },
+  {
+   "fala": "f9",
+   "ini": 42.064,
+   "fim": 43.385,
+   "texto": "Lá tem um mercado a céu aberto,",
+   "antes_lufs": -19.8,
+   "ganho_db": 1.3,
+   "depois_lufs": -15.6
+  },
+  {
+   "fala": "f9",
+   "ini": 43.405,
+   "fim": 44.587,
+   "texto": "o Albert Cuyp Market,",
+   "antes_lufs": -25.2,
+   "ganho_db": 6.0,
+   "depois_lufs": -17.1
+  },
+  {
+   "fala": "f9",
+   "ini": 44.667,
+   "fim": 46.93,
+   "texto": "que tem o melhor stroopwafel que eu comi na viagem.",
+   "antes_lufs": -17.3,
+   "ganho_db": -1.2,
+   "depois_lufs": -17.2
+  },
+  {
+   "fala": "f10",
+   "ini": 47.173,
+   "fim": 48.995,
+   "texto": "Nesse mesmo bairro tem o Sarphatipark,",
+   "antes_lufs": -15.4,
+   "ganho_db": -3.1,
+   "depois_lufs": -15.9
+  },
+  {
+   "fala": "f10",
+   "ini": 49.075,
+   "fim": 50.957,
+   "texto": "que foi o programa mais local que a gente fez,",
+   "antes_lufs": -18.2,
+   "ganho_db": -0.4,
+   "depois_lufs": -16.0
+  },
+  {
+   "fala": "f10",
+   "ini": 50.997,
+   "fim": 53.52,
+   "texto": "e foi muito bom pra fugir um pouco das áreas mais famosas.",
+   "antes_lufs": -19.8,
+   "ganho_db": 1.3,
+   "depois_lufs": -16.1
+  },
+  {
+   "fala": "f10",
+   "ini": 53.58,
+   "fim": 56.043,
+   "texto": "Literalmente a gente era os únicos turistas do parque.",
+   "antes_lufs": -22.5,
+   "ganho_db": 4.0,
+   "depois_lufs": -15.5
+  },
+  {
+   "fala": "f11",
+   "ini": 56.233,
+   "fim": 56.694,
+   "texto": "E por último,",
+   "antes_lufs": -18.8,
+   "ganho_db": 0.2,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f11",
+   "ini": 56.754,
+   "fim": 58.016,
+   "texto": "se perde no bairro Jordaan,",
+   "antes_lufs": -14.6,
+   "ganho_db": -3.9,
+   "depois_lufs": -16.0
+  },
+  {
+   "fala": "f11",
+   "ini": 58.056,
+   "fim": 58.757,
+   "texto": "nas Nove Ruas,",
+   "antes_lufs": -18.7,
+   "ganho_db": 0.1,
+   "depois_lufs": -15.5
+  },
+  {
+   "fala": "f11",
+   "ini": 58.797,
+   "fim": 59.779,
+   "texto": "pra assistir um pôr do sol.",
+   "antes_lufs": -24.4,
+   "ganho_db": 5.8,
+   "depois_lufs": -15.0
+  },
+  {
+   "fala": "f11",
+   "ini": 59.779,
+   "fim": 62.583,
+   "texto": "Eu vou deixar aqui na legenda a rua que a gente assistiu e foi muito bom.",
+   "antes_lufs": -24.3,
+   "ganho_db": 5.8,
+   "depois_lufs": -15.7
+  },
+  {
+   "fala": "f11b",
+   "ini": 62.78,
+   "fim": 63.384,
+   "texto": "De quebra,",
+   "antes_lufs": -12.9,
+   "ganho_db": -5.6,
+   "depois_lufs": -16.4
+  },
+  {
+   "fala": "f11b",
+   "ini": 63.504,
+   "fim": 65.112,
+   "texto": "ainda para pra comer a Fabel Friet,",
+   "antes_lufs": -18.6,
+   "ganho_db": 0.1,
+   "depois_lufs": -16.1
+  },
+  {
+   "fala": "f11b",
+   "ini": 65.193,
+   "fim": 66.439,
+   "texto": "que você não vai se arrepender.",
+   "antes_lufs": -18.2,
+   "ganho_db": -0.3,
+   "depois_lufs": -16.4
+  },
+  {
+   "fala": "f12",
+   "ini": 66.667,
+   "fim": 68.513,
+   "texto": "Uma dica extra aqui: não subestima o frio,",
+   "antes_lufs": -17.3,
+   "ganho_db": -1.2,
+   "depois_lufs": -15.8
+  },
+  {
+   "fala": "f12",
+   "ini": 68.513,
+   "fim": 69.577,
+   "texto": "porque lá venta muito.",
+   "antes_lufs": -17.4,
+   "ganho_db": -1.1,
+   "depois_lufs": -16.0
+  },
+  {
+   "fala": "f12",
+   "ini": 69.597,
+   "fim": 72.487,
+   "texto": "A gente pegou 11 graus com sensação de 3 por causa do vento.",
+   "antes_lufs": -17.8,
+   "ganho_db": -0.7,
+   "depois_lufs": -15.9
+  },
+  {
+   "fala": "f13",
+   "ini": 72.721,
+   "fim": 73.544,
+   "texto": "Se você gostou,",
+   "antes_lufs": -14.6,
+   "ganho_db": -4.0,
+   "depois_lufs": -15.2
+  },
+  {
+   "fala": "f13",
+   "ini": 73.585,
+   "fim": 74.308,
+   "texto": "já me segue aí,",
+   "antes_lufs": -15.8,
+   "ganho_db": -2.8,
+   "depois_lufs": -15.3
+  },
+  {
+   "fala": "f13",
+   "ini": 74.348,
+   "fim": 76.84,
+   "texto": "porque toda semana tem dicas de viagem aqui no perfil.",
+   "antes_lufs": -18.2,
+   "ganho_db": -0.4,
+   "depois_lufs": -16.2
+  }
+ ],
+ "resumo_frases": {
+  "frases": 46,
+  "antes": {
+   "min": -26.8,
+   "max": -11.3,
+   "desvio": 3.5
+  },
+  "depois": {
+   "min": -19.1,
+   "max": -14.7,
+   "desvio": 0.67
+  }
+ }
+}

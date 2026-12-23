@@ -1,0 +1,1067 @@
+{
+ "nota": "Cenas da REV1 (22/12/2026), na linha dos Reels de Florença e Roma. Âncoras de palavra: 'f3:três' = início da palavra na fala 3; '#n' = n-ésima ocorrência; '+/-s' = deslocamento; 'f2:^' = começo do trecho. Acervo e rosto >= 2 s, exceto o gancho. Animações sobre imagem de Amsterdam em opacidade. Mesma fonte e cores de Florença e Roma. O texto entra em bloco, não palavra por palavra. Os tamanhos são o máximo: preparar.py reduz a linha que não couber.",
+ "acervo_dir": "../fonte/acervo",
+ "rostoY": 620,
+ "min_excecao": {
+  "abertura": 1.9,
+  "calma": 1.8,
+  "batata": 1.4
+ },
+ "broll": {
+  "IMG_2065.MOV": {
+   "ini": 4.5,
+   "fim_limpo": 8.8,
+   "nota": "Keizersgracht no pôr do sol, vista da ponte"
+  },
+  "IMG_1437.MOV": {
+   "ini": 2.6,
+   "fim_limpo": 4.86,
+   "nota": "rua do centro (Damrak)"
+  },
+  "IMG_1421.MOV": {
+   "ini": 4.9,
+   "fim_limpo": 7.23,
+   "nota": "Praça Dam com gente e o Palácio Real",
+   "zoom_src": 1.35,
+   "foco_x": 0.6,
+   "foco_y": 1.0
+  },
+  "IMG_1813.MOV": {
+   "ini": 4.55,
+   "fim_limpo": 7.3,
+   "nota": "canal com a floreira"
+  },
+  "IMG_1558.MOV": {
+   "ini": 0.1,
+   "fim_limpo": 3.5,
+   "nota": "estátua de Anne Frank",
+   "zoom_src": 1.18,
+   "foco_x": 0.53,
+   "foco_y": 0.15
+  },
+  "IMG_1556.MOV": {
+   "ini": 6.4,
+   "fim_limpo": 9.4,
+   "nota": "fachada da Casa de Anne Frank"
+  },
+  "IMG_1876.MOV": {
+   "ini": 0.0,
+   "fim_limpo": 6.0,
+   "nota": "rua do De Pijp (GPS 52,3530 / 4,8915)"
+  },
+  "IMG_1581.MOV": {
+   "ini": 0.4,
+   "fim_limpo": 5.0,
+   "nota": "Albert Cuyp Market"
+  },
+  "IMG_1615-1.MOV": {
+   "ini": 2.9,
+   "fim_limpo": 5.4,
+   "nota": "Diego com o stroopwafel, comendo (não fala)",
+   "foco_x": 0.42,
+   "estabilizar": true
+  },
+  "IMG_1909.MOV": {
+   "ini": 4.2,
+   "fim_limpo": 6.5,
+   "nota": "monumento do Sarphatipark"
+  },
+  "IMG_1906.MOV": {
+   "ini": 0.75,
+   "fim_limpo": 3.7,
+   "nota": "moradores no pingue-pongue do Sarphatipark"
+  },
+  "IMG_1890.MOV": {
+   "ini": 0.9,
+   "fim_limpo": 9.0,
+   "nota": "Marina na ponte do Sarphatipark",
+   "foco_x": 0.04,
+   "estabilizar": true
+  },
+  "IMG_2074-1.MOV": {
+   "ini": 0.3,
+   "fim_limpo": 5.4,
+   "nota": "Marina andando no Jordaan (Prinsenstraat)",
+   "estabilizar": true
+  },
+  "IMG_2068.MOV": {
+   "ini": 0.6,
+   "fim_limpo": 9.0,
+   "nota": "pôr do sol na Keizersgracht com o barco"
+  },
+  "IMG_1815.MOV": {
+   "ini": 0.1,
+   "fim_limpo": 3.1,
+   "nota": "letreiro da Fabel Friet",
+   "estabilizar": true,
+   "foco_x": 0.2
+  },
+  "IMG_2070.MOV": {
+   "ini": 0.05,
+   "fim_limpo": 5.55,
+   "nota": "Keizersgracht no fim do pôr do sol (plano mais estável)"
+  },
+  "IMG_1817.MOV": {
+   "ini": 20.1,
+   "fim_limpo": 21.9,
+   "nota": "Marina comendo a batata (original 4K, gravado de cabeça para baixo)",
+   "girar": true,
+   "foco_x": 0.47
+  }
+ },
+ "imagens": {
+  "noticia": "ddn_print.png",
+  "fundo_centro": {
+   "arquivo": "IMG_1421.MOV",
+   "t": 6.6
+  },
+  "fundo_canal": {
+   "arquivo": "IMG_1403.MOV",
+   "t": 3.8
+  },
+  "fundo_anne": {
+   "arquivo": "IMG_1556.MOV",
+   "t": 8.3
+  },
+  "fundo_porta": {
+   "arquivo": "IMG_1556.MOV",
+   "t": 3.0
+  },
+  "fundo_frio": {
+   "arquivo": "IMG_1562.MOV",
+   "t": 1.2
+  },
+  "canal1": {
+   "arquivo": "IMG_1799.MOV",
+   "t": 1.6
+  },
+  "canal2": {
+   "arquivo": "IMG_1814.MOV",
+   "t": 1.4
+  },
+  "canal3": {
+   "arquivo": "IMG_1562.MOV",
+   "t": 1.2
+  }
+ },
+ "gancho": {
+  "topo": 290,
+  "fim": "f2:^",
+  "blocos": [
+   {
+    "ini": 0,
+    "linhas": [
+     {
+      "texto": "AMSTERDAM",
+      "tam": 146,
+      "em": 0
+     },
+     {
+      "texto": "NÃO QUER",
+      "tam": 138,
+      "em": "f1:não-0.05"
+     },
+     {
+      "texto": "VOCÊ LÁ.",
+      "tam": 138,
+      "cor": "vermelho",
+      "em": "f1:você-0.05"
+     }
+    ]
+   }
+  ]
+ },
+ "chaves": [
+  {
+   "ini": "f2:Pelo-0.08",
+   "fim": "f3:^",
+   "linhas": [
+    {
+     "texto": "PELO MENOS…",
+     "estilo": "titulo",
+     "tam": 64,
+     "em": "f2:Pelo-0.05"
+    },
+    {
+     "texto": "NÃO SE VOCÊ FOR",
+     "estilo": "titulo",
+     "tam": 104,
+     "em": "f2:não-0.05"
+    },
+    {
+     "texto": "igual a",
+     "estilo": "italico",
+     "tam": 132,
+     "em": "f2:igual-0.05"
+    },
+    {
+     "texto": "todo mundo",
+     "estilo": "italico",
+     "tam": 140,
+     "em": "f2:todo-0.05"
+    }
+   ]
+  },
+  {
+   "ini": "f12:Uma-0.05",
+   "fim": "f12:lá-0.05",
+   "linhas": [
+    {
+     "texto": "DICA EXTRA",
+     "estilo": "titulo",
+     "tam": 104,
+     "em": "f12:dica-0.05"
+    },
+    {
+     "texto": "não subestima",
+     "estilo": "italico",
+     "tam": 130,
+     "em": "f12:não-0.05"
+    },
+    {
+     "texto": "o frio",
+     "estilo": "italico",
+     "tam": 150,
+     "em": "f12:o-0.05"
+    }
+   ]
+  }
+ ],
+ "legenda": {
+  "troca": {
+   "f3:três": "3",
+   "amsterdã": "Amsterdam"
+  },
+  "quebrar_antes": [
+   "f12:lá",
+   "f12:A",
+   "f12:11",
+   "f12:com",
+   "f12:por",
+   "f8:pra#2",
+   "f4:quase",
+   "f5:centro",
+   "f3:três"
+  ],
+  "sem_legenda": [
+   [
+    "f2:^",
+    "f3:^"
+   ],
+   [
+    "f12:^",
+    "f12:lá-0.05"
+   ]
+  ]
+ },
+ "cenas": [
+  {
+   "id": "abertura",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_2065.MOV",
+   "ini_src": 4.8,
+   "ini": 0,
+   "fim": "f2:^",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "fita": [
+    {
+     "em": "f1:não-0.1",
+     "y": 806,
+     "giro": -2,
+     "lado": "esq"
+    },
+    {
+     "em": "f1:lá-0.12",
+     "y": 816,
+     "giro": 2,
+     "lado": "dir"
+    }
+   ]
+  },
+  {
+   "id": "sentada",
+   "tipo": "fala",
+   "ini": "f2:^",
+   "fim": "f3:três-0.05"
+  },
+  {
+   "id": "gato",
+   "tipo": "anim",
+   "anim": "gato3",
+   "layout": "split",
+   "fundo": "fundo_canal",
+   "ini": "f3:três-0.05",
+   "fim": "f4:^",
+   "marcos": {
+    "pulos": "f3:três+0.35"
+   },
+   "dados": {
+    "linhas": [
+     {
+      "texto": "3 PULOS DO GATO",
+      "em": "f3:três-0.05",
+      "tam": 130,
+      "cor": "ambar"
+     }
+    ]
+   }
+  },
+  {
+   "id": "print",
+   "tipo": "anim",
+   "anim": "print",
+   "layout": "split",
+   "fundo": "fundo_centro",
+   "ini": "f4:^",
+   "fim": "f4:muita-0.05",
+   "credito": "Fonte: Daily Dutch News, 30/05/2026",
+   "dados": {
+    "print": "noticia",
+    "w0": 1300,
+    "h0": 940,
+    "W": 560,
+    "x": 50,
+    "y": 330,
+    "colX": 632,
+    "colY": 320,
+    "colW": 330,
+    "marcas": [
+     {
+      "r": [
+       361,
+       545,
+       187,
+       36
+      ],
+      "em": "f4:24"
+     },
+     {
+      "r": [
+       556,
+       545,
+       468,
+       36
+      ],
+      "em": "f4:pernoites"
+     },
+     {
+      "r": [
+       871,
+       430,
+       383,
+       70
+      ],
+      "em": "f4:recorde"
+     }
+    ],
+    "linhas": [
+     {
+      "texto": "QUASE",
+      "em": "f4:quase-0.05",
+      "tam": 40,
+      "fonte": "texto"
+     },
+     {
+      "texto": "24",
+      "em": "f4:24-0.05",
+      "tam": 176,
+      "cor": "ambar"
+     },
+     {
+      "texto": "MILHÕES",
+      "em": "f4:milhões-0.05",
+      "tam": 92,
+      "cor": "ambar"
+     },
+     {
+      "texto": "DE PERNOITES",
+      "em": "f4:pernoites-0.05",
+      "tam": 34,
+      "fonte": "texto"
+     },
+     {
+      "texto": "EM 2025",
+      "em": "f4:2025-0.05",
+      "tam": 72
+     }
+    ]
+   },
+   "creditoLado": "esq"
+  },
+  {
+   "id": "sem_estrategia",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_1437.MOV",
+   "ini_src": 2.65,
+   "ini": "f4:muita-0.05",
+   "fim": "f5:^",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "SEM",
+     "em": "f4:sem-0.05",
+     "tam": 130
+    },
+    {
+     "texto": "ESTRATÉGIA",
+     "em": "f4:estratégia-0.05",
+     "tam": 150,
+     "cor": "ambar"
+    }
+   ]
+  },
+  {
+   "id": "imagina",
+   "tipo": "fala",
+   "ini": "f5:^",
+   "fim": "f5:centro-0.05"
+  },
+  {
+   "id": "muvuca",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_1421.MOV",
+   "ini_src": 4.9,
+   "ini": "f5:centro-0.05",
+   "fim": "f5:com-0.05",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "AQUELA",
+     "em": "f5:aquela-0.05",
+     "tam": 120
+    },
+    {
+     "texto": "MUVUCA",
+     "em": "f5:muvuca-0.05",
+     "tam": 160,
+     "cor": "ambar"
+    }
+   ]
+  },
+  {
+   "id": "canais",
+   "tipo": "anim",
+   "anim": "canais",
+   "layout": "split",
+   "ini": "f5:com-0.05",
+   "fim": "f5:E#3-0.05",
+   "dados": {
+    "fotos": [
+     "canal1",
+     "canal2",
+     "canal3"
+    ],
+    "tempos": [
+     "f5:com-0.05",
+     "f5:bocado+0.2",
+     "f5:igual-0.05"
+    ],
+    "linhas": [
+     {
+      "texto": "CANAL",
+      "em": "f5:canal-0.05",
+      "tam": 160
+     },
+     {
+      "texto": "IGUAL",
+      "em": "f5:igual-0.05",
+      "tam": 180,
+      "cor": "ambar"
+     }
+    ]
+   }
+  },
+  {
+   "id": "diferente",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_1813.MOV",
+   "ini_src": 4.6,
+   "ini": "f5:E#3-0.05",
+   "fim": "f5:que#2-0.05",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "ALGUMA COISA",
+     "em": "f5:alguma-0.05",
+     "tam": 110
+    },
+    {
+     "texto": "DIFERENTE",
+     "em": "f5:diferente-0.05",
+     "tam": 140,
+     "cor": "ambar"
+    }
+   ]
+  },
+  {
+   "id": "ingresso",
+   "tipo": "anim",
+   "anim": "ingresso",
+   "layout": "split",
+   "fundo": "fundo_anne",
+   "ini": "f5:que#2-0.05",
+   "fim": "f6:^",
+   "marcos": {
+    "xis": "f5:ingresso-0.02"
+   },
+   "dados": {
+    "linhas": [
+     {
+      "texto": "PRECISAVA",
+      "em": "f5:precisava-0.05",
+      "tam": 120
+     },
+     {
+      "texto": "TER COMPRADO",
+      "em": "f5:ter-0.05",
+      "tam": 120,
+      "cor": "ambar"
+     }
+    ]
+   }
+  },
+  {
+   "id": "calma",
+   "tipo": "fala",
+   "ini": "f6:^",
+   "fim": "f7:^"
+  },
+  {
+   "id": "anne",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_1558.MOV",
+   "ini_src": 0.1,
+   "ini": "f7:^",
+   "fim": "f7:na-0.05",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "numero": 1,
+   "marcos": {
+    "numero": "f7:primeiro"
+   },
+   "letreiro": [
+    {
+     "texto": "CASA DE",
+     "em": "f7:casa-0.05",
+     "tam": 100
+    },
+    {
+     "texto": "ANNE FRANK",
+     "em": "f7:anne-0.05",
+     "tam": 125,
+     "cor": "ambar"
+    }
+   ],
+   "letreiroTopo": 590
+  },
+  {
+   "id": "online",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_1556.MOV",
+   "ini_src": 6.6,
+   "ini": "f7:na-0.05",
+   "fim": "f8:^",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "INGRESSO",
+     "em": "f7:ingresso-0.05",
+     "tam": 130
+    },
+    {
+     "texto": "SÓ ONLINE",
+     "em": "f7:só-0.05",
+     "tam": 150,
+     "cor": "ambar"
+    }
+   ]
+  },
+  {
+   "id": "terca",
+   "tipo": "anim",
+   "anim": "relogio",
+   "layout": "split",
+   "fundo": "fundo_porta",
+   "ini": "f8:^",
+   "fim": "f8:abre-0.05",
+   "dados": {
+    "de": [
+     10,
+     0
+    ],
+    "linhas": [
+     {
+      "texto": "TODA",
+      "em": "f8:toda-0.05",
+      "tam": 100
+     },
+     {
+      "texto": "TERÇA",
+      "em": "f8:toda-0.05",
+      "tam": 124,
+      "cor": "ambar"
+     },
+     {
+      "texto": "10 DA",
+      "em": "f8:10-0.05",
+      "tam": 92
+     },
+     {
+      "texto": "MANHÃ",
+      "em": "f8:10-0.05",
+      "tam": 92
+     }
+    ]
+   }
+  },
+  {
+   "id": "semanas",
+   "tipo": "anim",
+   "anim": "semanas",
+   "layout": "split",
+   "fundo": "fundo_anne",
+   "ini": "f8:abre-0.05",
+   "fim": "f8:E-0.05",
+   "marcos": {
+    "semanas": "f8:6-0.1"
+   },
+   "dados": {
+    "linhas": [
+     {
+      "texto": "ABRE A",
+      "em": "f8:abre-0.05",
+      "tam": 76
+     },
+     {
+      "texto": "VENDA",
+      "em": "f8:venda-0.05",
+      "tam": 100
+     },
+     {
+      "texto": "6",
+      "em": "f8:6-0.05",
+      "tam": 124,
+      "cor": "ambar"
+     },
+     {
+      "texto": "SEMANAS",
+      "em": "f8:semanas-0.05",
+      "tam": 84,
+      "cor": "ambar"
+     },
+     {
+      "texto": "DEPOIS",
+      "em": "f8:depois-0.05",
+      "tam": 64
+     }
+    ]
+   }
+  },
+  {
+   "id": "vale",
+   "tipo": "fala",
+   "ini": "f8:E-0.05",
+   "fim": "f9:^"
+  },
+  {
+   "id": "depijp",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_1876.MOV",
+   "ini_src": 0.1,
+   "ini": "f9:^",
+   "fim": "f9:lá-0.05",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "numero": 2,
+   "marcos": {
+    "numero": "f9:segundo"
+   },
+   "letreiro": [
+    {
+     "texto": "SAI DO CENTRO",
+     "em": "f9:sai-0.05",
+     "tam": 110
+    },
+    {
+     "texto": "DE PIJP",
+     "em": "f9:De-0.05",
+     "tam": 150,
+     "cor": "ambar"
+    }
+   ]
+  },
+  {
+   "id": "mercado",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_1581.MOV",
+   "ini_src": 0.5,
+   "ini": "f9:lá-0.05",
+   "fim": "f9:que-0.05",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "ALBERT CUYP",
+     "em": "f9:albert-0.05",
+     "tam": 140,
+     "cor": "ambar"
+    },
+    {
+     "texto": "MARKET",
+     "em": "f9:market-0.05",
+     "tam": 140
+    }
+   ]
+  },
+  {
+   "id": "stroopwafel",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_1615-1.MOV",
+   "ini_src": 2.9,
+   "ini": "f9:que-0.05",
+   "fim": "f10:^",
+   "letreiroTopo": 690,
+   "letreiro": [
+    {
+     "texto": "STROOPWAFEL",
+     "em": "f9:stroopwafel-0.05",
+     "tam": 140,
+     "cor": "ambar"
+    }
+   ]
+  },
+  {
+   "id": "parque",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_1909.MOV",
+   "ini_src": 4.2,
+   "ini": "f10:^",
+   "fim": "f10:que-0.05",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "SARPHATIPARK",
+     "em": "f10:sarphatipark-0.05",
+     "tam": 150,
+     "cor": "ambar"
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_1906.MOV",
+   "ini_src": 0.75,
+   "ini": "f10:que-0.05",
+   "fim": "f10:muito-0.05",
+   "kb": [
+    1.0,
+    1.04
+   ],
+   "letreiro": [
+    {
+     "texto": "O PROGRAMA",
+     "em": "f10:o#2-0.05",
+     "tam": 90
+    },
+    {
+     "texto": "MAIS LOCAL",
+     "em": "f10:mais-0.05",
+     "tam": 115,
+     "cor": "ambar"
+    }
+   ],
+   "letreiroTopo": 250
+  },
+  {
+   "id": "fugir",
+   "tipo": "fala",
+   "ini": "f10:muito-0.05",
+   "fim": "f10:literalmente-0.05"
+  },
+  {
+   "id": "unicos",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_1890.MOV",
+   "ini_src": 0.95,
+   "ini": "f10:literalmente-0.05",
+   "fim": "f11:^",
+   "letreiro": [
+    {
+     "texto": "OS ÚNICOS",
+     "em": "f10:os-0.05",
+     "tam": 100
+    },
+    {
+     "texto": "TURISTAS",
+     "em": "f10:turistas-0.05",
+     "tam": 130,
+     "cor": "ambar"
+    }
+   ],
+   "letreiroTopo": 590
+  },
+  {
+   "id": "jordaan",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_2074-1.MOV",
+   "ini_src": 0.35,
+   "ini": "f11:^",
+   "fim": "f11:pra-0.05",
+   "numero": 3,
+   "marcos": {
+    "numero": "f11:por"
+   },
+   "letreiro": [
+    {
+     "texto": "JORDAAN",
+     "em": "f11:jordaan-0.05",
+     "tam": 140,
+     "cor": "ambar"
+    },
+    {
+     "texto": "NOVE RUAS",
+     "em": "f11:nove-0.05",
+     "tam": 120
+    }
+   ]
+  },
+  {
+   "id": "por_do_sol",
+   "tipo": "broll",
+   "layout": "full",
+   "arquivo": "IMG_2068.MOV",
+   "ini_src": 0.6,
+   "ini": "f11:pra-0.05",
+   "fim": "f11b:^",
+   "letreiroTopo": 300,
+   "letreiro": [
+    {
+     "texto": "PÔR DO SOL",
+     "em": "f11:pôr-0.05",
+     "tam": 150,
+     "cor": "ambar"
+    },
+    {
+     "texto": "RUA NA LEGENDA",
+     "em": "f11:legenda-0.05",
+     "tam": 110
+    }
+   ]
+  },
+  {
+   "id": "fabel",
+   "tipo": "broll",
+   "layout": "split",
+   "arquivo": "IMG_1815.MOV",
+   "ini_src": 0.1,
+   "ini": "f11b:^",
+   "fim": "f11b:que-0.05",
+   "letreiroTopo": 690,
+   "letreiro": [
+    {
+     "texto": "FABEL FRIET",
+     "em": "f11b:fabel-0.05",
+     "tam": 140,
+     "cor": "ambar"
+    }
+   ]
+  },
+  {
+   "id": "batata",
+   "tipo": "broll",
+   "layout": "full",
+   "arquivo": "IMG_1817.MOV",
+   "ini_src": 20.1,
+   "ini": "f11b:que-0.05",
+   "fim": "f12:^",
+   "kb": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "id": "frio",
+   "tipo": "fala",
+   "ini": "f12:^",
+   "fim": "f12:lá-0.05"
+  },
+  {
+   "id": "vento",
+   "tipo": "anim",
+   "anim": "termometro",
+   "layout": "split",
+   "fundo": "fundo_frio",
+   "ini": "f12:lá-0.05",
+   "fim": "f13:^",
+   "marcos": {
+    "termo": "f12:pegou-0.1",
+    "cai": "f12:sensação"
+   },
+   "dados": {
+    "linhas": [
+     {
+      "texto": "VENTA MUITO",
+      "em": "f12:venta-0.05",
+      "tam": 104
+     },
+     {
+      "texto": "11 GRAUS",
+      "em": "f12:11-0.05",
+      "tam": 130,
+      "cor": "ambar"
+     },
+     {
+      "texto": "SENSAÇÃO DE",
+      "em": "f12:sensação-0.05",
+      "tam": 48,
+      "fonte": "texto"
+     },
+     {
+      "texto": "3",
+      "em": "f12:3-0.05",
+      "tam": 160,
+      "cor": "gelo"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "tipo": "broll",
+   "layout": "full",
+   "arquivo": "IMG_2070.MOV",
+   "ini_src": 0.05,
+   "ini": "f13:^",
+   "fim": "fim",
+   "kb": [
+    1.0,
+    1.04
+   ]
+  }
+ ],
+ "sons": [
+  {
+   "arquivo": "PDX_swish.wav",
+   "em": "f2:^",
+   "rel_db": -6,
+   "alinhar": "pico",
+   "nota": "a sentada",
+   "desl": 0.2
+  },
+  {
+   "arquivo": "PDX_swish.wav",
+   "em": "f3:três",
+   "rel_db": -6,
+   "alinhar": "pico",
+   "nota": "1º pulo do gato",
+   "desl": 0.5
+  },
+  {
+   "arquivo": "PDX_impacto.wav",
+   "em": "f4:^",
+   "rel_db": -4,
+   "alinhar": "pico",
+   "nota": "o print pousa",
+   "desl": 0.36
+  },
+  {
+   "arquivo": "PDX_impacto.wav",
+   "em": "f4:24",
+   "rel_db": -6,
+   "alinhar": "pico",
+   "nota": "24 MILHÕES"
+  },
+  {
+   "arquivo": "PDX_obturador.wav",
+   "em": "f5:bocado",
+   "rel_db": -8,
+   "alinhar": "pico",
+   "nota": "troca de canal",
+   "desl": 0.2
+  },
+  {
+   "arquivo": "PDX_obturador.wav",
+   "em": "f5:igual",
+   "rel_db": -8,
+   "alinhar": "pico",
+   "nota": "troca de canal",
+   "desl": -0.05
+  },
+  {
+   "arquivo": "PDX_impacto.wav",
+   "em": "f5:ingresso",
+   "rel_db": -4,
+   "alinhar": "pico",
+   "nota": "o X no ingresso",
+   "desl": 0.12
+  },
+  {
+   "arquivo": "PDX_impacto.wav",
+   "em": "f8:6",
+   "rel_db": -6,
+   "alinhar": "pico",
+   "nota": "6 SEMANAS"
+  },
+  {
+   "arquivo": "PDX_ar_longo.wav",
+   "em": "f12:venta",
+   "rel_db": -10,
+   "alinhar": "pico",
+   "nota": "rajada de vento"
+  },
+  {
+   "arquivo": "PDX_impacto.wav",
+   "em": "f12:3",
+   "rel_db": -6,
+   "alinhar": "pico",
+   "nota": "sensação de 3"
+  }
+ ],
+ "cta": {
+  "ini": "f13:segue-0.05",
+  "rotulo": "JÁ ME SEGUE AÍ",
+  "destino": "PRIMEIRO DIA",
+  "modulo": "seta",
+  "entrada_ms": 0,
+  "clack_db_rel": -6,
+  "cauda": 1.0
+ }
+}

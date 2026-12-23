@@ -5,3 +5,4 @@ __pycache__/
 # vídeos: fora do git enquanto a cota de Git LFS estiver estourada (ver QA)
 rev1/*.mp4
 .remotion/
+rev2/*.mp4
