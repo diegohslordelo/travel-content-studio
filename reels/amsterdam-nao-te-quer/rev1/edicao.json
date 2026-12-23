@@ -1,0 +1,98 @@
+{
+ "fps": 30,
+ "fonte_dir": "../fonte/quarto",
+ "fontes": {
+  "Q": "ams_quarto.mp4"
+ },
+ "audio": {
+  "fade_ms": 12,
+  "passa_alta_hz": 70
+ },
+ "nota": "Trechos da gravação do Diego (Drive Amsterdam/Amsterdam n quer você la), um por take, na ordem dele. Cortes entre takes, no início e no fim da fala; nos takes com erro, a última tentativa completa. A voz não é acelerada. Em f11, a única pausa longa dentro do take (0,4 s antes de 'De quebra') foi cortada.",
+ "falas": [
+  {
+   "id": "f1",
+   "in": 5.89,
+   "out": 7.9,
+   "texto": "Amsterdã não quer você lá."
+  },
+  {
+   "id": "f2",
+   "in": 15.25,
+   "out": 17.86,
+   "texto": "Pelo menos não se você for igual a todo mundo."
+  },
+  {
+   "id": "f3",
+   "in": 24.13,
+   "out": 28.46,
+   "texto": "Vem comigo que eu vou te mostrar três pulos do gato pra conhecer Amsterdã do jeito certo."
+  },
+  {
+   "id": "f4",
+   "in": 51.97,
+   "out": 59.34,
+   "texto": "Amsterdã teve quase 24 milhões de pernoites de turistas em 2025. Isso é um recorde, e muita gente ainda vai lá sem estratégia."
+  },
+  {
+   "id": "f5",
+   "in": 73.02,
+   "out": 82.94,
+   "texto": "E aí você já imagina, né? Você chega no centro e acha que Amsterdã é aquela muvuca com um bocado de canal igual. E quando você acha alguma coisa diferente, descobre que precisava ter comprado o ingresso."
+  },
+  {
+   "id": "f6",
+   "in": 88.34,
+   "out": 90.18,
+   "texto": "Mas calma aí que eu vou te ajudar."
+  },
+  {
+   "id": "f7",
+   "in": 112.03,
+   "out": 116.45,
+   "texto": "Primeiro, a Casa de Anne Frank, a principal atração de lá, na minha opinião. O ingresso só se vende online."
+  },
+  {
+   "id": "f8",
+   "in": 128.43,
+   "out": 135.13,
+   "texto": "Toda terça, às 10 da manhã de lá, abre a venda pra visita pra 6 semanas depois. E vale muito a pena, é muito forte lá."
+  },
+  {
+   "id": "f9",
+   "in": 158.8,
+   "out": 166.65,
+   "texto": "Segundo, sai do centro e vai pro bairro chamado De Pijp. Lá tem um mercado a céu aberto, o Albert Cuyp Market, que tem o melhor stroopwafel que eu comi na viagem."
+  },
+  {
+   "id": "f10",
+   "in": 175.17,
+   "out": 184.28,
+   "texto": "Nesse mesmo bairro tem o Sarphatipark, que foi o programa mais local que a gente fez, e foi muito bom pra fugir um pouco das áreas mais famosas. Literalmente a gente era os únicos turistas do parque."
+  },
+  {
+   "id": "f11",
+   "in": 204.88,
+   "out": 211.45,
+   "texto": "E por último, se perde no bairro Jordaan, nas Nove Ruas, pra assistir um pôr do sol. Eu vou deixar aqui na legenda a rua que a gente assistiu e foi muito bom."
+  },
+  {
+   "id": "f11b",
+   "in": 211.7,
+   "out": 215.56,
+   "texto": "De quebra, ainda para pra comer a Fabel Friet, que você não vai se arrepender."
+  },
+  {
+   "id": "f12",
+   "in": 226.58,
+   "out": 232.62,
+   "texto": "Uma dica extra aqui: não subestima o frio, porque lá venta muito. A gente pegou 11 graus com sensação de 3 por causa do vento."
+  },
+  {
+   "id": "f13",
+   "in": 238.98,
+   "out": 243.32,
+   "texto": "Se você gostou, já me segue aí, porque toda semana tem dicas de viagem aqui no perfil."
+  }
+ ]
+}

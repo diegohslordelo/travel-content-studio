@@ -15,8 +15,11 @@ import { AmostraYT } from "./yt/AmostraYT";
 import { AmostraFimYT, DUR_AMOSTRA_FIM } from "./yt/AmostraFimYT";
 import { VideoLongo, metadadosVideoLongo, propsVideoLongoVazias } from "./yt/VideoLongo";
 import { ThumbYT, propsThumbVazias } from "./yt/ThumbYT";
+import { ReelAmsterdam, metadadosAmsterdam, propsVaziasAmsterdam } from "./amsterdam/Amsterdam";
+import { carregarFontesAmsterdam } from "./amsterdam/estilo";
 
 carregarFontes();
+carregarFontesAmsterdam();
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -26,6 +29,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="AmostraFimYT" component={AmostraFimYT} durationInFrames={Math.round((DUR_AMOSTRA_FIM * 30) / 1000)} fps={30} width={1920} height={1080} />
     <Composition id="VideoLongo" component={VideoLongo} durationInFrames={24} fps={24} width={1920} height={1080} defaultProps={propsVideoLongoVazias} calculateMetadata={metadadosVideoLongo} />
     <Still id="ThumbYT" component={ThumbYT} width={1280} height={720} defaultProps={propsThumbVazias} />
+    <Composition id="Amsterdam" component={ReelAmsterdam} durationInFrames={30} fps={30} width={1080} height={1920} defaultProps={propsVaziasAmsterdam} calculateMetadata={metadadosAmsterdam} />
     <Still id="CapaReel" component={CapaReel} width={1080} height={1920} defaultProps={propsVazias} />
   </>
 );

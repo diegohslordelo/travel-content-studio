@@ -1,4 +1,6 @@
-# Amsterdam · "Amsterdam não te quer lá" · 3 pulos do gato · Roteiro v4 (aguardando aprovação do Diego)
+# Amsterdam · "Amsterdam não te quer lá" · 3 pulos do gato · Roteiro v4 (gravado; montagem na REV1)
+
+> **Gravado e montado em 22–23/12/2026.** O Diego mudou parte do texto na gravação: vale a fala gravada, em `rev1/QA_REV1.md`, seção 2. O que segue é o roteiro como foi escrito antes.
 
 **Estrutura:** a do Reel "A Disney de Paris não quer você lá" (`reels/disney-5-dicas/`, branch `claude/sharp-gauss-ycru43`), no formato mais novo, de 3 pulos do gato (`reels/milao-nao-quer-voce/`, branch `claude/optimistic-bohr-f2841o`): Jeito Errado × Jeito Certo em tela dividida. Sequência: "não te quer lá" → "pelo menos não se você for igual a todo mundo" (sentando, tela cheia) → **promessa (3 pulos do gato)** → número com print → "e aí você já imagina, né?" → "mas calma aí" → dicas 1 e 2 → dica de ouro → "eu te garanto" → me segue.
 
