@@ -46,10 +46,20 @@ Sem ilustração, animação nem imagem da internet. Não usados: `IMG_0450` (lo
 ## A confirmar pelo Diego
 
 1. **Escuta.** O Claude não ouve áudio: transcrição e tempos são automáticos.
-2. Volume do `keen` (−6 dB da voz).
+2. 22,2 s: "senão **eu** ia perder a conexão". O "eu" é quase inaudível para a transcrição; confirmar a legenda.
+3. Volume do `keen` (−6 dB da voz).
 
 ## Medições
 
-MEDICOES
+| Ponto | Resultado |
+|---|---|
+| Duração | 50,13 s, 1.504 quadros, 30 qps |
+| Formato | 1080 × 1920, HEVC Main10, HLG, tag `hvc1`, 55 MB |
+| Áudio | −14,1 LUFS, pico −4,7 dBTP |
+| Cor, fonte × final | diferença máxima de 1,26/1023, pela compressão. Passa um pouco do alvo de 1/1023 usado na Bélgica; não é visível |
+| Tremor das imagens de apoio | de 0,11–0,23 para 0,01–0,03 px por quadro |
+| Cortes | nos tempos previstos; nenhum quadro preto |
+| Fala do vídeo final | retranscrita: todas as frases completas, na ordem, sem take repetido |
+| Conferência visual | quadros com o gancho, as 5 imagens de apoio e o Diego: legenda fora do rosto e legível |
 
 Vídeo fora do git (cota de Git LFS estourada). Para refazer, de dentro de `rev1/`: `python3 scripts/alinhar.py` e `python3 scripts/reel.py props audio textos video previa conferir`.
