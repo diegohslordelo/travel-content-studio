@@ -304,13 +304,13 @@ def estabilizado(c):
     lim = np.array([540 * 0.022, 960 * 0.022, 0.008]); d = np.clip(d, -lim, lim)
     dif = lambda v: float(np.abs(np.diff(v[:, :2], 2, axis=0)).mean() * 2)
     print(f"{c['id']:12} tremor {dif(tj):.2f} -> {dif(tj - d):.2f} px (tela 1080)")
-    z = 1.06
+    z = c.get("zoom", 1.06); fy = c.get("foco_y", 0.5)
     for k, pl in enumerate(q):
         out = []
         for P, f in zip(pl, (1, 2, 2)):
             e = 2 / z; co, si = np.cos(d[k, 2]), np.sin(d[k, 2]); w, h = W // f, H // f
             R = np.array([[co, -si], [si, co]]) * e
-            t = np.array([2160 / f / 2, 3840 / f / 2]) + d[k, :2] * 4 / f - R @ np.array([w / 2, h / 2])
+            t = np.array([2160 / f / 2, 3840 / f * fy]) + d[k, :2] * 4 / f - R @ np.array([w / 2, h / 2])
             # reduz com área antes de amostrar: sem serrilhado na fila
             out.append(cv2.warpAffine(cv2.blur(P, (2, 2)), np.column_stack([R, t]), (w, h), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REFLECT))
         yield out
@@ -318,10 +318,15 @@ def estabilizado(c):
 
 def video():
     tr, _, q = linha(); total = q + round(cen["cauda"] * FPS); cs = cenas()
+    # legenda e gancho com o branco a 100% do sinal HLG (Paris REV2: a 75% saía cinza); a placa do DS fica no BT.2408
+    forte = SDR_PARA_HLG.replace("npl=203", "npl=1000") + ",format=yuva444p10le"; normal = SDR_PARA_HLG + ",format=yuva444p10le"
+    ov = "overlay=format=yuv444p10:alpha=straight:eof_action=pass"; tc = f"{cs[-1]['a'] / FPS - 0.001:.3f}"
+    fc = (f"[1:v]split=3[a][b][c];[a]{forte}[a1];[b]crop=1080:1000:0:0,{normal}[b1];[c]crop=1080:920:0:1000,{forte}[c1];"
+          f"[0:v][a1]{ov}:enable='lt(t,{tc})'[x];[x][b1]{ov}:enable='gte(t,{tc})'[y];[y][c1]{ov}:y=1000:enable='gte(t,{tc})',format=yuv420p10le[v]")
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p10le", "-s", f"{W}x{H}", "-r", str(FPS), *TAGS, "-i", "-",
                             "-i", f"{TMP}/textos.mov", "-i", f"{TMP}/master.wav", "-filter_complex",
-                            f"[1:v]{SDR_PARA_HLG},format=yuva444p10le[g];[0:v][g]overlay=format=yuv444p10:alpha=straight:eof_action=pass,format=yuv420p10le[v]",
-                            "-map", "[v]", "-map", "2:a", "-c:v", "libx265", "-preset", "fast", "-crf", "15", "-profile:v", "main10", "-x265-params",
+                            fc,
+                            "-map", "[v]", "-map", "2:a", "-c:v", "libx265", "-preset", "fast", "-crf", "13", "-profile:v", "main10", "-x265-params",
                             "colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc:range=limited:log-level=error", *TAGS, "-tag:v", "hvc1",
                             "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", f"{AQUI}/{NOME}.mp4"], stdin=subprocess.PIPE)
     atual = None

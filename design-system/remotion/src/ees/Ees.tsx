@@ -29,7 +29,7 @@ const Legenda: React.FC<{ grupos: Grupo[]; t: number }> = ({ grupos, t }) => {
         position: "absolute",
         left: 0,
         right: 0,
-        top: 1320,
+        top: 1180, // no peito (camisa preta), acima das mãos; o modelo usa 1320
         translate: "0 -50%",
         textAlign: "center",
         font: `800 66px ${TEXTO}`,
