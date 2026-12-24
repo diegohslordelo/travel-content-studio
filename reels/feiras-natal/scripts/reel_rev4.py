@@ -13,6 +13,7 @@ import reel_rev3 as r3  # noqa: E402
 
 # a cena da lista começa em 0,0 s (era 0,6): termina antes de a ponta da árvore chegar em "Endereço na legenda"
 CENAS = [r2.CENAS[0], (r2.CENAS[1][0], 0.0, *r2.CENAS[1][2:]), r3.CENA]
+DURACAO = 11.5
 FINAL = "rev4/reel_feiras-natal_rev4.mp4"
 AVISO = "Endereço na legenda"
 HLG = "format=gbrap16le,zscale=tin=bt709:min=gbr:pin=bt709:rin=pc:t=arib-std-b67:m=bt2020nc:p=bt2020:r=tv:npl=1000,format=yuva444p10le"
@@ -48,10 +49,10 @@ def main():
     with open("_tmp/lista.txt", "w") as f:
         f.writelines(f"file 'v{k}.mp4'\n" for k in range(3))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", "_tmp/lista.txt", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-tag:v", "hvc1", "-c:a", "aac", "-b:a", "128k", "-t", "11.5",
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-tag:v", "hvc1", "-c:a", "aac", "-b:a", "128k", "-t", str(DURACAO),
                     "-movflags", "+faststart", FINAL], check=True)
     ver = "zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=reinhard:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "6.6", "-i", FINAL, "-vf", ver, "-frames:v", "1", "rev4/print_2_lista.png"], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "6.6", "-i", FINAL, "-vf", ver, "-frames:v", "1", f"{os.path.dirname(FINAL)}/print_2_lista.png"], check=True)
 
 
 if __name__ == "__main__":
