@@ -1,0 +1,248 @@
+{
+ "fala_acima_do_ruido_db": 35.2,
+ "reducao_ruido": 0.75,
+ "master_lufs": -14.1,
+ "pico_dbtp": -4.7,
+ "frases": [
+  {
+   "fala": "f1",
+   "ini": 0.062,
+   "fim": 3.933,
+   "texto": "Passei o Natal em Roma e o erro é montar o roteiro como se fosse um dia normal.",
+   "antes_lufs": -13.0,
+   "ganho_db": -6.0
+  },
+  {
+   "fala": "f2",
+   "ini": 4.094,
+   "fim": 4.494,
+   "texto": "Primeiro,",
+   "antes_lufs": -18.2,
+   "ganho_db": -1.2
+  },
+  {
+   "fala": "f2",
+   "ini": 4.534,
+   "fim": 6.656,
+   "texto": "que ninguém te conta: dia 24 é meio dia,",
+   "antes_lufs": -19.5,
+   "ganho_db": 0.1
+  },
+  {
+   "fala": "f2",
+   "ini": 6.696,
+   "fim": 8.897,
+   "texto": "porque muita loja e restaurante fecha cedo.",
+   "antes_lufs": -19.3,
+   "ganho_db": -0.1
+  },
+  {
+   "fala": "f2",
+   "ini": 9.077,
+   "fim": 9.918,
+   "texto": "E no dia 25,",
+   "antes_lufs": -17.3,
+   "ganho_db": -2.1
+  },
+  {
+   "fala": "f2",
+   "ini": 9.958,
+   "fim": 11.579,
+   "texto": "Coliseu e Museu do Vaticano fecham.",
+   "antes_lufs": -21.7,
+   "ganho_db": 2.3
+  },
+  {
+   "fala": "f2",
+   "ini": 11.756,
+   "fim": 13.797,
+   "texto": "Se você montar o roteiro como um dia normal,",
+   "antes_lufs": -19.6,
+   "ganho_db": 0.2
+  },
+  {
+   "fala": "f2",
+   "ini": 13.857,
+   "fim": 15.639,
+   "texto": "vai acabar batendo na porta fechada.",
+   "antes_lufs": -19.4,
+   "ganho_db": -0.1
+  },
+  {
+   "fala": "f3",
+   "ini": 15.803,
+   "fim": 15.983,
+   "texto": "Então,",
+   "antes_lufs": -22.3,
+   "ganho_db": 2.9
+  },
+  {
+   "fala": "f3",
+   "ini": 16.003,
+   "fim": 16.404,
+   "texto": "nesse dia,",
+   "antes_lufs": -15.5,
+   "ganho_db": -4.0
+  },
+  {
+   "fala": "f3",
+   "ini": 16.504,
+   "fim": 18.185,
+   "texto": "troca o checklist pela cidade.",
+   "antes_lufs": -16.2,
+   "ganho_db": -3.2
+  },
+  {
+   "fala": "f3",
+   "ini": 18.245,
+   "fim": 21.486,
+   "texto": "Roma já é um museu a céu aberto e no Natal ela fica toda enfeitada.",
+   "antes_lufs": -17.1,
+   "ganho_db": -2.3
+  },
+  {
+   "fala": "f3",
+   "ini": 21.653,
+   "fim": 22.774,
+   "texto": "É o dia de andar sem pressa,",
+   "antes_lufs": -15.0,
+   "ganho_db": -4.4
+  },
+  {
+   "fala": "f3",
+   "ini": 22.814,
+   "fim": 26.936,
+   "texto": "aproveitar o friozinho do inverno europeu e deixar a magia do Natal fazer o roteiro por você.",
+   "antes_lufs": -17.3,
+   "ganho_db": -2.2
+  },
+  {
+   "fala": "f4",
+   "ini": 27.128,
+   "fim": 30.11,
+   "texto": "E aqui o pulo do gato: a gente deixou pra ir de noite no Christmas World,",
+   "antes_lufs": -20.0,
+   "ganho_db": 0.6
+  },
+  {
+   "fala": "f4",
+   "ini": 30.21,
+   "fim": 32.012,
+   "texto": "que é a vila natalina da Villa Borghese,",
+   "antes_lufs": -20.0,
+   "ganho_db": 0.5
+  },
+  {
+   "fala": "f4",
+   "ini": 32.172,
+   "fim": 33.534,
+   "texto": "e foi muito bom pra conhecer.",
+   "antes_lufs": -20.8,
+   "ganho_db": 1.4
+  },
+  {
+   "fala": "f4",
+   "ini": 33.654,
+   "fim": 34.194,
+   "texto": "Lá tem show,",
+   "antes_lufs": -22.5,
+   "ganho_db": 3.1
+  },
+  {
+   "fala": "f4",
+   "ini": 34.314,
+   "fim": 34.715,
+   "texto": "parada,",
+   "antes_lufs": -16.7,
+   "ganho_db": -2.7
+  },
+  {
+   "fala": "f4",
+   "ini": 34.855,
+   "fim": 35.776,
+   "texto": "casa de Papai Noel,",
+   "antes_lufs": -19.1,
+   "ganho_db": -0.4
+  },
+  {
+   "fala": "f4",
+   "ini": 35.959,
+   "fim": 38.041,
+   "texto": "aquele clima de Natal que a gente só vê em filme,",
+   "antes_lufs": -19.9,
+   "ganho_db": 0.5
+  },
+  {
+   "fala": "f4",
+   "ini": 38.061,
+   "fim": 39.262,
+   "texto": "e valeu a pena demais.",
+   "antes_lufs": -21.5,
+   "ganho_db": 2.1
+  },
+  {
+   "fala": "f4",
+   "ini": 39.395,
+   "fim": 39.616,
+   "texto": "Agora,",
+   "antes_lufs": -17.9,
+   "ganho_db": -1.6
+  },
+  {
+   "fala": "f4",
+   "ini": 39.676,
+   "fim": 42.098,
+   "texto": "só chega sabendo: o ingresso cobre a vila e os shows,",
+   "antes_lufs": -18.2,
+   "ganho_db": -1.2
+  },
+  {
+   "fala": "f4",
+   "ini": 42.178,
+   "fim": 44.44,
+   "texto": "mas o brinquedo e as comidas são pagos à parte.",
+   "antes_lufs": -21.1,
+   "ganho_db": 1.7
+  },
+  {
+   "fala": "f6",
+   "ini": 44.604,
+   "fim": 46.746,
+   "texto": "Dia 25 em Roma não é dia de museu,",
+   "antes_lufs": -18.2,
+   "ganho_db": -1.2
+  },
+  {
+   "fala": "f6",
+   "ini": 46.786,
+   "fim": 48.028,
+   "texto": "é dia de viver a cidade.",
+   "antes_lufs": -21.3,
+   "ganho_db": 1.9
+  },
+  {
+   "fala": "f6",
+   "ini": 48.208,
+   "fim": 49.289,
+   "texto": "Salva esse vídeo e me segue,",
+   "antes_lufs": -20.1,
+   "ganho_db": 0.7
+  },
+  {
+   "fala": "f6",
+   "ini": 49.329,
+   "fim": 50.851,
+   "texto": "que toda cidade tem um primeiro dia.",
+   "antes_lufs": -20.0,
+   "ganho_db": 0.6
+  },
+  {
+   "fala": "f6",
+   "ini": 50.991,
+   "fim": 51.732,
+   "texto": "Até no Natal!",
+   "antes_lufs": -21.2,
+   "ganho_db": 1.8
+  }
+ ]
+}

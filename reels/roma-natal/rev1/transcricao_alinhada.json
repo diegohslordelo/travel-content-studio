@@ -1,0 +1,1296 @@
+{
+ "f1": [
+  {
+   "texto": "Passei",
+   "ini": 0.602,
+   "fim": 0.943,
+   "prob": 0.776
+  },
+  {
+   "texto": "o",
+   "ini": 0.943,
+   "fim": 0.963,
+   "prob": 0.065
+  },
+  {
+   "texto": "Natal",
+   "ini": 0.983,
+   "fim": 1.344,
+   "prob": 0.989
+  },
+  {
+   "texto": "em",
+   "ini": 1.384,
+   "fim": 1.444,
+   "prob": 0.496
+  },
+  {
+   "texto": "Roma",
+   "ini": 1.484,
+   "fim": 1.765,
+   "prob": 0.999
+  },
+  {
+   "texto": "e",
+   "ini": 1.845,
+   "fim": 1.866,
+   "prob": 0.998
+  },
+  {
+   "texto": "o",
+   "ini": 1.946,
+   "fim": 1.966,
+   "prob": 0.996
+  },
+  {
+   "texto": "erro",
+   "ini": 2.066,
+   "fim": 2.247,
+   "prob": 0.987
+  },
+  {
+   "texto": "é",
+   "ini": 2.287,
+   "fim": 2.307,
+   "prob": 0.991
+  },
+  {
+   "texto": "montar",
+   "ini": 2.347,
+   "fim": 2.628,
+   "prob": 0.997
+  },
+  {
+   "texto": "o",
+   "ini": 2.668,
+   "fim": 2.688,
+   "prob": 0.971
+  },
+  {
+   "texto": "roteiro",
+   "ini": 2.728,
+   "fim": 3.129,
+   "prob": 0.975
+  },
+  {
+   "texto": "como",
+   "ini": 3.169,
+   "fim": 3.33,
+   "prob": 1.0
+  },
+  {
+   "texto": "se",
+   "ini": 3.39,
+   "fim": 3.47,
+   "prob": 0.998
+  },
+  {
+   "texto": "fosse",
+   "ini": 3.571,
+   "fim": 3.831,
+   "prob": 0.999
+  },
+  {
+   "texto": "um",
+   "ini": 3.871,
+   "fim": 3.912,
+   "prob": 0.999
+  },
+  {
+   "texto": "dia",
+   "ini": 3.932,
+   "fim": 4.072,
+   "prob": 1.0
+  },
+  {
+   "texto": "normal.",
+   "ini": 4.132,
+   "fim": 4.473,
+   "prob": 1.0
+  }
+ ],
+ "f2": [
+  {
+   "texto": "Primeiro,",
+   "ini": 1.181,
+   "fim": 1.581,
+   "prob": 0.935
+  },
+  {
+   "texto": "que",
+   "ini": 1.621,
+   "fim": 1.701,
+   "prob": 0.994
+  },
+  {
+   "texto": "ninguém",
+   "ini": 1.721,
+   "fim": 1.961,
+   "prob": 0.994
+  },
+  {
+   "texto": "te",
+   "ini": 2.001,
+   "fim": 2.081,
+   "prob": 0.934
+  },
+  {
+   "texto": "conta:",
+   "ini": 2.121,
+   "fim": 2.422,
+   "prob": 0.951
+  },
+  {
+   "texto": "dia",
+   "ini": 2.462,
+   "fim": 2.562,
+   "prob": 0.756
+  },
+  {
+   "texto": "24",
+   "ini": 2.602,
+   "fim": 3.122,
+   "prob": 0.108
+  },
+  {
+   "texto": "é",
+   "ini": 3.162,
+   "fim": 3.182,
+   "prob": 0.976
+  },
+  {
+   "texto": "meio",
+   "ini": 3.242,
+   "fim": 3.442,
+   "prob": 0.995
+  },
+  {
+   "texto": "dia,",
+   "ini": 3.522,
+   "fim": 3.743,
+   "prob": 0.998
+  },
+  {
+   "texto": "porque",
+   "ini": 3.783,
+   "fim": 4.003,
+   "prob": 0.997
+  },
+  {
+   "texto": "muita",
+   "ini": 4.083,
+   "fim": 4.343,
+   "prob": 0.954
+  },
+  {
+   "texto": "loja",
+   "ini": 4.403,
+   "fim": 4.643,
+   "prob": 0.757
+  },
+  {
+   "texto": "e",
+   "ini": 4.663,
+   "fim": 4.683,
+   "prob": 0.159
+  },
+  {
+   "texto": "restaurante",
+   "ini": 4.703,
+   "fim": 5.203,
+   "prob": 0.983
+  },
+  {
+   "texto": "fecha",
+   "ini": 5.284,
+   "fim": 5.564,
+   "prob": 0.72
+  },
+  {
+   "texto": "cedo.",
+   "ini": 5.704,
+   "fim": 5.984,
+   "prob": 0.786
+  },
+  {
+   "texto": "E",
+   "ini": 6.164,
+   "fim": 6.184,
+   "prob": 0.996
+  },
+  {
+   "texto": "no",
+   "ini": 6.244,
+   "fim": 6.304,
+   "prob": 0.997
+  },
+  {
+   "texto": "dia",
+   "ini": 6.344,
+   "fim": 6.464,
+   "prob": 0.998
+  },
+  {
+   "texto": "25,",
+   "ini": 6.504,
+   "fim": 7.005,
+   "prob": 0.118
+  },
+  {
+   "texto": "Coliseu",
+   "ini": 7.045,
+   "fim": 7.465,
+   "prob": 0.758
+  },
+  {
+   "texto": "e",
+   "ini": 7.465,
+   "fim": 7.485,
+   "prob": 0.003
+  },
+  {
+   "texto": "Museu",
+   "ini": 7.505,
+   "fim": 7.725,
+   "prob": 0.754
+  },
+  {
+   "texto": "do",
+   "ini": 7.745,
+   "fim": 7.805,
+   "prob": 0.989
+  },
+  {
+   "texto": "Vaticano",
+   "ini": 7.825,
+   "fim": 8.286,
+   "prob": 0.999
+  },
+  {
+   "texto": "fecham.",
+   "ini": 8.366,
+   "fim": 8.666,
+   "prob": 0.638
+  },
+  {
+   "texto": "Se",
+   "ini": 9.086,
+   "fim": 9.146,
+   "prob": 0.999
+  },
+  {
+   "texto": "você",
+   "ini": 9.186,
+   "fim": 9.346,
+   "prob": 1.0
+  },
+  {
+   "texto": "montar",
+   "ini": 9.386,
+   "fim": 9.727,
+   "prob": 0.999
+  },
+  {
+   "texto": "o",
+   "ini": 9.767,
+   "fim": 9.787,
+   "prob": 0.971
+  },
+  {
+   "texto": "roteiro",
+   "ini": 9.827,
+   "fim": 10.167,
+   "prob": 0.997
+  },
+  {
+   "texto": "como",
+   "ini": 10.227,
+   "fim": 10.387,
+   "prob": 0.999
+  },
+  {
+   "texto": "um",
+   "ini": 10.427,
+   "fim": 10.467,
+   "prob": 0.995
+  },
+  {
+   "texto": "dia",
+   "ini": 10.527,
+   "fim": 10.687,
+   "prob": 0.999
+  },
+  {
+   "texto": "normal,",
+   "ini": 10.727,
+   "fim": 11.127,
+   "prob": 1.0
+  },
+  {
+   "texto": "vai",
+   "ini": 11.187,
+   "fim": 11.308,
+   "prob": 1.0
+  },
+  {
+   "texto": "acabar",
+   "ini": 11.328,
+   "fim": 11.608,
+   "prob": 0.999
+  },
+  {
+   "texto": "batendo",
+   "ini": 11.648,
+   "fim": 12.028,
+   "prob": 0.999
+  },
+  {
+   "texto": "na",
+   "ini": 12.048,
+   "fim": 12.128,
+   "prob": 0.981
+  },
+  {
+   "texto": "porta",
+   "ini": 12.188,
+   "fim": 12.448,
+   "prob": 0.999
+  },
+  {
+   "texto": "fechada.",
+   "ini": 12.508,
+   "fim": 12.969,
+   "prob": 0.863
+  }
+ ],
+ "f3": [
+  {
+   "texto": "Então,",
+   "ini": 0.76,
+   "fim": 0.94,
+   "prob": 0.987
+  },
+  {
+   "texto": "nesse",
+   "ini": 0.96,
+   "fim": 1.161,
+   "prob": 0.994
+  },
+  {
+   "texto": "dia,",
+   "ini": 1.241,
+   "fim": 1.361,
+   "prob": 0.999
+  },
+  {
+   "texto": "troca",
+   "ini": 1.461,
+   "fim": 1.741,
+   "prob": 0.788
+  },
+  {
+   "texto": "o",
+   "ini": 1.741,
+   "fim": 1.761,
+   "prob": 0.961
+  },
+  {
+   "texto": "checklist",
+   "ini": 1.781,
+   "fim": 2.301,
+   "prob": 0.689
+  },
+  {
+   "texto": "pela",
+   "ini": 2.421,
+   "fim": 2.601,
+   "prob": 0.999
+  },
+  {
+   "texto": "cidade.",
+   "ini": 2.681,
+   "fim": 3.142,
+   "prob": 0.999
+  },
+  {
+   "texto": "Roma",
+   "ini": 3.202,
+   "fim": 3.382,
+   "prob": 0.999
+  },
+  {
+   "texto": "já",
+   "ini": 3.442,
+   "fim": 3.542,
+   "prob": 0.98
+  },
+  {
+   "texto": "é",
+   "ini": 3.622,
+   "fim": 3.642,
+   "prob": 0.817
+  },
+  {
+   "texto": "um",
+   "ini": 3.682,
+   "fim": 3.722,
+   "prob": 0.374
+  },
+  {
+   "texto": "museu",
+   "ini": 3.742,
+   "fim": 4.042,
+   "prob": 0.805
+  },
+  {
+   "texto": "a",
+   "ini": 4.062,
+   "fim": 4.102,
+   "prob": 0.749
+  },
+  {
+   "texto": "céu",
+   "ini": 4.162,
+   "fim": 4.282,
+   "prob": 0.404
+  },
+  {
+   "texto": "aberto",
+   "ini": 4.322,
+   "fim": 4.702,
+   "prob": 0.947
+  },
+  {
+   "texto": "e",
+   "ini": 4.722,
+   "fim": 4.742,
+   "prob": 0.89
+  },
+  {
+   "texto": "no",
+   "ini": 4.762,
+   "fim": 4.822,
+   "prob": 0.944
+  },
+  {
+   "texto": "Natal",
+   "ini": 4.862,
+   "fim": 5.143,
+   "prob": 0.995
+  },
+  {
+   "texto": "ela",
+   "ini": 5.183,
+   "fim": 5.283,
+   "prob": 0.999
+  },
+  {
+   "texto": "fica",
+   "ini": 5.343,
+   "fim": 5.543,
+   "prob": 0.999
+  },
+  {
+   "texto": "toda",
+   "ini": 5.663,
+   "fim": 5.843,
+   "prob": 0.873
+  },
+  {
+   "texto": "enfeitada.",
+   "ini": 5.883,
+   "fim": 6.443,
+   "prob": 0.896
+  },
+  {
+   "texto": "É",
+   "ini": 6.863,
+   "fim": 6.883,
+   "prob": 0.998
+  },
+  {
+   "texto": "o",
+   "ini": 6.923,
+   "fim": 6.944,
+   "prob": 0.974
+  },
+  {
+   "texto": "dia",
+   "ini": 6.984,
+   "fim": 7.084,
+   "prob": 0.997
+  },
+  {
+   "texto": "de",
+   "ini": 7.104,
+   "fim": 7.164,
+   "prob": 0.992
+  },
+  {
+   "texto": "andar",
+   "ini": 7.204,
+   "fim": 7.344,
+   "prob": 0.992
+  },
+  {
+   "texto": "sem",
+   "ini": 7.404,
+   "fim": 7.544,
+   "prob": 0.873
+  },
+  {
+   "texto": "pressa,",
+   "ini": 7.604,
+   "fim": 7.984,
+   "prob": 0.956
+  },
+  {
+   "texto": "aproveitar",
+   "ini": 8.024,
+   "fim": 8.404,
+   "prob": 0.995
+  },
+  {
+   "texto": "o",
+   "ini": 8.424,
+   "fim": 8.444,
+   "prob": 0.959
+  },
+  {
+   "texto": "friozinho",
+   "ini": 8.484,
+   "fim": 8.884,
+   "prob": 0.809
+  },
+  {
+   "texto": "do",
+   "ini": 8.904,
+   "fim": 8.965,
+   "prob": 0.993
+  },
+  {
+   "texto": "inverno",
+   "ini": 9.005,
+   "fim": 9.285,
+   "prob": 0.984
+  },
+  {
+   "texto": "europeu",
+   "ini": 9.325,
+   "fim": 9.685,
+   "prob": 0.977
+  },
+  {
+   "texto": "e",
+   "ini": 9.725,
+   "fim": 9.745,
+   "prob": 0.996
+  },
+  {
+   "texto": "deixar",
+   "ini": 9.765,
+   "fim": 10.025,
+   "prob": 0.984
+  },
+  {
+   "texto": "a",
+   "ini": 10.045,
+   "fim": 10.065,
+   "prob": 0.789
+  },
+  {
+   "texto": "magia",
+   "ini": 10.085,
+   "fim": 10.465,
+   "prob": 0.989
+  },
+  {
+   "texto": "do",
+   "ini": 10.485,
+   "fim": 10.545,
+   "prob": 0.996
+  },
+  {
+   "texto": "Natal",
+   "ini": 10.585,
+   "fim": 10.946,
+   "prob": 0.994
+  },
+  {
+   "texto": "fazer",
+   "ini": 11.006,
+   "fim": 11.246,
+   "prob": 0.999
+  },
+  {
+   "texto": "o",
+   "ini": 11.266,
+   "fim": 11.286,
+   "prob": 0.985
+  },
+  {
+   "texto": "roteiro",
+   "ini": 11.326,
+   "fim": 11.686,
+   "prob": 0.987
+  },
+  {
+   "texto": "por",
+   "ini": 11.726,
+   "fim": 11.826,
+   "prob": 0.998
+  },
+  {
+   "texto": "você.",
+   "ini": 11.866,
+   "fim": 12.146,
+   "prob": 1.0
+  }
+ ],
+ "f4": [
+  {
+   "texto": "E",
+   "ini": 0.621,
+   "fim": 0.641,
+   "prob": 0.994
+  },
+  {
+   "texto": "aqui",
+   "ini": 0.701,
+   "fim": 0.881,
+   "prob": 0.988
+  },
+  {
+   "texto": "o",
+   "ini": 0.941,
+   "fim": 0.961,
+   "prob": 0.994
+  },
+  {
+   "texto": "pulo",
+   "ini": 1.001,
+   "fim": 1.181,
+   "prob": 0.938
+  },
+  {
+   "texto": "do",
+   "ini": 1.221,
+   "fim": 1.281,
+   "prob": 0.947
+  },
+  {
+   "texto": "gato:",
+   "ini": 1.341,
+   "fim": 1.581,
+   "prob": 0.746
+  },
+  {
+   "texto": "a",
+   "ini": 1.601,
+   "fim": 1.622,
+   "prob": 0.888
+  },
+  {
+   "texto": "gente",
+   "ini": 1.662,
+   "fim": 1.862,
+   "prob": 0.602
+  },
+  {
+   "texto": "deixou",
+   "ini": 1.882,
+   "fim": 2.122,
+   "prob": 0.998
+  },
+  {
+   "texto": "pra",
+   "ini": 2.162,
+   "fim": 2.242,
+   "prob": 0.97
+  },
+  {
+   "texto": "ir",
+   "ini": 2.282,
+   "fim": 2.322,
+   "prob": 0.253
+  },
+  {
+   "texto": "de",
+   "ini": 2.342,
+   "fim": 2.402,
+   "prob": 0.913
+  },
+  {
+   "texto": "noite",
+   "ini": 2.462,
+   "fim": 2.662,
+   "prob": 0.993
+  },
+  {
+   "texto": "no",
+   "ini": 2.682,
+   "fim": 2.743,
+   "prob": 0.997
+  },
+  {
+   "texto": "Christmas",
+   "ini": 2.823,
+   "fim": 3.263,
+   "prob": 0.818
+  },
+  {
+   "texto": "World,",
+   "ini": 3.323,
+   "fim": 3.603,
+   "prob": 0.79
+  },
+  {
+   "texto": "que",
+   "ini": 3.703,
+   "fim": 3.784,
+   "prob": 0.956
+  },
+  {
+   "texto": "é",
+   "ini": 3.804,
+   "fim": 3.824,
+   "prob": 0.0
+  },
+  {
+   "texto": "a",
+   "ini": 3.824,
+   "fim": 3.844,
+   "prob": 0.998
+  },
+  {
+   "texto": "vila",
+   "ini": 3.924,
+   "fim": 4.104,
+   "prob": 0.971
+  },
+  {
+   "texto": "natalina",
+   "ini": 4.144,
+   "fim": 4.584,
+   "prob": 0.998
+  },
+  {
+   "texto": "da",
+   "ini": 4.624,
+   "fim": 4.704,
+   "prob": 0.996
+  },
+  {
+   "texto": "Villa",
+   "ini": 4.764,
+   "fim": 4.945,
+   "prob": 0.8
+  },
+  {
+   "texto": "Borghese,",
+   "ini": 4.985,
+   "fim": 5.505,
+   "prob": 0.892
+  },
+  {
+   "texto": "e",
+   "ini": 5.665,
+   "fim": 5.685,
+   "prob": 0.998
+  },
+  {
+   "texto": "foi",
+   "ini": 5.745,
+   "fim": 5.865,
+   "prob": 0.999
+  },
+  {
+   "texto": "muito",
+   "ini": 5.946,
+   "fim": 6.226,
+   "prob": 0.999
+  },
+  {
+   "texto": "bom",
+   "ini": 6.286,
+   "fim": 6.406,
+   "prob": 0.989
+  },
+  {
+   "texto": "pra",
+   "ini": 6.426,
+   "fim": 6.546,
+   "prob": 0.99
+  },
+  {
+   "texto": "conhecer.",
+   "ini": 6.586,
+   "fim": 7.027,
+   "prob": 0.974
+  },
+  {
+   "texto": "Lá",
+   "ini": 7.147,
+   "fim": 7.227,
+   "prob": 0.998
+  },
+  {
+   "texto": "tem",
+   "ini": 7.287,
+   "fim": 7.407,
+   "prob": 0.674
+  },
+  {
+   "texto": "show,",
+   "ini": 7.507,
+   "fim": 7.687,
+   "prob": 0.988
+  },
+  {
+   "texto": "parada,",
+   "ini": 7.807,
+   "fim": 8.208,
+   "prob": 0.974
+  },
+  {
+   "texto": "casa",
+   "ini": 8.348,
+   "fim": 8.568,
+   "prob": 1.0
+  },
+  {
+   "texto": "de",
+   "ini": 8.588,
+   "fim": 8.648,
+   "prob": 0.997
+  },
+  {
+   "texto": "Papai",
+   "ini": 8.688,
+   "fim": 8.948,
+   "prob": 0.797
+  },
+  {
+   "texto": "Noel,",
+   "ini": 8.968,
+   "fim": 9.269,
+   "prob": 0.765
+  },
+  {
+   "texto": "aquele",
+   "ini": 9.669,
+   "fim": 9.929,
+   "prob": 0.999
+  },
+  {
+   "texto": "clima",
+   "ini": 10.009,
+   "fim": 10.27,
+   "prob": 0.999
+  },
+  {
+   "texto": "de",
+   "ini": 10.31,
+   "fim": 10.39,
+   "prob": 0.992
+  },
+  {
+   "texto": "Natal",
+   "ini": 10.41,
+   "fim": 10.73,
+   "prob": 0.992
+  },
+  {
+   "texto": "que",
+   "ini": 10.77,
+   "fim": 10.83,
+   "prob": 0.999
+  },
+  {
+   "texto": "a",
+   "ini": 10.85,
+   "fim": 10.87,
+   "prob": 0.997
+  },
+  {
+   "texto": "gente",
+   "ini": 10.89,
+   "fim": 11.07,
+   "prob": 0.999
+  },
+  {
+   "texto": "só",
+   "ini": 11.09,
+   "fim": 11.17,
+   "prob": 0.998
+  },
+  {
+   "texto": "vê",
+   "ini": 11.25,
+   "fim": 11.331,
+   "prob": 0.991
+  },
+  {
+   "texto": "em",
+   "ini": 11.351,
+   "fim": 11.391,
+   "prob": 0.352
+  },
+  {
+   "texto": "filme,",
+   "ini": 11.471,
+   "fim": 11.751,
+   "prob": 0.982
+  },
+  {
+   "texto": "e",
+   "ini": 11.771,
+   "fim": 11.791,
+   "prob": 0.002
+  },
+  {
+   "texto": "valeu",
+   "ini": 11.791,
+   "fim": 12.111,
+   "prob": 0.999
+  },
+  {
+   "texto": "a",
+   "ini": 12.151,
+   "fim": 12.171,
+   "prob": 0.997
+  },
+  {
+   "texto": "pena",
+   "ini": 12.291,
+   "fim": 12.512,
+   "prob": 0.999
+  },
+  {
+   "texto": "demais.",
+   "ini": 12.552,
+   "fim": 12.972,
+   "prob": 0.996
+  },
+  {
+   "texto": "Agora,",
+   "ini": 13.452,
+   "fim": 13.673,
+   "prob": 1.0
+  },
+  {
+   "texto": "só",
+   "ini": 13.733,
+   "fim": 13.813,
+   "prob": 0.999
+  },
+  {
+   "texto": "chega",
+   "ini": 13.933,
+   "fim": 14.173,
+   "prob": 0.953
+  },
+  {
+   "texto": "sabendo:",
+   "ini": 14.233,
+   "fim": 14.614,
+   "prob": 0.981
+  },
+  {
+   "texto": "o",
+   "ini": 14.634,
+   "fim": 14.674,
+   "prob": 0.877
+  },
+  {
+   "texto": "ingresso",
+   "ini": 14.694,
+   "fim": 15.034,
+   "prob": 0.965
+  },
+  {
+   "texto": "cobre",
+   "ini": 15.094,
+   "fim": 15.314,
+   "prob": 0.997
+  },
+  {
+   "texto": "a",
+   "ini": 15.354,
+   "fim": 15.374,
+   "prob": 0.998
+  },
+  {
+   "texto": "vila",
+   "ini": 15.454,
+   "fim": 15.675,
+   "prob": 0.999
+  },
+  {
+   "texto": "e",
+   "ini": 15.715,
+   "fim": 15.735,
+   "prob": 0.99
+  },
+  {
+   "texto": "os",
+   "ini": 15.755,
+   "fim": 15.815,
+   "prob": 0.531
+  },
+  {
+   "texto": "shows,",
+   "ini": 15.875,
+   "fim": 16.155,
+   "prob": 0.913
+  },
+  {
+   "texto": "mas",
+   "ini": 16.235,
+   "fim": 16.355,
+   "prob": 0.999
+  },
+  {
+   "texto": "o",
+   "ini": 16.395,
+   "fim": 16.415,
+   "prob": 0.998
+  },
+  {
+   "texto": "brinquedo",
+   "ini": 16.455,
+   "fim": 16.896,
+   "prob": 0.965
+  },
+  {
+   "texto": "e",
+   "ini": 16.916,
+   "fim": 16.936,
+   "prob": 0.992
+  },
+  {
+   "texto": "as",
+   "ini": 16.976,
+   "fim": 17.056,
+   "prob": 0.993
+  },
+  {
+   "texto": "comidas",
+   "ini": 17.116,
+   "fim": 17.476,
+   "prob": 0.972
+  },
+  {
+   "texto": "são",
+   "ini": 17.516,
+   "fim": 17.636,
+   "prob": 0.997
+  },
+  {
+   "texto": "pagos",
+   "ini": 17.716,
+   "fim": 17.977,
+   "prob": 0.998
+  },
+  {
+   "texto": "à",
+   "ini": 18.017,
+   "fim": 18.037,
+   "prob": 0.998
+  },
+  {
+   "texto": "parte.",
+   "ini": 18.117,
+   "fim": 18.497,
+   "prob": 0.999
+  }
+ ],
+ "f6": [
+  {
+   "texto": "Dia",
+   "ini": 0.981,
+   "fim": 1.141,
+   "prob": 0.997
+  },
+  {
+   "texto": "25",
+   "ini": 1.201,
+   "fim": 1.802,
+   "prob": 0.112
+  },
+  {
+   "texto": "em",
+   "ini": 1.842,
+   "fim": 1.882,
+   "prob": 0.523
+  },
+  {
+   "texto": "Roma",
+   "ini": 1.922,
+   "fim": 2.142,
+   "prob": 0.999
+  },
+  {
+   "texto": "não",
+   "ini": 2.202,
+   "fim": 2.302,
+   "prob": 0.998
+  },
+  {
+   "texto": "é",
+   "ini": 2.362,
+   "fim": 2.383,
+   "prob": 0.994
+  },
+  {
+   "texto": "dia",
+   "ini": 2.443,
+   "fim": 2.603,
+   "prob": 0.998
+  },
+  {
+   "texto": "de",
+   "ini": 2.643,
+   "fim": 2.723,
+   "prob": 0.997
+  },
+  {
+   "texto": "museu,",
+   "ini": 2.763,
+   "fim": 3.123,
+   "prob": 0.958
+  },
+  {
+   "texto": "é",
+   "ini": 3.163,
+   "fim": 3.183,
+   "prob": 0.926
+  },
+  {
+   "texto": "dia",
+   "ini": 3.243,
+   "fim": 3.364,
+   "prob": 0.998
+  },
+  {
+   "texto": "de",
+   "ini": 3.384,
+   "fim": 3.464,
+   "prob": 0.996
+  },
+  {
+   "texto": "viver",
+   "ini": 3.504,
+   "fim": 3.844,
+   "prob": 0.997
+  },
+  {
+   "texto": "a",
+   "ini": 3.904,
+   "fim": 3.924,
+   "prob": 0.997
+  },
+  {
+   "texto": "cidade.",
+   "ini": 3.984,
+   "fim": 4.405,
+   "prob": 1.0
+  },
+  {
+   "texto": "Salva",
+   "ini": 4.585,
+   "fim": 4.805,
+   "prob": 0.896
+  },
+  {
+   "texto": "esse",
+   "ini": 4.825,
+   "fim": 4.965,
+   "prob": 0.815
+  },
+  {
+   "texto": "vídeo",
+   "ini": 5.025,
+   "fim": 5.226,
+   "prob": 0.79
+  },
+  {
+   "texto": "e",
+   "ini": 5.226,
+   "fim": 5.246,
+   "prob": 0.002
+  },
+  {
+   "texto": "me",
+   "ini": 5.246,
+   "fim": 5.306,
+   "prob": 0.988
+  },
+  {
+   "texto": "segue,",
+   "ini": 5.406,
+   "fim": 5.666,
+   "prob": 0.994
+  },
+  {
+   "texto": "que",
+   "ini": 5.706,
+   "fim": 5.786,
+   "prob": 0.999
+  },
+  {
+   "texto": "toda",
+   "ini": 5.866,
+   "fim": 6.066,
+   "prob": 0.97
+  },
+  {
+   "texto": "cidade",
+   "ini": 6.146,
+   "fim": 6.487,
+   "prob": 0.984
+  },
+  {
+   "texto": "tem",
+   "ini": 6.547,
+   "fim": 6.627,
+   "prob": 0.997
+  },
+  {
+   "texto": "um",
+   "ini": 6.647,
+   "fim": 6.687,
+   "prob": 0.001
+  },
+  {
+   "texto": "primeiro",
+   "ini": 6.687,
+   "fim": 6.987,
+   "prob": 0.996
+  },
+  {
+   "texto": "dia.",
+   "ini": 7.027,
+   "fim": 7.228,
+   "prob": 0.999
+  },
+  {
+   "texto": "Até",
+   "ini": 7.368,
+   "fim": 7.608,
+   "prob": 0.999
+  },
+  {
+   "texto": "no",
+   "ini": 7.668,
+   "fim": 7.728,
+   "prob": 0.995
+  },
+  {
+   "texto": "Natal!",
+   "ini": 7.768,
+   "fim": 8.109,
+   "prob": 0.988
+  }
+ ]
+}

@@ -7,6 +7,8 @@
  * - VideoLongo: vídeo longo do YouTube (16:9, 24 fps) montado de reels/<video>/revN (props + --public-dir).
  */
 import React from "react";
+import { ReelNatal, metadadosNatal, propsVaziasNatal } from "./natal/Natal";
+import { carregarFontesNatal } from "./natal/estilo";
 import { Composition, Still } from "remotion";
 import { carregarFontes } from "./ds/fontes";
 import { KitComposicoes } from "./kit/Kit";
@@ -17,10 +19,12 @@ import { VideoLongo, metadadosVideoLongo, propsVideoLongoVazias } from "./yt/Vid
 import { ThumbYT, propsThumbVazias } from "./yt/ThumbYT";
 
 carregarFontes();
+carregarFontesNatal();
 
 export const RemotionRoot: React.FC = () => (
   <>
     <KitComposicoes />
+    <Composition id="Natal" component={ReelNatal} durationInFrames={30} fps={30} width={1080} height={1920} defaultProps={propsVaziasNatal} calculateMetadata={metadadosNatal} />
     <Composition id="Reel" component={Reel} durationInFrames={30} fps={30} width={1080} height={1920} defaultProps={propsVazias} calculateMetadata={metadadosReel} />
     <Composition id="AmostraYT" component={AmostraYT} durationInFrames={900} fps={30} width={1920} height={1080} />
     <Composition id="AmostraFimYT" component={AmostraFimYT} durationInFrames={Math.round((DUR_AMOSTRA_FIM * 30) / 1000)} fps={30} width={1920} height={1080} />

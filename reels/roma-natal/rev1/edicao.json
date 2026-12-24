@@ -1,0 +1,42 @@
+{
+ "fps": 30,
+ "nota": "6 áudios do Diego (Drive, Italia/Roma/Reel/Natal), na ordem. O áudio 5 é um começo falso (só 'Dia 25'), refeito inteiro no 6: fica fora. Tempos em s em cada arquivo. Voz não acelerada.",
+ "falas": [
+  {
+   "id": "f1",
+   "arquivo": "1.m4a",
+   "texto": "Passei o Natal em Roma e o erro é montar o roteiro como se fosse um dia normal."
+  },
+  {
+   "id": "f2",
+   "arquivo": "2.m4a",
+   "texto": "Primeiro, que ninguém te conta: dia 24 é meio dia, porque muita loja e restaurante fecha cedo. E no dia 25, Coliseu e Museu do Vaticano fecham. Se você montar o roteiro como um dia normal, vai acabar batendo na porta fechada."
+  },
+  {
+   "id": "f3",
+   "arquivo": "3.m4a",
+   "texto": "Então, nesse dia, troca o checklist pela cidade. Roma já é um museu a céu aberto e no Natal ela fica toda enfeitada. É o dia de andar sem pressa, aproveitar o friozinho do inverno europeu e deixar a magia do Natal fazer o roteiro por você."
+  },
+  {
+   "id": "f4",
+   "arquivo": "4.m4a",
+   "texto": "E aqui o pulo do gato: a gente deixou pra ir de noite no Christmas World, que é a vila natalina da Villa Borghese, e foi muito bom pra conhecer. Lá tem show, parada, casa de Papai Noel, aquele clima de Natal que a gente só vê em filme, e valeu a pena demais. Agora, só chega sabendo: o ingresso cobre a vila e os shows, mas o brinquedo e as comidas são pagos à parte."
+  },
+  {
+   "id": "f6",
+   "arquivo": "6.m4a",
+   "texto": "Dia 25 em Roma não é dia de museu, é dia de viver a cidade. Salva esse vídeo e me segue, que toda cidade tem um primeiro dia. Até no Natal!"
+  }
+ ],
+ "trechos": [
+  {"fala": "f1", "in": 0.54, "out": 4.58},
+  {"fala": "f2", "in": 1.12, "out": 8.78},
+  {"fala": "f2", "in": 9.03, "out": 13.05},
+  {"fala": "f3", "in": 0.69, "out": 6.55},
+  {"fala": "f3", "in": 6.81, "out": 12.27},
+  {"fala": "f4", "in": 0.56, "out": 9.38},
+  {"fala": "f4", "in": 9.61, "out": 13.05},
+  {"fala": "f4", "in": 13.39, "out": 18.6},
+  {"fala": "f6", "in": 0.91, "out": 8.26}
+ ]
+}

@@ -1,0 +1,5 @@
+fonte/
+_tmp/
+__pycache__/
+# vídeos fora do git: cota de Git LFS estourada
+*.mp4
