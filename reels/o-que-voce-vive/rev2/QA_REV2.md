@@ -17,3 +17,7 @@ Pedido do Diego (26/12/2026): tirar os dois planos fechados no rosto dele e incl
 - **Nitidez:** esses três são ampliados de 720p para 1080p e ficam menos nítidos que os outros.
 
 Arquivos de origem em `fonte/` (fora do git), a partir dos envios do Diego na conversa.
+
+## Capa
+
+`capa_o-que-voce-vive_rev2.jpg` (`scripts/capa.py`): quadro da prancha em Itacaré, com "Daqui você só leva o que vive", resumo da primeira frase do áudio. Fonte Montserrat, no estilo do título do Reel "A dívida mais cara do mundo", a pedido do Diego; não usa a placa do DS V2. Texto dentro do corte 3:4 da grade. O quadro vem de um vídeo 720p.
