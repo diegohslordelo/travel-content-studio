@@ -1,0 +1,171 @@
+{
+ "fps": 30,
+ "duracao_s": 33.167,
+ "cortes": [
+  {
+   "id": "aceno",
+   "fonte": "IMG_2654.MOV",
+   "entrada_s": 1.02,
+   "de": 0.0,
+   "ate": 1.7,
+   "descricao": "Bruges, os dois acenando para a câmera, sem fala · gancho",
+   "recorte": "1216x2160 em (1388,0)",
+   "tremor_px_quadro": 11.49,
+   "correcao_max_px": 38.0
+  },
+  {
+   "id": "veneza",
+   "fonte": "IMG_6016.MOV",
+   "entrada_s": 6.0,
+   "de": 1.7,
+   "ate": 4.333,
+   "descricao": "Veneza, sol no Grande Canal · 'que a única coisa'",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 2.83,
+   "correcao_max_px": 2.9
+  },
+  {
+   "id": "beijo",
+   "fonte": "IMG_0617.MOV",
+   "entrada_s": 2.45,
+   "de": 4.333,
+   "ate": 6.067,
+   "descricao": "Barcelona, Marina vindo e mandando beijo · 'é o que você vive'",
+   "recorte": "1214x2158 em (0,0)",
+   "tremor_px_quadro": 1.96,
+   "correcao_max_px": 13.7
+  },
+  {
+   "id": "ponte",
+   "fonte": "IMG_1722.MOV",
+   "entrada_s": 8.0,
+   "de": 6.067,
+   "ate": 8.233,
+   "descricao": "Amsterdam, Diego andando na ponte do Vondelpark · 'você vai começar a viver'",
+   "recorte": "1216x2160 em (1004,0)",
+   "tremor_px_quadro": 4.62,
+   "correcao_max_px": 22.0
+  },
+  {
+   "id": "mucuge_rio",
+   "fonte": "hlg_mucuge_rio.mov",
+   "entrada_s": 6.0,
+   "de": 8.233,
+   "ate": 10.467,
+   "descricao": "Mucugê, rio de água escura, panorâmica · 'Tem muita coisa que a gente não percebe'",
+   "recorte": "720x1280 em (0,0)",
+   "tremor_px_quadro": 2.5,
+   "correcao_max_px": 1.6
+  },
+  {
+   "id": "sol_roma",
+   "fonte": "IMG_5205.MOV",
+   "entrada_s": 4.5,
+   "de": 10.467,
+   "ate": 12.4,
+   "descricao": "Roma, sol sobre a Piazza del Popolo · 'olha o quão massa é'",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 2.79,
+   "correcao_max_px": 1.0
+  },
+  {
+   "id": "malas",
+   "fonte": "IMG_2094.MOV",
+   "entrada_s": 0.6,
+   "de": 12.4,
+   "ate": 13.9,
+   "descricao": "Amsterdam, Marina andando com as malas · 'sair de casa'",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 0.83,
+   "correcao_max_px": 3.1
+  },
+  {
+   "id": "itacare_mar",
+   "fonte": "hlg_itacare_mar.mov",
+   "entrada_s": 1.6,
+   "de": 13.9,
+   "ate": 16.433,
+   "descricao": "Itacaré, mar visto do costão · 'voltar pra casa bem'",
+   "recorte": "720x1280 em (0,0)",
+   "tremor_px_quadro": 7.35,
+   "correcao_max_px": 4.5
+  },
+  {
+   "id": "selfie",
+   "fonte": "IMG_0909.MOV",
+   "entrada_s": 11.5,
+   "de": 16.433,
+   "ate": 18.567,
+   "descricao": "Barcelona, selfie dos dois, sem fala · 'com as pessoas que você gosta'",
+   "recorte": "1216x2160 em (1350,0)",
+   "tremor_px_quadro": 4.98,
+   "correcao_max_px": 22.0
+  },
+  {
+   "id": "mucuge_salto",
+   "fonte": "mucuge_salto.mov",
+   "entrada_s": 1.2,
+   "de": 18.567,
+   "ate": 20.367,
+   "descricao": "Mucugê, salto da pedra no rio · 'só felicidade'",
+   "recorte": "1080x1920 em (0,0)",
+   "tremor_px_quadro": 1.98,
+   "correcao_max_px": 1.8
+  },
+  {
+   "id": "itacare_prancha",
+   "fonte": "hlg_itacare_prancha.mov",
+   "entrada_s": 7.9,
+   "de": 20.367,
+   "ate": 21.9,
+   "descricao": "Itacaré, na água com a prancha · 'não é só felicidade'",
+   "recorte": "720x1280 em (0,0)",
+   "tremor_px_quadro": 0.61,
+   "correcao_max_px": 2.4
+  },
+  {
+   "id": "chuva",
+   "fonte": "IMG_1543.MOV",
+   "entrada_s": 1.8,
+   "de": 21.9,
+   "ate": 24.433,
+   "descricao": "Amsterdam, Marina de guarda-chuva · 'um monte de coisa ruim'",
+   "recorte": "1216x2160 em (2156,0)",
+   "tremor_px_quadro": 10.27,
+   "correcao_max_px": 38.0
+  },
+  {
+   "id": "trilha",
+   "fonte": "IMG_2681.MOV",
+   "entrada_s": 4.0,
+   "de": 24.433,
+   "ate": 26.733,
+   "descricao": "Bruges, Diego andando no parque · 'aprender a lidar'",
+   "recorte": "1216x2160 em (1196,0)",
+   "tremor_px_quadro": 1.54,
+   "correcao_max_px": 8.8
+  },
+  {
+   "id": "beco",
+   "fonte": "IMG_0955.MOV",
+   "entrada_s": 0.4,
+   "de": 26.733,
+   "ate": 29.633,
+   "descricao": "Barcelona, Marina andando no Bairro Gótico · 'Mas e aí?'",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 3.04,
+   "correcao_max_px": 8.4
+  },
+  {
+   "id": "canal",
+   "fonte": "IMG_2067.MOV",
+   "entrada_s": 1.0,
+   "de": 29.633,
+   "ate": 33.167,
+   "descricao": "Amsterdam, canal com céu rosa · 'ou como aprendizado?'",
+   "recorte": "2160x3840 em (0,0)",
+   "tremor_px_quadro": 1.55,
+   "correcao_max_px": 2.0
+  }
+ ]
+}

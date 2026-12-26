@@ -1,0 +1,562 @@
+[
+ {
+  "de": 0.0,
+  "ate": 0.367,
+  "texto": "O dia que você perceber [O]"
+ },
+ {
+  "de": 0.367,
+  "ate": 0.533,
+  "texto": "O dia que você perceber [dia]"
+ },
+ {
+  "de": 0.533,
+  "ate": 0.667,
+  "texto": "O dia que você perceber [que]"
+ },
+ {
+  "de": 0.667,
+  "ate": 0.933,
+  "texto": "O dia que você perceber [você]"
+ },
+ {
+  "de": 0.933,
+  "ate": 1.733,
+  "texto": "O dia que você perceber [perceber]"
+ },
+ {
+  "de": 1.733,
+  "ate": 1.833,
+  "texto": "que a única coisa [que]"
+ },
+ {
+  "de": 1.833,
+  "ate": 2.033,
+  "texto": "que a única coisa [a]"
+ },
+ {
+  "de": 2.033,
+  "ate": 2.4,
+  "texto": "que a única coisa [única]"
+ },
+ {
+  "de": 2.4,
+  "ate": 2.6,
+  "texto": "que a única coisa [coisa]"
+ },
+ {
+  "de": 2.6,
+  "ate": 2.667,
+  "texto": "que você vai levar daqui [que]"
+ },
+ {
+  "de": 2.667,
+  "ate": 2.767,
+  "texto": "que você vai levar daqui [você]"
+ },
+ {
+  "de": 2.767,
+  "ate": 2.867,
+  "texto": "que você vai levar daqui [vai]"
+ },
+ {
+  "de": 2.867,
+  "ate": 3.067,
+  "texto": "que você vai levar daqui [levar]"
+ },
+ {
+  "de": 3.067,
+  "ate": 3.933,
+  "texto": "que você vai levar daqui [daqui]"
+ },
+ {
+  "de": 4.367,
+  "ate": 4.467,
+  "texto": "é o que você vive, [é]"
+ },
+ {
+  "de": 4.467,
+  "ate": 4.533,
+  "texto": "é o que você vive, [o]"
+ },
+ {
+  "de": 4.533,
+  "ate": 4.667,
+  "texto": "é o que você vive, [que]"
+ },
+ {
+  "de": 4.667,
+  "ate": 5.0,
+  "texto": "é o que você vive, [você]"
+ },
+ {
+  "de": 5.0,
+  "ate": 5.867,
+  "texto": "é o que você vive, [vive,]"
+ },
+ {
+  "de": 6.133,
+  "ate": 6.433,
+  "texto": "você vai começar a viver [você]"
+ },
+ {
+  "de": 6.433,
+  "ate": 6.567,
+  "texto": "você vai começar a viver [vai]"
+ },
+ {
+  "de": 6.567,
+  "ate": 7.033,
+  "texto": "você vai começar a viver [começar]"
+ },
+ {
+  "de": 7.033,
+  "ate": 7.067,
+  "texto": "você vai começar a viver [a]"
+ },
+ {
+  "de": 7.067,
+  "ate": 7.333,
+  "texto": "você vai começar a viver [viver]"
+ },
+ {
+  "de": 7.333,
+  "ate": 7.533,
+  "texto": "umas coisas direito. [umas]"
+ },
+ {
+  "de": 7.533,
+  "ate": 7.8,
+  "texto": "umas coisas direito. [coisas]"
+ },
+ {
+  "de": 7.8,
+  "ate": 8.267,
+  "texto": "umas coisas direito. [direito.]"
+ },
+ {
+  "de": 8.267,
+  "ate": 8.4,
+  "texto": "Tem muita coisa [Tem]"
+ },
+ {
+  "de": 8.4,
+  "ate": 8.733,
+  "texto": "Tem muita coisa [muita]"
+ },
+ {
+  "de": 8.733,
+  "ate": 8.967,
+  "texto": "Tem muita coisa [coisa]"
+ },
+ {
+  "de": 8.967,
+  "ate": 9.033,
+  "texto": "que a gente não [que]"
+ },
+ {
+  "de": 9.033,
+  "ate": 9.067,
+  "texto": "que a gente não [a]"
+ },
+ {
+  "de": 9.067,
+  "ate": 9.2,
+  "texto": "que a gente não [gente]"
+ },
+ {
+  "de": 9.2,
+  "ate": 9.333,
+  "texto": "que a gente não [não]"
+ },
+ {
+  "de": 9.333,
+  "ate": 9.9,
+  "texto": "percebe, cara. [percebe,]"
+ },
+ {
+  "de": 9.9,
+  "ate": 10.5,
+  "texto": "percebe, cara. [cara.]"
+ },
+ {
+  "de": 10.5,
+  "ate": 11.0,
+  "texto": "Tipo, [Tipo,]"
+ },
+ {
+  "de": 11.0,
+  "ate": 11.3,
+  "texto": "olha o quão massa é [olha]"
+ },
+ {
+  "de": 11.3,
+  "ate": 11.533,
+  "texto": "olha o quão massa é [o]"
+ },
+ {
+  "de": 11.533,
+  "ate": 11.8,
+  "texto": "olha o quão massa é [quão]"
+ },
+ {
+  "de": 11.8,
+  "ate": 12.3,
+  "texto": "olha o quão massa é [massa]"
+ },
+ {
+  "de": 12.3,
+  "ate": 12.9,
+  "texto": "olha o quão massa é [é]"
+ },
+ {
+  "de": 13.167,
+  "ate": 13.5,
+  "texto": "sair de casa [sair]"
+ },
+ {
+  "de": 13.5,
+  "ate": 13.6,
+  "texto": "sair de casa [de]"
+ },
+ {
+  "de": 13.6,
+  "ate": 13.9,
+  "texto": "sair de casa [casa]"
+ },
+ {
+  "de": 13.9,
+  "ate": 13.933,
+  "texto": "e voltar pra casa bem. [e]"
+ },
+ {
+  "de": 13.933,
+  "ate": 14.267,
+  "texto": "e voltar pra casa bem. [voltar]"
+ },
+ {
+  "de": 14.267,
+  "ate": 14.467,
+  "texto": "e voltar pra casa bem. [pra]"
+ },
+ {
+  "de": 14.467,
+  "ate": 14.8,
+  "texto": "e voltar pra casa bem. [casa]"
+ },
+ {
+  "de": 14.8,
+  "ate": 15.533,
+  "texto": "e voltar pra casa bem. [bem.]"
+ },
+ {
+  "de": 15.6,
+  "ate": 15.8,
+  "texto": "Tudo certinho. [Tudo]"
+ },
+ {
+  "de": 15.8,
+  "ate": 16.5,
+  "texto": "Tudo certinho. [certinho.]"
+ },
+ {
+  "de": 16.5,
+  "ate": 16.633,
+  "texto": "Com você [Com]"
+ },
+ {
+  "de": 16.633,
+  "ate": 17.1,
+  "texto": "Com você [você]"
+ },
+ {
+  "de": 17.1,
+  "ate": 17.133,
+  "texto": "e com as pessoas [e]"
+ },
+ {
+  "de": 17.133,
+  "ate": 17.233,
+  "texto": "e com as pessoas [com]"
+ },
+ {
+  "de": 17.233,
+  "ate": 17.333,
+  "texto": "e com as pessoas [as]"
+ },
+ {
+  "de": 17.333,
+  "ate": 17.633,
+  "texto": "e com as pessoas [pessoas]"
+ },
+ {
+  "de": 17.633,
+  "ate": 17.7,
+  "texto": "que você gosta. [que]"
+ },
+ {
+  "de": 17.7,
+  "ate": 17.9,
+  "texto": "que você gosta. [você]"
+ },
+ {
+  "de": 17.9,
+  "ate": 18.6,
+  "texto": "que você gosta. [gosta.]"
+ },
+ {
+  "de": 18.6,
+  "ate": 18.733,
+  "texto": "Ah, mas quem vê, [Ah,]"
+ },
+ {
+  "de": 18.733,
+  "ate": 18.933,
+  "texto": "Ah, mas quem vê, [mas]"
+ },
+ {
+  "de": 18.933,
+  "ate": 19.167,
+  "texto": "Ah, mas quem vê, [quem]"
+ },
+ {
+  "de": 19.167,
+  "ate": 19.367,
+  "texto": "Ah, mas quem vê, [vê,]"
+ },
+ {
+  "de": 19.367,
+  "ate": 19.467,
+  "texto": "a vida é só felicidade. [a]"
+ },
+ {
+  "de": 19.467,
+  "ate": 19.667,
+  "texto": "a vida é só felicidade. [vida]"
+ },
+ {
+  "de": 19.667,
+  "ate": 19.733,
+  "texto": "a vida é só felicidade. [é]"
+ },
+ {
+  "de": 19.733,
+  "ate": 19.9,
+  "texto": "a vida é só felicidade. [só]"
+ },
+ {
+  "de": 19.9,
+  "ate": 20.367,
+  "texto": "a vida é só felicidade. [felicidade.]"
+ },
+ {
+  "de": 20.367,
+  "ate": 20.433,
+  "texto": "É claro que [É]"
+ },
+ {
+  "de": 20.433,
+  "ate": 20.633,
+  "texto": "É claro que [claro]"
+ },
+ {
+  "de": 20.633,
+  "ate": 20.733,
+  "texto": "É claro que [que]"
+ },
+ {
+  "de": 20.733,
+  "ate": 20.8,
+  "texto": "não é só felicidade, cara. [não]"
+ },
+ {
+  "de": 20.8,
+  "ate": 20.867,
+  "texto": "não é só felicidade, cara. [é]"
+ },
+ {
+  "de": 20.867,
+  "ate": 21.0,
+  "texto": "não é só felicidade, cara. [só]"
+ },
+ {
+  "de": 21.0,
+  "ate": 21.7,
+  "texto": "não é só felicidade, cara. [felicidade,]"
+ },
+ {
+  "de": 21.7,
+  "ate": 21.933,
+  "texto": "não é só felicidade, cara. [cara.]"
+ },
+ {
+  "de": 21.933,
+  "ate": 22.033,
+  "texto": "Tem um monte [Tem]"
+ },
+ {
+  "de": 22.033,
+  "ate": 22.133,
+  "texto": "Tem um monte [um]"
+ },
+ {
+  "de": 22.133,
+  "ate": 22.267,
+  "texto": "Tem um monte [monte]"
+ },
+ {
+  "de": 22.267,
+  "ate": 22.333,
+  "texto": "de coisa ruim, [de]"
+ },
+ {
+  "de": 22.333,
+  "ate": 22.633,
+  "texto": "de coisa ruim, [coisa]"
+ },
+ {
+  "de": 22.633,
+  "ate": 22.8,
+  "texto": "de coisa ruim, [ruim,]"
+ },
+ {
+  "de": 22.8,
+  "ate": 22.867,
+  "texto": "um monte de problema. [um]"
+ },
+ {
+  "de": 22.867,
+  "ate": 23.033,
+  "texto": "um monte de problema. [monte]"
+ },
+ {
+  "de": 23.033,
+  "ate": 23.067,
+  "texto": "um monte de problema. [de]"
+ },
+ {
+  "de": 23.067,
+  "ate": 24.133,
+  "texto": "um monte de problema. [problema.]"
+ },
+ {
+  "de": 24.5,
+  "ate": 24.6,
+  "texto": "E você vai ter que [E]"
+ },
+ {
+  "de": 24.6,
+  "ate": 24.833,
+  "texto": "E você vai ter que [você]"
+ },
+ {
+  "de": 24.833,
+  "ate": 24.967,
+  "texto": "E você vai ter que [vai]"
+ },
+ {
+  "de": 24.967,
+  "ate": 25.067,
+  "texto": "E você vai ter que [ter]"
+ },
+ {
+  "de": 25.067,
+  "ate": 25.133,
+  "texto": "E você vai ter que [que]"
+ },
+ {
+  "de": 25.133,
+  "ate": 25.433,
+  "texto": "aprender a lidar [aprender]"
+ },
+ {
+  "de": 25.433,
+  "ate": 25.5,
+  "texto": "aprender a lidar [a]"
+ },
+ {
+  "de": 25.5,
+  "ate": 25.7,
+  "texto": "aprender a lidar [lidar]"
+ },
+ {
+  "de": 25.7,
+  "ate": 25.767,
+  "texto": "com tudo isso. [com]"
+ },
+ {
+  "de": 25.767,
+  "ate": 25.967,
+  "texto": "com tudo isso. [tudo]"
+ },
+ {
+  "de": 25.967,
+  "ate": 26.733,
+  "texto": "com tudo isso. [isso.]"
+ },
+ {
+  "de": 26.733,
+  "ate": 27.033,
+  "texto": "Mas e aí? [Mas]"
+ },
+ {
+  "de": 27.033,
+  "ate": 27.167,
+  "texto": "Mas e aí? [e]"
+ },
+ {
+  "de": 27.167,
+  "ate": 27.733,
+  "texto": "Mas e aí? [aí?]"
+ },
+ {
+  "de": 27.733,
+  "ate": 27.967,
+  "texto": "Você vai levar isso aí [Você]"
+ },
+ {
+  "de": 27.967,
+  "ate": 28.067,
+  "texto": "Você vai levar isso aí [vai]"
+ },
+ {
+  "de": 28.067,
+  "ate": 28.333,
+  "texto": "Você vai levar isso aí [levar]"
+ },
+ {
+  "de": 28.333,
+  "ate": 28.5,
+  "texto": "Você vai levar isso aí [isso]"
+ },
+ {
+  "de": 28.5,
+  "ate": 28.6,
+  "texto": "Você vai levar isso aí [aí]"
+ },
+ {
+  "de": 28.6,
+  "ate": 28.833,
+  "texto": "como dor [como]"
+ },
+ {
+  "de": 28.833,
+  "ate": 29.633,
+  "texto": "como dor [dor]"
+ },
+ {
+  "de": 29.667,
+  "ate": 29.833,
+  "texto": "ou como aprendizado? [ou]"
+ },
+ {
+  "de": 29.833,
+  "ate": 30.033,
+  "texto": "ou como aprendizado? [como]"
+ },
+ {
+  "de": 30.033,
+  "ate": 31.267,
+  "texto": "ou como aprendizado? [aprendizado?]"
+ }
+]
